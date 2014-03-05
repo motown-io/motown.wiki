@@ -1,6 +1,6 @@
 Welcome to __Motown__ - the heart and soul of electric mobility.
 
-This wiki is the main source of documentation for __developers__ working with (or contributing to) the Motown project. If this is your first time hearing about Motown, we recommend starting with the [Motown website](http://motown.io).
+This wiki is the main source of documentation for __developers__ working with (or contributing to) the Motown project. If this is your first time hearing about Motown, we recommend starting with the [Motown website][motown].
 
 
 ## Quick navigation
@@ -14,3 +14,5 @@ This wiki is the main source of documentation for __developers__ working with (o
 ## Questions or need help?
 
 Check out our [[Contact]] page for different ways of getting in touch.
+
+[motown]: http://motown.io "Motown.IO"
