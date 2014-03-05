@@ -13,4 +13,4 @@ This wiki is the main source of documentation for __developers__ working with (o
 
 ## Questions or need help?
 
-Check out our contact page for different ways of getting in touch.
+Check out our [[Contact]] page for different ways of getting in touch.
