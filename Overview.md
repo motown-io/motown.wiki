@@ -30,4 +30,13 @@ Motown is an open source project for several reasons.
 - __Create a reference platform for manufacturers, operators, providers, and app builders.__ Interfaces which are implemented by more than one organization often suffer from interpretation differences between implementers. These differences are usually subtle but lead to increased costs for compliance and testing. Motown aims to offer standardized, open, reference implementations for these interfaces by lowering the cost of implementation and increasing their adoption.
 - __Fully transparent in its function.__ To achieve the above, transparency is of the utmost importance.
 
+The chosen open source license for Motown is the [_Apache License, Version 2.0_][apache2]. [_tl;drLegal_][tldr] includes a simple, readable explanation of the license. The license was chosen for the following reasons:
+
+- it's a business friendly license in the industry.
+- the contributor license ensures IP rights for different parties.
+- it's fully open for contribution, add-ons and embedding in solutions without commercial restrictions.
+
+
 [oca]: http://www.openchargealliance.org/ "Open Charge Alliance"
+[apache2]: https://www.apache.org/licenses/LICENSE-2.0 "Apache License, Version 2.0"
+[tldr]: https://tldrlegal.com/license/apache-license-2.0-(apache-2.0) "Apache License 2.0 explained in Plain English"
