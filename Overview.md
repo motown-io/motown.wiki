@@ -30,11 +30,23 @@ Motown is an open source project for several reasons.
 - __Create a reference platform for manufacturers, operators, providers, and app builders.__ Interfaces which are implemented by more than one organization often suffer from interpretation differences between implementers. These differences are usually subtle but lead to increased costs for compliance and testing. Motown aims to offer standardized, open, reference implementations for these interfaces by lowering the cost of implementation and increasing their adoption.
 - __Fully transparent in its function.__ To achieve the above, transparency is of the utmost importance.
 
-The chosen open source license for Motown is the [_Apache License, Version 2.0_][apache2]. [_tl;drLegal_][tldr] includes a simple, readable explanation of the license. The license was chosen for the following reasons:
+The chosen open source license for Motown is the [_Apache License, Version 2.0_][apache2]. [_tl;drLegal_][tldr] includes a simple, readable explanation of the license. We chose the license for the following reasons:
 
 - it's a business friendly license in the industry.
 - the contributor license ensures IP rights for different parties.
 - it's fully open for contribution, add-ons and embedding in solutions without commercial restrictions.
+
+
+## Architectural requirements
+
+The [[Architecture]] page explains Motown's technical architecture in-depth. It is important to understand the architectural requirements which we took into account during the development of Motown.
+
+- __Scalable and fail safe__. Motown needs to support the possibility of scalable and fail-safe. This does not mean that every installation of Motown is required to be scalable and fail-safe. Implementers of Motown can choose how they want to configure and deploy Motown.
+- __Keep track of history__. EV is a young and dynamic market. Because of this we should keep a better track of history to inform us how to pursue new opportunities and do research into the usage of charging station infrastructure.
+- __Enable the behavior within the domain__.
+- __Support open and closed add-ons__.
+- __Support for lightweight to heavy load runtimes__.
+- __Easy to connect to__.
 
 
 [oca]: http://www.openchargealliance.org/ "Open Charge Alliance"
