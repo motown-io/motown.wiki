@@ -21,4 +21,13 @@ Motown aims to connect applications in the application layer with the components
 
 __Motown does not compete with existing EV solutions like charging station management systems. It aims to be a common platform to solve the problems everyone in the EV market has encountered because of the shared services in the market. Therefore, Motown will not have a web UI which can be used to manage charging stations (besides some demos and examples which explain how to build your own UI or adapt your existing one).__
 
+
+## Open Source
+
+Motown is an open source project for several reasons.
+
+- __Ensure a shared effort.__ All the organizations which have built and will build software to communicate with charging stations will have to solve the same problems. Let's fix those problems together so everyone can focus on the their added value to the market.
+- __Create a reference platform for manufacturers, operators, providers, and app builders.__ Interfaces which are implemented by more than one organization often suffer from interpretation differences between implementers. These differences are usually subtle but lead to increased costs for compliance and testing. Motown aims to offer standardized, open, reference implementations for these interfaces by lowering the cost of implementation and therefore increasing their adoption.
+- __Fully transparent in its function.__ To achieve the above, transparency is of the utmost importance.
+
 [oca]: http://www.openchargealliance.org/ "Open Charge Alliance"
