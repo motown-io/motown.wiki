@@ -15,7 +15,7 @@ Maven is used as the build tool for Motown. See the [Maven website][maven] for m
 No third party applications like message brokers or database servers are required to run the simple setup.
 
 - Build with `mvn install`.
-- Run `mvn jetty:run target`.
+- Run `mvn jetty:run` target.
 
 ## Testing
 
