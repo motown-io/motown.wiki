@@ -38,7 +38,7 @@ ACME   | CORP1
 
 ### Demo UI credentials
 
-Logging in to the Demo UI is possible using any username with the password `passw`.
+Logging in to the Demo UI is possible using any username with the password `passw`. The username `root` is granted all permissions.
 
 # Distributed setup
 
