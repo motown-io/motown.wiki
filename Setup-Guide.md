@@ -69,7 +69,7 @@ The distributed sample runs the functional endpoints at:
 - [Operator API][distributed-operator-api]
 
 [maven]: http://maven.apache.org "Maven - Welcome to Apache Maven"
-[simple-demo-ui]: http://localhost:8089/demo.html
+[simple-demo-ui]: http://localhost:8089/
 [simple-operator-api]: http://localhost:8089/rest/operator-api/
 [simple-ocpps12]: http://localhost:8089/services/centralSystemServiceOcpp12
 [simple-ocpps12-wsdl]: http://localhost:8089/services/centralSystemServiceOcpp12?wsdl
