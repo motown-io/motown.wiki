@@ -27,7 +27,7 @@ No third party applications like message brokers or database servers are require
 - [OCPP/S 1.5][simple-ocpps15] - [WSDL][simple-ocpps15-wsdl]
 - [VAS][simple-vas] - [WSDL][simple-vas-wsdl]
 
-### Data
+### Charging station configuration
 
 The configuration add-on, which ensures Motown knows how to configure the physical layout of the charging station (how many EVSE's? how many sockets? what types?), is preloaded with several vendors and models.
 
@@ -36,6 +36,9 @@ Vendor | Model
 MOTOWN | MODEL1
 ACME   | CORP1
 
+### Demo UI credentials
+
+Logging in to the Demo UI is possible using any username with the password `passw`.
 
 # Distributed setup
 
