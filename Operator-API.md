@@ -9,8 +9,6 @@
    {
       "id":"MOTOWN001",
       "protocol":"OCPPS15",
-      "updated":"2014-04-14T09:48:46:000Z",
-      "created":"2014-04-14T09:44:30:000Z",
       "lastTimeBooted":"2014-04-14T09:44:31:000Z",
       "lastContact":"2014-04-14T09:44:31:000Z",
       "accepted":true,
@@ -106,8 +104,6 @@
 [
    {
       "id":"MOTOWN003_OCPPS15_1",
-      "updated":"2014-04-14T12:00:52:000Z",
-      "created":"2014-04-14T11:58:59:000Z",
       "chargingStationId":"MOTOWN003",
       "evseId":"1",
       "idTag":"12345AF",
@@ -126,8 +122,6 @@
    },
    {
       "id":"MOTOWN003_OCPPS15_2",
-      "updated":"2014-04-14T12:00:52:000Z",
-      "created":"2014-04-14T11:58:59:000Z",
       "chargingStationId":"MOTOWN004",
       "evseId":"1",
       "idTag":"54321AF",
