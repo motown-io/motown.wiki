@@ -20,6 +20,7 @@ No third party applications like message brokers or database servers are require
 ## Testing
 
 - [Demo UI][simple-demo-ui]
+- [Root of Operator API][root-operator-api]
 
 # Distributed setup
 
@@ -51,6 +52,7 @@ The distributed sample runs the functional endpoints at:
 
 [maven]: http://maven.apache.org "Maven - Welcome to Apache Maven"
 [simple-demo-ui]: http://localhost:8089/demo.html
+[root-operator-api]: http://localhost:8089/rest/operator-api/
 [rabbitmq]: http://www.rabbitmq.com/ "RabbitMQ - Messaging that just works"
 [local-rabbitmq]: http://localhost:15672
 [distributed-core]: http://localhost:8080 "Core"
