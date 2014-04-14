@@ -50,6 +50,7 @@
          {
             "id":"1",
             "status":"AVAILABLE",
+            "availability":"OPERATIVE",
             "connectors":[
                {
                   "maxAmp":11,
@@ -72,6 +73,7 @@
          {
             "id":"2",
             "status":"OCCUPIED",
+            "availability":"OPERATIVE",
             "connectors":[
                {
                   "maxAmp":11,
