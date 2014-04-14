@@ -112,7 +112,17 @@
       "evseId":"1",
       "idTag":"12345AF",
       "meterStart":1,
-      "started":"2014-04-14T12:00:52:000Z"
+      "started":"2014-04-14T12:00:52:000Z",
+      "meterValues":[
+         {
+            "timestamp":"2014-04-14T12:00:52:000Z",
+            "wattHour":1
+         },
+         {
+            "timestamp":"2014-04-14T12:01:52:000Z",
+            "wattHour":10
+         }
+      ]
    },
    {
       "id":"MOTOWN003_OCPPS15_2",
@@ -124,7 +134,33 @@
       "meterStart":1,
       "meterStop":400,
       "started":"2014-04-14T12:00:52:000Z",
-      "stopped":"2014-04-14T11:58:59:000Z"
+      "stopped":"2014-04-14T11:58:59:000Z",
+      "meterValues":[
+         {
+            "timestamp":"2014-04-14T12:00:52:000Z",
+            "wattHour":1
+         },
+         {
+            "timestamp":"2014-04-14T12:01:52:000Z",
+            "wattHour":10
+         },
+         {
+            "timestamp":"2014-04-14T12:02:52:000Z",
+            "wattHour":20
+         },
+         {
+            "timestamp":"2014-04-14T12:03:52:000Z",
+            "wattHour":30
+         },
+         {
+            "timestamp":"2014-04-14T12:04:52:000Z",
+            "wattHour":40
+         },
+         {
+            "timestamp":"2014-04-14T12:05:52:000Z",
+            "wattHour":50
+         }
+      ]
    }
 ]
 ```
