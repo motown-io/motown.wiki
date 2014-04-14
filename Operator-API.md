@@ -26,26 +26,14 @@
       "accessibility":"PUBLIC",
       "availability":"OPERATIVE",
       "status":"AVAILABLE",
-      "attributes":[
-         {
-            "key":"anAttribute",
-            "value":true
-         },
-         {
-            "key":"anotherAttribute",
-            "value":"This is a string!"
-         }
-      ],
-      "configurationItems":[
-         {
-            "key":"HeartBeatInterval",
-            "value":900
-         },
-         {
-            "key":"ResetRetries",
-            "value":3
-         }
-      ],
+      "attributes":{
+         "anAttribute":true,
+         "anotherAttribute":"This is a string!"
+      },
+      "configurationItems":{
+         "HeartBeatInterval":900,
+         "ResetRetries":3
+      },
       "evses":[
          {
             "id":"1",
