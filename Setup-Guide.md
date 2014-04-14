@@ -19,11 +19,23 @@ No third party applications like message brokers or database servers are require
 
 ## Testing
 
+### Links
+
 - [Demo UI][simple-demo-ui]
 - [Operator API][simple-operator-api]
 - [OCPP/S 1.2][simple-ocpps12] - [WSDL][simple-ocpps12-wsdl]
 - [OCPP/S 1.5][simple-ocpps15] - [WSDL][simple-ocpps15-wsdl]
 - [VAS][simple-vas] - [WSDL][simple-vas-wsdl]
+
+### Data
+
+The configuration add-on, which ensures Motown knows how to configure the physical layout of the charging station (how many EVSE's? how many sockets? what types?), is preloaded with several vendors and models.
+
+Vendor | Model
+------ | -------------
+MOTOWN | MODEL1
+ACME   | CORP1
+
 
 # Distributed setup
 
