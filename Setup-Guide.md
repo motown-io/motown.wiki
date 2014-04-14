@@ -20,7 +20,10 @@ No third party applications like message brokers or database servers are require
 ## Testing
 
 - [Demo UI][simple-demo-ui]
-- [Root of Operator API][root-operator-api]
+- [Operator API][simple-operator-api]
+- [OCPP/S 1.2][simple-ocpps12] - [WSDL][simple-ocpps12-wsdl]
+- [OCPP/S 1.5][simple-ocpps15] - [WSDL][simple-ocpps15-wsdl]
+- [VAS][simple-vas] - [WSDL][simple-vas-wsdl]
 
 # Distributed setup
 
@@ -52,7 +55,13 @@ The distributed sample runs the functional endpoints at:
 
 [maven]: http://maven.apache.org "Maven - Welcome to Apache Maven"
 [simple-demo-ui]: http://localhost:8089/demo.html
-[root-operator-api]: http://localhost:8089/rest/operator-api/
+[simple-operator-api]: http://localhost:8089/rest/operator-api/
+[simple-ocpps12]: http://localhost:8089/services/centralSystemServiceOcpp12
+[simple-ocpps12-wsdl]: http://localhost:8089/services/centralSystemServiceOcpp12?wsdl
+[simple-ocpps15]: http://localhost:8089/services/centralSystemServiceOcpp15
+[simple-ocpps15-wsdl]: http://localhost:8089/services/centralSystemServiceOcpp15?wsdl
+[simple-vas]: http://localhost:8089/services/vasPublisherService
+[simple-vas-wsdl]: http://localhost:8089/services/vasPublisherService?wsdl
 [rabbitmq]: http://www.rabbitmq.com/ "RabbitMQ - Messaging that just works"
 [local-rabbitmq]: http://localhost:15672
 [distributed-core]: http://localhost:8080 "Core"
