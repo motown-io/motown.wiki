@@ -9,7 +9,6 @@
    {
       "id":"MOTOWN001",
       "protocol":"OCPPS15",
-      "lastContact":"2014-04-14T09:44:31:000Z",
       "accepted":true,
       "reservable":false,
       "latitude":51.464055,
