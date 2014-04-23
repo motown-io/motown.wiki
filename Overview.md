@@ -1,6 +1,6 @@
-Motown's mission is to create an open source, industry-supported charge point management solution, facilitating the development of value added services for EV end-users.
+Motown's mission is to create an open source, industry-supported eMobility solution, facilitating the development of value added services for end-users.
 
-The founders of Motown strongly believe that this is the right moment to start open source initiatives for a relatively new but fast-growing market – electric vehicles. By standardizing communication between charge points and the outside world right now, we aim to ‘grow the pie’ and increase the viability of added value services in the future. This will benefit all stakeholders in the EV-market, from charge point vendors to mobility service providers and ultimately EV drivers.
+The founders of Motown strongly believe that this is the right moment to start open source initiatives for a relatively new but fast-growing market – electric vehicles. By standardizing communication between charge points and the outside world right now, we aim to ‘grow the pie’ and increase the viability of added value services in the future. This will benefit all stakeholders in the eMobility market, from charge point vendors to mobility service providers and ultimately EV drivers.
 
 Motown is an [Apache 2.0 licensed project][license].
 
@@ -12,14 +12,14 @@ Motown is an [Apache 2.0 licensed project][license].
 
 The above image shows the context in which Motown aims to operate.
 
-- __Infrastructure layer__, which consists of the hardware required to run a charging station infrastructure (e.g. electric vehicles, charging stations).
+- __Infrastructure layer__, which consists of the hardware required to run a eMobility infrastructure (e.g. electric vehicles, charging stations).
 - __Shared services__, which consists of the software and services required to manage the components of the infrastructure layer.
 - __Application layer__, which consists of the applications (on top of the shared services) that enable the market roles. Examples of this are charge point management systems, mobile apps and clearing houses.
 - __Market roles__, which consists of the roles of the Motown stakeholders. Examples of these are organizations which operate charging stations and/or provide charging services.
 
-Motown aims to connect applications in the application layer with the components in the infrastructure layer. The applications in the application layer enable the organizations which fulfill market roles to add their value to the EV market. The applications which already exist all had to solve similar problems like how to communicate with charging stations using [OCPP][oca] (or related protocols) and how to integrate with commonly used clearing houses. Motown aims to ease the development of these applications in the future and to maintain the existing ones by sharing the maintenance effort.
+Motown aims to connect applications in the application layer with the components in the infrastructure layer. The applications in the application layer enable the organizations which fulfill market roles to add their value to the eMobility market. The applications which already exist all had to solve similar problems like how to communicate with charging stations using [OCPP][oca] (or related protocols) and how to integrate with commonly used clearing houses. Motown aims to ease the development of these applications in the future and to maintain the existing ones by sharing the maintenance effort.
 
-__Motown does not compete with existing EV solutions like charging station management systems. It aims to be a common platform to solve the problems everyone in the EV market has encountered because of the shared services in the market. Therefore, Motown will not have a web UI you can use to manage charging stations (besides some demos and examples which explain how to build your own UI or adapt the one you already built).__
+__Motown does not compete with existing eMobility solutions like charging station management systems. It aims to be a common platform to solve the problems everyone in the eMobility market has encountered because of the shared services in the market. Therefore, Motown will not have a web UI you can use to manage charging stations (besides some demos and examples which explain how to build your own UI or adapt the one you already built).__
 
 
 ## Open Source
@@ -42,7 +42,7 @@ The chosen open source license for Motown is the [_Apache License, Version 2.0_]
 The [[Architecture]] page explains Motown's technical architecture in-depth. It is important to understand the architectural requirements which we took into account during the development of Motown.
 
 - __Scalable and fail safe__. Motown needs to support the possibility of scalable and fail-safe. This does not mean that every installation of Motown is required to be scalable and fail-safe. Implementers of Motown can choose how they want to configure and deploy Motown.
-- __Keep track of history__. EV is a young and dynamic market. Because of this we should keep a better track of history to inform us how to pursue new opportunities and do research into the usage of charging station infrastructure.
+- __Keep track of history__. eMobility is a young and dynamic market. Because of this we should keep a better track of history to inform us how to pursue new opportunities and do research into the usage of charging station infrastructure.
 - __Enable the behavior within the domain__.
 - __Support open and closed add-ons__.
 - __Support for lightweight to heavy load runtimes__.
