@@ -23,6 +23,7 @@ No third party applications like message brokers or database servers are require
 
 - [Demo UI][simple-demo-ui]
 - [Operator API][simple-operator-api]
+- [Charging station Configuration API][simple-config-api]
 - [OCPP/S 1.2][simple-ocpps12] - [WSDL][simple-ocpps12-wsdl]
 - [OCPP/S 1.5][simple-ocpps15] - [WSDL][simple-ocpps15-wsdl]
 - [VAS][simple-vas] - [WSDL][simple-vas-wsdl]
@@ -71,6 +72,7 @@ The distributed sample runs the functional endpoints at:
 [maven]: http://maven.apache.org "Maven - Welcome to Apache Maven"
 [simple-demo-ui]: http://localhost:8089/
 [simple-operator-api]: http://localhost:8089/rest/operator-api/
+[simple-config-api]: http://localhost:8089/rest/config/
 [simple-ocpps12]: http://localhost:8089/services/centralSystemServiceOcpp12
 [simple-ocpps12-wsdl]: http://localhost:8089/services/centralSystemServiceOcpp12?wsdl
 [simple-ocpps15]: http://localhost:8089/services/centralSystemServiceOcpp15
