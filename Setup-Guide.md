@@ -22,8 +22,8 @@ No third party applications like message brokers or database servers are require
 ### Links
 
 - [Demo UI][simple-demo-ui]
-- [Operator API][simple-operator-api]
-- [Charging station Configuration API][simple-config-api]
+- [Operator API][simple-operator-api] ([[API documentation|Operator-API]])
+- [Charging station Configuration API][simple-config-api] ([[API documentation|Configuration-API]])
 - [OCPP/S 1.2][simple-ocpps12] - [WSDL][simple-ocpps12-wsdl]
 - [OCPP/S 1.5][simple-ocpps15] - [WSDL][simple-ocpps15-wsdl]
 - [VAS][simple-vas] - [WSDL][simple-vas-wsdl]
