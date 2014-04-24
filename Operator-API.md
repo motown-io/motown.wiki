@@ -162,7 +162,7 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-
    }
 ]
 ```
-## Commands
+## Command examples
 ### AddChargingStationOpeningTimes
 ```json
 [
