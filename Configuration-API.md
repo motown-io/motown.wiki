@@ -18,29 +18,29 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.charging-stat
 
 ## Connector
 
-| URL | HTTP method | Description |
-| ---- | ------------- | ----- |
-| /config/connectors/{id} | GET | Get connector by id |
-| /config/connectors/{id} | PUT | Update connector by id |
-| /config/connectors/{id} | DELETE | Delete connector by id |
+| URL | HTTP method | Description | Links |
+| ---- | ------------- | ----- | ---- |
+| /config/connectors/{id} | GET | Get connector by id | [Sample](Configuration-API#get-connector-by-id) |
+| /config/connectors/{id} | PUT | Update connector by id | [Sample](Configuration-API#update-connector-by-id) |
+| /config/connectors/{id} | DELETE | Delete connector by id | [Sample](Configuration-API#delete-connector-by-id) |
 
 ## Evse
 
-| URL | HTTP method | Description |
-| ---- | ------------- | ----- |
-| /config/evses/{id} | GET | Get Evse by id |
-| /config/evses/{id} | PUT | Update Evse by id |
-| /config/evses/{id} | DELETE | Delete Evse by id |
+| URL | HTTP method | Description | Links |
+| ---- | ------------- | ----- | ---- |
+| /config/evses/{id} | GET | Get Evse by id | [Sample](Configuration-API#get-evse-by-id) |
+| /config/evses/{id} | PUT | Update Evse by id | [Sample](Configuration-API#update-evse-by-id) |
+| /config/evses/{id} | DELETE | Delete Evse by id | [Sample](Configuration-API#delete-evse-by-id) |
 
 ## Manufacturer
 
-| URL | HTTP method | Description |
-| ---- | ------------- | ----- |
-| /config/manufacturers | GET | List all manufacturers |
-| /config/manufacturers | POST | Create manufacturer |
-| /config/manufacturers/{id} | GET | Get manufacturer by id |
-| /config/manufacturers/{id} | PUT | Update manufacturer by id |
-| /config/manufacturers/{id} | DELETE | Delete manufacturer id |
+| URL | HTTP method | Description | Links |
+| ---- | ------------- | ----- | ---- |
+| /config/manufacturers | GET | List all manufacturers | [Sample](Configuration-API#list-all-manufacturers) |
+| /config/manufacturers | POST | Create manufacturer | [Sample](Configuration-API#create-manufacturer) |
+| /config/manufacturers/{id} | GET | Get manufacturer by id | [Sample](Configuration-API#get-manufacturer-by-id) |
+| /config/manufacturers/{id} | PUT | Update manufacturer by id | [Sample](Configuration-API#update-manufacturer-by-id) |
+| /config/manufacturers/{id} | DELETE | Delete manufacturer id | [Sample](Configuration-API#delete-manufacturer-by-id) |
 
 ## Examples
 
