@@ -284,3 +284,99 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-
   }
 ]
 ```
+
+### RequestAuthorizationListVersion
+```json
+[
+]
+```
+
+### RequestCancelReservation
+```json
+[
+]
+```
+
+### ChangeAvailability
+```json
+[
+]
+```
+
+### RequestClearCache
+```json
+[
+]
+```
+
+### RequestDiagnostics
+```json
+[
+]
+```
+
+### RequestGetConfiguration
+```json
+[
+]
+```
+
+### RequestReserveNow
+```json
+[
+]
+```
+
+### ResetChargingStation
+```json
+[
+]
+```
+
+### RequestStartTransaction
+```json
+[
+]
+```
+
+### RequestStopTransaction
+```json
+[
+]
+```
+
+### RevokePermission
+```json
+[
+]
+```
+
+### SendAuthorizationList
+```json
+[
+]
+```
+
+### SetChargingStationOpeningTimes
+```json
+[
+]
+```
+
+### UnlockEvse
+```json
+[
+]
+```
+
+### UpdateChargingStationReservable
+```json
+[
+]
+```
+
+### UpdateFirmware
+```json
+[
+]
+```
