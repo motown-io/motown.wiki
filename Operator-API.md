@@ -6,6 +6,12 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-
 
 # Resources
 
+| URL | HTTP method | Description | Links |
+| ---- | ------------- | ----- | ---- |
+| operator-api/charging-stations/ | GET | Retrieves all charging stations, including the ones that are not accepted or configured | [Sample](ChargingStation) |
+| /operator-api/charging-stations/<chargingStationId>/commands | POST | Executes the given command on the charging station with the specified identifier | [Sample commands](Command examples) |
+| operator-api/transactions/ | GET | Retrieves all transactions | [Sample](Transaction) |
+
 ## ChargingStation
 
 ### Example
