@@ -408,20 +408,56 @@ Empty
 ### Get connector by id
 
 #### Request
+Empty
 
 #### Response
+```json
+{
+   "id":1,
+   "maxAmp":16,
+   "phase":3,
+   "voltage":480,
+   "chargingProtocol":"MODE3",
+   "current":"AC",
+   "connectorType":"C_TYPE_2"
+}
+```
 
 ### Update connector by id
 
 #### Request
+```json
+{
+   "id":1,
+   "maxAmp":32,
+   "phase":3,
+   "voltage":240,
+   "chargingProtocol":"MODE3",
+   "current":"AC",
+   "connectorType":"C_TYPE_2"
+}
+```
 
 #### Response
+```json
+{
+   "id":1,
+   "maxAmp":32,
+   "phase":3,
+   "voltage":240,
+   "chargingProtocol":"MODE3",
+   "current":"AC",
+   "connectorType":"C_TYPE_2"
+}
+```
 
 ### Delete connector by id
 
 #### Request
+Empty
 
 #### Response
+Empty
 
 ### Get evse by id
 
