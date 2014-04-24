@@ -345,6 +345,13 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-
 ### RequestStartTransaction
 ```json
 [
+  "RequestStartTransaction",
+  {
+    "evseId": 1,
+    "identifyingToken": {
+      "token": "TOKEN"
+    }
+  }
 ]
 ```
 
