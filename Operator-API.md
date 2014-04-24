@@ -8,8 +8,8 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-
 
 | URL | HTTP method | Description | Links |
 | ---- | ------------- | ----- | ---- |
-| /operator-api/charging-stations/ | GET | Retrieves all charging stations, including the ones that are not accepted or configured | [Sample](ChargingStation) |
-| /operator-api/transactions/ | GET | Retrieves all transactions | [Sample](Transaction) |
+| /operator-api/charging-stations/ | GET | Retrieves all charging stations, including the ones that are not accepted or configured | [Sample](#ChargingStation) |
+| /operator-api/transactions/ | GET | Retrieves all transactions | [Sample](#Transaction) |
 
 ## ChargingStation
 
@@ -338,8 +338,9 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-
 
 ### ResetChargingStation
 ```json
-[
-]
+['ResetChargingStation', {
+    'type': 'hard'
+}]
 ```
 
 ### RequestStartTransaction
