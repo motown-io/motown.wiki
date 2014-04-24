@@ -46,6 +46,10 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.charging-stat
 
 ### List all charging station types
 
+#### Request
+Empty
+
+#### Response
 ```json
 [
    {
@@ -143,46 +147,326 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.charging-stat
 ]
 ```
 
-### Get charging station type by id
-
-
 ### Create charging station type
 
+#### Request
+```json
+{
+   "manufacturer":{
+      "id":1,
+      "code":"MOTOWN"
+   },
+   "code":"MODEL2",
+   "evses":[
+      {
+         "identifier":1,
+         "connectors":[
+            {
+               "maxAmp":16,
+               "phase":3,
+               "voltage":240,
+               "chargingProtocol":"MODE3",
+               "current":"AC",
+               "connectorType":"C_G105"
+            }
+         ]
+      },
+      {
+         "identifier":2,
+         "connectors":[
+            {
+               "maxAmp":16,
+               "phase":3,
+               "voltage":480,
+               "chargingProtocol":"MODE3",
+               "current":"AC",
+               "connectorType":"S_TYPE_2"
+            },
+            {
+               "maxAmp":16,
+               "phase":3,
+               "voltage":480,
+               "chargingProtocol":"MODE3",
+               "current":"AC",
+               "connectorType":"C_TYPE_2"
+            }
+         ]
+      }
+   ]
+}
+```
+
+#### Response
+```json
+{
+   "id":5,
+   "manufacturer":{
+      "id":1,
+      "code":"MOTOWN"
+   },
+   "code":"MODEL2",
+   "evses":[
+      {
+         "id":6,
+         "identifier":2,
+         "connectors":[
+            {
+               "id":15,
+               "maxAmp":16,
+               "phase":3,
+               "voltage":480,
+               "chargingProtocol":"MODE3",
+               "current":"AC",
+               "connectorType":"C_TYPE_2"
+            },
+            {
+               "id":14,
+               "maxAmp":16,
+               "phase":3,
+               "voltage":480,
+               "chargingProtocol":"MODE3",
+               "current":"AC",
+               "connectorType":"S_TYPE_2"
+            }
+         ]
+      },
+      {
+         "id":5,
+         "identifier":1,
+         "connectors":[
+            {
+               "id":13,
+               "maxAmp":16,
+               "phase":3,
+               "voltage":240,
+               "chargingProtocol":"MODE3",
+               "current":"AC",
+               "connectorType":"C_G105"
+            }
+         ]
+      }
+   ]
+}
+```
+
+### Get charging station type by id
+
+#### Request
+Empty
+
+#### Response
+```json
+{
+   "id":1,
+   "manufacturer":{
+      "id":1,
+      "code":"MOTOWN"
+   },
+   "code":"MODEL1",
+   "evses":[
+      {
+         "id":1,
+         "identifier":1,
+         "connectors":[
+            {
+               "id":1,
+               "maxAmp":16,
+               "phase":3,
+               "voltage":480,
+               "chargingProtocol":"MODE3",
+               "current":"AC",
+               "connectorType":"C_TYPE_2"
+            },
+            {
+               "id":2,
+               "maxAmp":16,
+               "phase":3,
+               "voltage":480,
+               "chargingProtocol":"MODE3",
+               "current":"AC",
+               "connectorType":"S_TYPE_2"
+            }
+         ]
+      },
+      {
+         "id":2,
+         "identifier":2,
+         "connectors":[
+            {
+               "id":4,
+               "maxAmp":16,
+               "phase":3,
+               "voltage":240,
+               "chargingProtocol":"MODE3",
+               "current":"AC",
+               "connectorType":"C_G105"
+            }
+         ]
+      }
+   ]
+}
+```
 
 ### Update charging station type by id
 
+#### Request
+```json
+{
+   "id":1,
+   "manufacturer":{
+      "id":1,
+      "code":"MOTOWN"
+   },
+   "code":"MODEL1",
+   "evses":[
+      {
+         "id":1,
+         "identifier":1,
+         "connectors":[
+            {
+               "id":1,
+               "maxAmp":16,
+               "phase":3,
+               "voltage":480,
+               "chargingProtocol":"MODE3",
+               "current":"AC",
+               "connectorType":"C_TYPE_2"
+            }
+         ]
+      },
+      {
+         "id":2,
+         "identifier":2,
+         "connectors":[
+            {
+               "id":4,
+               "maxAmp":32,
+               "phase":3,
+               "voltage":240,
+               "chargingProtocol":"MODE3",
+               "current":"DC",
+               "connectorType":"C_G105"
+            }
+         ]
+      }
+   ]
+}
+```
+
+#### Response
+```json
+{
+   "id":1,
+   "manufacturer":{
+      "id":1,
+      "code":"MOTOWN"
+   },
+   "code":"MODEL1",
+   "evses":[
+      {
+         "id":2,
+         "identifier":2,
+         "connectors":[
+            {
+               "id":4,
+               "maxAmp":32,
+               "phase":3,
+               "voltage":240,
+               "chargingProtocol":"MODE3",
+               "current":"DC",
+               "connectorType":"C_G105"
+            }
+         ]
+      },
+      {
+         "id":1,
+         "identifier":1,
+         "connectors":[
+            {
+               "id":1,
+               "maxAmp":16,
+               "phase":3,
+               "voltage":480,
+               "chargingProtocol":"MODE3",
+               "current":"AC",
+               "connectorType":"C_TYPE_2"
+            }
+         ]
+      }
+   ]
+}
+```
 
 ### Delete charging station type by id
 
+#### Request
+Empty
+
+#### Response
+Empty
 
 ### Get connector by id
 
+#### Request
+
+#### Response
 
 ### Update connector by id
 
+#### Request
+
+#### Response
 
 ### Delete connector by id
 
+#### Request
+
+#### Response
 
 ### Get evse by id
 
+#### Request
+
+#### Response
 
 ### Update evse by id
 
+#### Request
+
+#### Response
 
 ### Delete evse by id
 
+#### Request
+
+#### Response
 
 ### List all manufacturers
 
+#### Request
+
+#### Response
 
 ### Get manufacturer by id
 
+#### Request
+
+#### Response
 
 ### Create manufacturer
 
+#### Request
+
+#### Response
 
 ### Update manufacturer by id
 
+#### Request
+
+#### Response
 
 ### Delete manufacturer by id
+
+#### Request
+
+#### Response
