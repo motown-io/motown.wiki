@@ -26,6 +26,12 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.charging-stat
 
 ## Evse
 
+| URL | HTTP method | Description |
+| ---- | ------------- | ----- |
+| /config/evses/{id} | GET | Get Evse by id |
+| /config/evses/{id} | PUT | Update Evse by id |
+| /config/evses/{id} | DELETE | Delete Evse by id |
+
 ## Manufacturer
 
 
@@ -150,3 +156,13 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.charging-stat
 
 
 ### Delete connector by id
+
+
+### Get evse by id
+
+
+### Update evse by id
+
+
+### Delete evse by id
+
