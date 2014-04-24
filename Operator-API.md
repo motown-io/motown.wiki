@@ -163,6 +163,85 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-
 ]
 ```
 ## Commands
+### AddChargingStationOpeningTimes
+```json
+[
+]
+```
+
+### Configure
+```json
+[
+  "Configure",
+  {
+    "configuration": {
+      "evses": [
+        {
+          "evseId": 1,
+          "connectors": [
+            {
+              "maxAmp": 32,
+              "phase": 3,
+              "voltage": 240,
+              "chargingProtocol": "MODE3",
+              "current": "AC",
+              "connectorType": "TESLA"
+            }
+          ]
+        },
+        {
+          "evseId": 2,
+          "connectors": [
+            {
+              "maxAmp": 32,
+              "phase": 3,
+              "voltage": 240,
+              "chargingProtocol": "MODE3",
+              "current": "AC",
+              "connectorType": "TESLA"
+            }
+          ]
+        }
+      ],
+      "settings": {
+        "key": "value",
+        "key2": "value2"
+      }
+    }
+  }
+]
+```
+
+### DataTransfer
+```json
+[
+]
+```
+
+### GrantPermission
+```json
+[
+]
+```
+
+### ImproveChargingStationLocation
+```json
+[
+]
+```
+
+### MoveChargingStation
+```json
+[
+]
+```
+
+### PlaceChargingStation
+```json
+[
+]
+```
+
 ### Register
 ```json
 [
