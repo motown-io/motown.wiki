@@ -11,12 +11,28 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.charging-stat
 | URL | HTTP method | Description |
 | ---- | ------------- | ----- |
 | /config/chargingstationtypes | GET | List all charging station types with attached objects |
-| /config/chargingstationtypes/{id} | GET | Get charging station type (with attached objects) by id |
+| /config/chargingstationtypes/{id} | GET | Get charging station type, with attached objects, by id |
 | /config/chargingstationtypes | POST | Create charging station type |
 | /config/chargingstationtypes/{id} | PUT | Update charging station type by id |
 | /config/chargingstationtypes/{id} | DELETE | Delete charging station type by id |
 
-### Example
+## Connector
+
+| URL | HTTP method | Description |
+| ---- | ------------- | ----- |
+| /config/connectors/{id} | GET | Get connector by id |
+| /config/connectors/{id} | PUT | Update connector by id |
+| /config/connectors/{id} | DELETE | Delete connector by id |
+
+## Evse
+
+## Manufacturer
+
+
+
+## Examples
+
+### List all charging station types
 
 ```json
 [
@@ -114,8 +130,23 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.charging-stat
    }
 ]
 ```
-## Connector
 
-## Evse
+### Get charging station type by id
 
-## Manufacturer
+
+### Create charging station type
+
+
+### Update charging station type by id
+
+
+### Delete charging station type by id
+
+
+### Get connector by id
+
+
+### Update connector by id
+
+
+### Delete connector by id
