@@ -163,3 +163,45 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-
 ]
 ```
 ## Commands
+### Register
+```json
+[
+  "Register",
+  {
+    "configuration": {
+      "evses": [
+        {
+          "evseId": 1,
+          "connectors": [
+            {
+              "maxAmp": 32,
+              "phase": 3,
+              "voltage": 240,
+              "chargingProtocol": "MODE3",
+              "current": "AC",
+              "connectorType": "TESLA"
+            }
+          ]
+        },
+        {
+          "evseId": 2,
+          "connectors": [
+            {
+              "maxAmp": 32,
+              "phase": 3,
+              "voltage": 240,
+              "chargingProtocol": "MODE3",
+              "current": "AC",
+              "connectorType": "TESLA"
+            }
+          ]
+        }
+      ],
+      "settings": {
+        "key": "value",
+        "key2": "value2"
+      }
+    }
+  }
+]
+```
