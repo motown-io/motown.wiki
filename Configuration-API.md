@@ -11,8 +11,8 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.charging-stat
 | URL | HTTP method | Description |
 | ---- | ------------- | ----- |
 | /config/chargingstationtypes | GET | List all charging station types with attached objects |
-| /config/chargingstationtypes/{id} | GET | Get charging station type, with attached objects, by id |
 | /config/chargingstationtypes | POST | Create charging station type |
+| /config/chargingstationtypes/{id} | GET | Get charging station type, with attached objects, by id |
 | /config/chargingstationtypes/{id} | PUT | Update charging station type by id |
 | /config/chargingstationtypes/{id} | DELETE | Delete charging station type by id |
 
@@ -34,7 +34,13 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.charging-stat
 
 ## Manufacturer
 
-
+| URL | HTTP method | Description |
+| ---- | ------------- | ----- |
+| /config/manufacturers | GET | List all manufacturers |
+| /config/manufacturers | POST | Create manufacturer |
+| /config/manufacturers/{id} | GET | Get manufacturer by id |
+| /config/manufacturers/{id} | PUT | Update manufacturer by id |
+| /config/manufacturers/{id} | DELETE | Delete manufacturer id |
 
 ## Examples
 
@@ -166,3 +172,17 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.charging-stat
 
 ### Delete evse by id
 
+
+### List all manufacturers
+
+
+### Get manufacturer by id
+
+
+### Create manufacturer
+
+
+### Update manufacturer by id
+
+
+### Delete manufacturer by id
