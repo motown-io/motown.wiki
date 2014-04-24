@@ -10,11 +10,11 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.charging-stat
 
 | URL | HTTP method | Description | Links |
 | ---- | ------------- | ----- | ---- |
-| /config/chargingstationtypes | GET | List all charging station types with attached objects | [Sample](wiki/Configuration-API#list-all-charging-station-types) |
-| /config/chargingstationtypes | POST | Create charging station type | [Sample](wiki/Configuration-API#create-charging-station-type) |
-| /config/chargingstationtypes/{id} | GET | Get charging station type, with attached objects, by id | [Sample](wiki/Configuration-API#get-charging-station-type-by-id) |
-| /config/chargingstationtypes/{id} | PUT | Update charging station type by id | [Sample](wiki/Configuration-API#update-charging-station-type-by-id) |
-| /config/chargingstationtypes/{id} | DELETE | Delete charging station type by id | [Sample](wiki/Configuration-API#delete-charging-station-type-by-id) |
+| /config/chargingstationtypes | GET | List all charging station types with attached objects | [Sample](Configuration-API#list-all-charging-station-types) |
+| /config/chargingstationtypes | POST | Create charging station type | [Sample](Configuration-API#create-charging-station-type) |
+| /config/chargingstationtypes/{id} | GET | Get charging station type, with attached objects, by id | [Sample](Configuration-API#get-charging-station-type-by-id) |
+| /config/chargingstationtypes/{id} | PUT | Update charging station type by id | [Sample](Configuration-API#update-charging-station-type-by-id) |
+| /config/chargingstationtypes/{id} | DELETE | Delete charging station type by id | [Sample](Configuration-API#delete-charging-station-type-by-id) |
 
 ## Connector
 
