@@ -290,12 +290,18 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-
 ### RequestClearCache
 ```json
 [
+  "ClearCache", 
+  {}
 ]
 ```
 
 ### RequestDiagnostics
 ```json
 [
+  "RequestDiagnostics", 
+  {
+    "targetLocation": "ftp://somewhere.com"
+  }
 ]
 ```
 
@@ -380,5 +386,12 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-
 ### UpdateFirmware
 ```json
 [
+  "UpdateFirmware", 
+  {
+    "location": "http://somewhere.com", 
+    "retrieveDate": "2014-06-01T09:30:00Z",
+    "numRetries": 3,
+    "retryInterval": 60
+  }
 ]
 ```
