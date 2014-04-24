@@ -8,13 +8,13 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.charging-stat
 
 ## ChargingStationType
 
-| URL | HTTP method | Description |
-| ---- | ------------- | ----- |
-| /config/chargingstationtypes | GET | List all charging station types with attached objects |
-| /config/chargingstationtypes | POST | Create charging station type |
-| /config/chargingstationtypes/{id} | GET | Get charging station type, with attached objects, by id |
-| /config/chargingstationtypes/{id} | PUT | Update charging station type by id |
-| /config/chargingstationtypes/{id} | DELETE | Delete charging station type by id |
+| URL | HTTP method | Description | |
+| ---- | ------------- | ----- | |
+| /config/chargingstationtypes | GET | List all charging station types with attached objects | [Sample](wiki/Configuration-API#list-all-charging-station-types) |
+| /config/chargingstationtypes | POST | Create charging station type | [Sample](wiki/Configuration-API#create-charging-station-type) |
+| /config/chargingstationtypes/{id} | GET | Get charging station type, with attached objects, by id | [Sample](wiki/Configuration-API#get-charging-station-type-by-id) |
+| /config/chargingstationtypes/{id} | PUT | Update charging station type by id | [Sample](wiki/Configuration-API#update-charging-station-type-by-id) |
+| /config/chargingstationtypes/{id} | DELETE | Delete charging station type by id | [Sample](wiki/Configuration-API#delete-charging-station-type-by-id) |
 
 ## Connector
 
