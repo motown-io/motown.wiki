@@ -174,6 +174,7 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-
 
 ### AddChargingStationOpeningTimes
 Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#SetChargingStationOpeningTimes) to replace the entire set of opening times.
+#### Example
 ```json
 [
   "AddChargingStationOpeningTimes", 
@@ -195,6 +196,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ```
 
 ### ChangeConfiguration
+#### Example
 ```json
 [
   [
@@ -207,6 +209,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ```
 
 ### DataTransfer
+#### Example
 ```json
 [
   "DataTransfer", 
@@ -219,6 +222,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ```
 
 ### GrantPermission
+#### Example
 ```json
 [
   "GrantPermission", 
@@ -230,6 +234,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ```
 
 ### ImproveChargingStationLocation
+#### Example
 ```json
 [
   "ImproveChargingStationLocation", 
@@ -252,6 +257,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ```
 
 ### MoveChargingStation
+#### Example
 ```json
 [
   "MoveChargingStation", 
@@ -274,6 +280,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ```
 
 ### PlaceChargingStation
+#### Example
 ```json
 [
   "PlaceChargingStation", 
@@ -296,6 +303,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ```
 
 ### Register
+#### Example
 ```json
 [
   "Register",
@@ -339,6 +347,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ```
 
 ### RequestAuthorizationListVersion
+#### Example
 ```json
 [
   "RequestAuthorizationListVersion", 
@@ -347,6 +356,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ```
 
 ### RequestCancelReservation
+#### Example
 ```json
 [
   "RequestCancelReservation", 
@@ -358,6 +368,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ```
 
 ### ChangeAvailability
+#### Example
 ```json
 [
   "ChangeAvailability", 
@@ -369,6 +380,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ```
 
 ### RequestClearCache
+#### Example
 ```json
 [
   "ClearCache", 
@@ -377,6 +389,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ```
 
 ### RequestDiagnostics
+#### Example
 ```json
 [
   "RequestDiagnostics", 
@@ -387,6 +400,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ```
 
 ### RequestGetConfiguration
+#### Example
 ```json
 [
   "RequestGetConfiguration", 
@@ -395,6 +409,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ```
 
 ### RequestReserveNow
+#### Example
 ```json
 [
   "RequestReserveNow", 
@@ -407,6 +422,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ```
 
 ### ResetChargingStation
+#### Example
 ```json
 [
   "ResetChargingStation", 
@@ -417,6 +433,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ```
 
 ### RequestStartTransaction
+#### Example
 ```json
 [
   "RequestStartTransaction",
@@ -430,6 +447,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ```
 
 ### RequestStopTransaction
+#### Example
 ```json
 [
   "RequestStopTransaction", 
@@ -440,6 +458,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ```
 
 ### RevokePermission
+#### Example
 ```json
 [
   "RevokePermission", 
@@ -451,6 +470,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ```
 
 ### SendAuthorizationList
+#### Example
 ```json
 [
   "SendAuthorizationList", 
@@ -476,6 +496,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ```
 
 ### SetChargingStationOpeningTimes
+#### Example
 ```json
 [
   "SetChargingStationOpeningTimes", 
@@ -497,6 +518,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ```
 
 ### UnlockEvse
+#### Example
 ```json
 [
   "UnlockEvse", 
@@ -510,6 +532,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ```
 
 ### UpdateChargingStationReservable
+#### Example
 ```json
 [
   "UpdateChargingStationReservable", 
@@ -520,6 +543,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ```
 
 ### UpdateFirmware
+#### Example
 ```json
 [
   "UpdateFirmware", 
