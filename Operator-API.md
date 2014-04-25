@@ -202,6 +202,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ```
 
 ### ChangeConfiguration
+Changes a single configuration key.
 #### Example
 ```json
 [
@@ -215,6 +216,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ```
 
 ### DataTransfer
+Tranfers free format data.
 #### Example
 ```json
 [
@@ -228,6 +230,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ```
 
 ### GrantPermission
+Grants the specified command-execution permission to a user.
 #### Example
 ```json
 [
@@ -309,6 +312,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ```
 
 ### Register
+Registers and accepts a Charging Station. In case the specified Charging Station does not exist yet, it will be created.
 #### Example
 ```json
 [
