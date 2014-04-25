@@ -29,6 +29,13 @@ TODO: give a short summary of the components in the list above.
 Create pages and give a more complete description of the components on the pages themselves.
 ```
 
+## Scenarios
+
+```
+TODO it would be useful to describe some common scenarios and how these 'flow' through the different components.
+TODO we might need to put this on a different page
+```
+
 ## Security
 
 ```
