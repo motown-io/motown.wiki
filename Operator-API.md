@@ -1,3 +1,9 @@
+# Functional Overview
+
+```
+TODO: give a functional overview of the Operator API. Why would people using this API use it?
+```
+
 # Versioning
 
 API versioning is done using vendor media MIME types. These are used in the `Accept` and `Content-Type` HTTP headers.
