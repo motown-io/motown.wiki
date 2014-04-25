@@ -39,7 +39,7 @@ The chosen open source license for Motown is the [_Apache License, Version 2.0_]
 
 ## Architectural requirements
 
-The [[Architecture]] page explains Motown's technical architecture in-depth. It is important to understand the architectural requirements which we took into account during the development of Motown.
+The [[Technical Architecture]] page explains Motown's technical architecture in-depth. It is important to understand the architectural requirements which we took into account during the development of Motown.
 
 - __Scalable and fail safe__. Motown needs to support the possibility of scalable and fail-safe. This does not mean that every installation of Motown is required to be scalable and fail-safe. Implementers of Motown can choose how they want to configure and deploy Motown.
 - __Keep track of history__. eMobility is a young and dynamic market. Because of this we should keep a better track of history to inform us how to pursue new opportunities and do research into the usage of charging station infrastructure.
