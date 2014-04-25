@@ -6,6 +6,10 @@ Motown's technical architecture is based on a set of principles. The most import
 
 These concepts and more are explained in [these slides](assets/slides/20140312MotownTechnicalArchitecture.pdf). Be sure to follow the links in the slides as these contain invaluable background information on the aforementioned concepts.
 
+```
+TODO describe architecture and principles used (link to explanations?)
+```
+
 ## Components
 
 Motown consists of several components. Each of these has their distinct part to play in a Motown system.
