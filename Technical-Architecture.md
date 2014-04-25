@@ -6,11 +6,29 @@ Motown's technical architecture is based on a set of principles. The most import
 
 These concepts and more are explained in [these slides](assets/slides/20140312MotownTechnicalArchitecture.pdf). Be sure to follow the links in the slides as these contain invaluable background information on the aforementioned concepts.
 
-## Modules
-TODO: add a description of the modules within Motown
+## Components
+
+Motown consists of several components. Each of these has their distinct part to play in a Motown system.
+
+* [[Motown Core]]
+* [[Operator API Add-on]]
+* [[Charging Station Configuration Add-on]]
+* [[OCPP/S 1.2 Add-on]]
+* [[OCPP/S 1.5 Add-on]]
+* [[OCPP/J 1.5 Add-on]]
+* [[VAS Add-on]]
+* [[Identification Authorization Add-on]]
+* etc.
+
+```
+TODO: give a short summary of the components in the list above.
+Create pages and give a more complete description of the components on the pages themselves.
+```
 
 ## Security
 
 ```
-TODO: describe Motown's security model. Describe what efforts we took to ensure security, what has been taken care of for implementers and what implementers need to take care of themselves.
+TODO: describe Motown's security model.
+Describe what efforts we took to ensure security, what has been taken care of for implementers and what implementers need to take care of themselves.
+
 ```
