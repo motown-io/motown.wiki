@@ -220,6 +220,11 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-
 ### GrantPermission
 ```json
 [
+  "GrantPermission", 
+  {
+    "commandClass": "io.motown.domain.api.chargingstation.AddChargingStationOpeningTimesCommand", 
+    "userIdentity": "testUser"
+  }
 ]
 ```
 
@@ -424,12 +429,21 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-
 ### RequestStopTransaction
 ```json
 [
+  "RequestStopTransaction", 
+  {
+    "id": "transId1234"
+  }
 ]
 ```
 
 ### RevokePermission
 ```json
 [
+  "RevokePermission", 
+  {
+    "commandClass": "io.motown.domain.api.chargingstation.AddChargingStationOpeningTimesCommand", 
+    "userIdentity": "testUser"
+  }
 ]
 ```
 
