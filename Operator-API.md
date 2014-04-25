@@ -312,47 +312,12 @@ Grants the specified command-execution permission to a user.
 ```
 
 ### Register
-Registers and accepts a Charging Station. In case the specified Charging Station does not exist yet, it will be created.
+Registers and accepts a Charging Station. In case the specified Charging Station does not exist yet, it will be created, registered and accepted.
 #### Example
 ```json
 [
   "Register",
-  {
-    "configuration": {
-      "evses": [
-        {
-          "evseId": 1,
-          "connectors": [
-            {
-              "maxAmp": 32,
-              "phase": 3,
-              "voltage": 240,
-              "chargingProtocol": "MODE3",
-              "current": "AC",
-              "connectorType": "TESLA"
-            }
-          ]
-        },
-        {
-          "evseId": 2,
-          "connectors": [
-            {
-              "maxAmp": 32,
-              "phase": 3,
-              "voltage": 240,
-              "chargingProtocol": "MODE3",
-              "current": "AC",
-              "connectorType": "TESLA"
-            }
-          ]
-        }
-      ],
-      "settings": {
-        "key": "value",
-        "key2": "value2"
-      }
-    }
-  }
+  {}
 ]
 ```
 
