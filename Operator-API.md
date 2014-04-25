@@ -170,7 +170,7 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-
 ## Commands
 | URL | HTTP method | Description | Links |
 | ---- | ------------- | ----- | ---- |
-| /operator-api/charging-stations/<chargingStationId>/commands | POST | Executes the given command on the charging station with the specified identifier | [Sample commands](Command examples) |
+| /operator-api/charging-stations/<chargingStationId>/commands | POST | Executes the given command on the charging station with the given chargingStationId that is enclosed in the URL | [Sample commands](Commands) |
 
 ### AddChargingStationOpeningTimes
 ```json
