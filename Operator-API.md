@@ -175,6 +175,21 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-
 ### AddChargingStationOpeningTimes
 ```json
 [
+  "AddChargingStationOpeningTimes", 
+  {
+    "openingTimes": [
+      {
+        "day": "friday", 
+        "timeStart": "12:00", 
+        "timeStop": "15:00"
+      }, 
+      {
+        "day": "friday", 
+        "timeStart": "20:00", 
+        "timeStop": "22:00"
+      }
+    ]
+  }
 ]
 ```
 
@@ -233,6 +248,22 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-
 ### MoveChargingStation
 ```json
 [
+  "MoveChargingStation", 
+  {
+    "accessibility": "Private", 
+    "address": {
+      "addressLine1": "Groeneweg 2", 
+      "addressLine2": "", 
+      "city": "Amsterdam", 
+      "country": "The Netherlands", 
+      "postalCode": "", 
+      "region": ""
+    }, 
+    "coordinates": {
+      "latitude": 51.463976, 
+      "longitude": 5.793803
+    }
+  }
 ]
 ```
 
@@ -430,6 +461,21 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-
 ### SetChargingStationOpeningTimes
 ```json
 [
+  "SetChargingStationOpeningTimes", 
+  {
+    "openingTimes": [
+      {
+        "day": "monday", 
+        "timeStart": "12:00", 
+        "timeStop": "15:00"
+      }, 
+      {
+        "day": "monday", 
+        "timeStart": "20:00", 
+        "timeStop": "22:00"
+      }
+    ]
+  }
 ]
 ```
 
