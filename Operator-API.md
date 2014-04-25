@@ -211,6 +211,22 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-
 ### ImproveChargingStationLocation
 ```json
 [
+  "ImproveChargingStationLocation", 
+  {
+    "accessibility": "Paying", 
+    "address": {
+      "addressLine1": "Markt 8", 
+      "addressLine2": "", 
+      "city": "Amsterdam", 
+      "country": "The Netherlands", 
+      "postalCode": "5751 BE", 
+      "region": ""
+    }, 
+    "coordinates": {
+      "latitude": 51.464055, 
+      "longitude": 5.794529
+    }
+  }
 ]
 ```
 
@@ -226,7 +242,14 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-
   "PlaceChargingStation", 
   {
     "accessibility": "public", 
-    "address": "Main street 21, Amsterdam", 
+    "address": {
+      "addressLine1": "Markt 8", 
+      "addressLine2": "", 
+      "city": "Amsterdam", 
+      "country": "The Netherlands", 
+      "postalCode": "5751 BE", 
+      "region": ""
+    }, 
     "coordinates": {
       "latitude": 51.464055, 
       "longitude": 5.794529
