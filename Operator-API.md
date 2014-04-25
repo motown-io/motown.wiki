@@ -223,6 +223,15 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-
 ### PlaceChargingStation
 ```json
 [
+  "PlaceChargingStation", 
+  {
+    "accessibility": "public", 
+    "address": "Main street 21, Amsterdam", 
+    "coordinates": {
+      "latitude": 51.464055, 
+      "longitude": 5.794529
+    }
+  }
 ]
 ```
 
@@ -280,12 +289,22 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-
 ### RequestCancelReservation
 ```json
 [
+  "RequestCancelReservation", 
+  {
+    "reservationId": "res1234"
+  }
 ]
+
 ```
 
 ### ChangeAvailability
 ```json
 [
+  "ChangeAvailability", 
+  {
+    "availability": "inoperative", 
+    "evseId": 1
+  }
 ]
 ```
 
@@ -316,6 +335,12 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-
 ### RequestReserveNow
 ```json
 [
+  "RequestReserveNow", 
+  {
+    "evseId": 1, 
+    "expiryDate": "2014-03-21T09:30:00Z", 
+    "identifyingToken": "token1"
+  }
 ]
 ```
 
@@ -357,6 +382,25 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-
 ### SendAuthorizationList
 ```json
 [
+  "SendAuthorizationList", 
+  {
+    "items": [
+      {
+        "status": "ACCEPTED", 
+        "token": "token1"
+      }, 
+      {
+        "status": "BLOCKED", 
+        "token": "token2"
+      }, 
+      {
+        "status": "EXPIRED", 
+        "token": "token3"
+      }
+    ], 
+    "listVersion": 1, 
+    "updateType": "FULL"
+  }
 ]
 ```
 
@@ -382,6 +426,10 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-
 ### UpdateChargingStationReservable
 ```json
 [
+  "UpdateChargingStationReservable", 
+  {
+    "reservable": false
+  }
 ]
 ```
 
