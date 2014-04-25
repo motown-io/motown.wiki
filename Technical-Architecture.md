@@ -8,3 +8,9 @@ These concepts and more are explained in [these slides](assets/slides/20140312Mo
 
 ## Modules
 TODO: add a description of the modules within Motown
+
+## Security
+
+```
+TODO: describe Motown's security model. Describe what efforts we took to ensure security, what has been taken care of for implementers and what implementers need to take care of themselves.
+```
