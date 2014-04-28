@@ -230,7 +230,7 @@ Tranfers free format data.
 ```
 
 ### GrantPermission
-Grants the specified command-execution permission to a user.
+Grants the specified command-execution permission to a user. See [RevokePermission](#revokepermission) for revocation of permissions. 
 #### Example
 ```json
 [
@@ -266,6 +266,7 @@ Grants the specified command-execution permission to a user.
 ```
 
 ### MoveChargingStation
+Changes the address and the coordinates.
 #### Example
 ```json
 [
@@ -322,6 +323,7 @@ Registers and accepts a Charging Station. In case the specified Charging Station
 ```
 
 ### RequestAuthorizationListVersion
+Requests the version of the local authorization list at the Charging Station. 
 #### Example
 ```json
 [
@@ -331,6 +333,7 @@ Registers and accepts a Charging Station. In case the specified Charging Station
 ```
 
 ### RequestCancelReservation
+Requests the cancellation of a reservation
 #### Example
 ```json
 [
@@ -339,10 +342,10 @@ Registers and accepts a Charging Station. In case the specified Charging Station
     "reservationId": "res1234"
   }
 ]
-
 ```
 
 ### ChangeAvailability
+Sets the availability of a specific EVSE at the Charging Station (operative, inoperative)
 #### Example
 ```json
 [
