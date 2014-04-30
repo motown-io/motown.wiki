@@ -10,6 +10,23 @@ API versioning is done using vendor media MIME types. These are used in the `Acc
 
 The Operator API version 1 MIME type is `application/vnd.io.motown.charging-station-configuration-api-v1+json`.
 
+# Paging
+
+Some API's support paging. When calling an API that supports paging the following request parameters can be passed:
+
+- offset: the starting point for the return data. The lowest offset possible is 0
+- limit: the maximum number of elements that should be returned
+
+If the parameters are not passed a default value will be used.
+
+The requests samples will not show the request parameters for paging. Paged responses contain 'previous', 'next', 'first' and 'last' URL's to navigate through the set of resources.
+
+Examples:
+| --- | --- |
+| /config/chargingstationtypes?offset=0&limit=10 | returns the first 10 charging station types. |
+| /config/chargingstationtypes?limit=10 | same as previous. |
+| /config/chargingstationtypes?offset=10&limit=10 | returns charging station types 11 - 20. |
+
 # Resources
 
 ## ChargingStationType
@@ -63,6 +80,8 @@ A connector is an independently operated and managed electrical outlet on an EVS
 | /config/chargingstationtypes/{id}/evses/{id}/connectors/{id} | DELETE | Delete connector by id | [Sample](Configuration-API#delete-connector-by-id) |
 
 ## Manufacturer
+
+The manufacturer of the charging station type.
 
 | URL | HTTP method | Description | Links |
 | ---- | ------------- | ----- | ---- |
