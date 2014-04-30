@@ -22,6 +22,7 @@ If the parameters are not passed a default value will be used.
 The requests samples will not show the request parameters for paging. Paged responses contain 'previous', 'next', 'first' and 'last' URL's to navigate through the set of resources.
 
 Examples:
+| URL | Explanation |
 | --- | --- |
 | /config/chargingstationtypes?offset=0&limit=10 | returns the first 10 charging station types. |
 | /config/chargingstationtypes?limit=10 | same as previous. |
