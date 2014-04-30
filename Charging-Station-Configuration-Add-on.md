@@ -19,6 +19,45 @@ Summary of the flow:
 
 # Configuring the add-on
 
+## JPA
+
+Make sure a JPA entity manager factory is running.
+
+The JPA entities reside in package: io.motown.chargingstationconfiguration.viewmodel.persistence.entities.
+
+The repositories reside in package: io.motown.chargingstationconfiguration.viewmodel.persistence.repositories.
+
+As with all configuration samples, Spring is not required but it makes configuration a lot easier. A sample configuration of JPA in this add-on:
+
+```xml
+<!-- in-memory data source as a sample -->
+<jdbc:embedded-database id="dataSource" type="HSQL">
+    <jdbc:script location="classpath*:META-INF/hsqldb/schema.sql" />
+    <!-- initialData.sql contains some dummy values to be able to use the charging station configuration add-on -->
+    <jdbc:script location="classpath*:META-INF/hsqldb/initialData.sql" />
+</jdbc:embedded-database>
+
+<bean id="entityManagerFactory" class="org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean">
+    <property name="dataSource" ref="dataSource"/>
+    <property name="packagesToScan" value="io.motown.chargingstationconfiguration.viewmodel.persistence"/>
+    <property name="jpaVendorAdapter">
+        <bean class="org.springframework.orm.jpa.vendor.HibernateJpaVendorAdapter">
+            <property name="database" value="HSQL"/>
+            <property name="generateDdl" value="true"/>
+        </bean>
+    </property>
+</bean>
+
+<!-- the repository beans can be used for setter injection on the domain service -->
+<bean id="chargingStationRepository" class="io.motown.chargingstationconfiguration.viewmodel.persistence.repositories.ChargingStationTypeRepository">
+    <property name="entityManagerFactory" ref="entityManagerFactory" />
+</bean>
+
+<bean id="manufacturerRepository" class="io.motown.chargingstationconfiguration.viewmodel.persistence.repositories.ManufacturerRepository">
+    <property name="entityManagerFactory" ref="entityManagerFactory" />
+</bean>
+```
+
 # API
 
 A description of the API can be found [here](Configuration-API).
