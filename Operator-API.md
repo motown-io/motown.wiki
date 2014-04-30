@@ -22,7 +22,7 @@ The API has built in pagination. When retrieving resources, the response contain
 
 ## ChargingStation
 
-### Example
+### Example response
 
 ```json
 [
@@ -133,7 +133,7 @@ The API has built in pagination. When retrieving resources, the response contain
 
 ## Transaction
 
-### Example
+### Example response
 
 ```json
 [
@@ -217,7 +217,7 @@ The API has built in pagination. When retrieving resources, the response contain
 
 ### AddChargingStationOpeningTimes
 Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#setchargingstationopeningtimes) to replace the entire set of opening times.
-#### Example
+#### Example request
 ```json
 [
   "AddChargingStationOpeningTimes", 
@@ -240,7 +240,7 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 
 ### ChangeConfiguration
 Changes a single configuration key.
-#### Example
+#### Example request
 ```json
 [
   [
@@ -254,7 +254,7 @@ Changes a single configuration key.
 
 ### DataTransfer
 Tranfers free format data to the charging station.
-#### Example
+#### Example request
 ```json
 [
   "DataTransfer", 
@@ -280,8 +280,8 @@ Grants the specified command-execution permission to a user. See [RevokePermissi
 ```
 
 ### ImproveChargingStationLocation
-Modifies the charging station accessibility, address and coordinates.
-#### Example
+Improves the location information of an existing Charging Station.
+#### Example request
 ```json
 [
   "ImproveChargingStationLocation", 
@@ -304,8 +304,8 @@ Modifies the charging station accessibility, address and coordinates.
 ```
 
 ### MoveChargingStation
-Modifies the charging station accessibility, address and coordinates.
-#### Example
+Modifies the charging station accessibility, address and coordinates upon relocating a Charging Station.
+#### Example request
 ```json
 [
   "MoveChargingStation", 
@@ -328,7 +328,8 @@ Modifies the charging station accessibility, address and coordinates.
 ```
 
 ### PlaceChargingStation
-#### Example
+Specifies the accessibility, address and coordinates upon initial placement of the Charging Station.
+#### Example request
 ```json
 [
   "PlaceChargingStation", 
@@ -352,7 +353,7 @@ Modifies the charging station accessibility, address and coordinates.
 
 ### Register
 Registers and accepts a Charging Station. In case the specified Charging Station does not exist yet, it will be created, registered and accepted.
-#### Example
+#### Example request
 ```json
 [
   "Register",
@@ -362,7 +363,7 @@ Registers and accepts a Charging Station. In case the specified Charging Station
 
 ### RequestAuthorizationListVersion
 Requests the version of the local authorization list at the Charging Station. 
-#### Example
+#### Example request
 ```json
 [
   "RequestAuthorizationListVersion", 
@@ -371,8 +372,8 @@ Requests the version of the local authorization list at the Charging Station.
 ```
 
 ### RequestCancelReservation
-Requests the cancellation of a reservation
-#### Example
+Requests the cancellation of a reservation.
+#### Example request
 ```json
 [
   "RequestCancelReservation", 
@@ -384,7 +385,7 @@ Requests the cancellation of a reservation
 
 ### ChangeAvailability
 Sets the availability of a specific EVSE at the Charging Station (operative, inoperative)
-#### Example
+#### Example request
 ```json
 [
   "ChangeAvailability", 
@@ -396,7 +397,8 @@ Sets the availability of a specific EVSE at the Charging Station (operative, ino
 ```
 
 ### RequestClearCache
-#### Example
+Requests a clearing of the Charging Station's local authorization list
+#### Example request
 ```json
 [
   "ClearCache", 
@@ -405,7 +407,8 @@ Sets the availability of a specific EVSE at the Charging Station (operative, ino
 ```
 
 ### RequestDiagnostics
-#### Example
+Requests the charging station to send diagnostics information to the specified target location.
+#### Example request
 ```json
 [
   "RequestDiagnostics", 
@@ -416,7 +419,8 @@ Sets the availability of a specific EVSE at the Charging Station (operative, ino
 ```
 
 ### RequestGetConfiguration
-#### Example
+Requests the Charging Station's configuration information. In case no keys are provided, all configuration key value pairs will be returned.
+#### Example request
 ```json
 [
   "RequestGetConfiguration", 
