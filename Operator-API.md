@@ -429,6 +429,7 @@ Requests the Charging Station's configuration information. In case no keys are p
 ```
 
 ### RequestReserveNow
+Requests a reservation for the time up to the given expiry date.
 #### Example
 ```json
 [
@@ -442,6 +443,7 @@ Requests the Charging Station's configuration information. In case no keys are p
 ```
 
 ### ResetChargingStation
+Requests a soft or hard reset of the Charging Station.
 #### Example
 ```json
 [
@@ -453,6 +455,7 @@ Requests the Charging Station's configuration information. In case no keys are p
 ```
 
 ### RequestStartTransaction
+Requests a remote start transaction.
 #### Example
 ```json
 [
@@ -467,6 +470,7 @@ Requests the Charging Station's configuration information. In case no keys are p
 ```
 
 ### RequestStopTransaction
+Requests a remote stop transaction
 #### Example
 ```json
 [
@@ -478,6 +482,7 @@ Requests the Charging Station's configuration information. In case no keys are p
 ```
 
 ### RevokePermission
+Revokes a user permission.
 #### Example
 ```json
 [
@@ -490,6 +495,7 @@ Requests the Charging Station's configuration information. In case no keys are p
 ```
 
 ### SendAuthorizationList
+Sends a differential or full list of authorization tokens that the Charging Station should store in it's local authorization list.
 #### Example
 ```json
 [
@@ -516,6 +522,7 @@ Requests the Charging Station's configuration information. In case no keys are p
 ```
 
 ### SetChargingStationOpeningTimes
+Replaces the set of opening times.
 #### Example
 ```json
 [
@@ -538,6 +545,7 @@ Requests the Charging Station's configuration information. In case no keys are p
 ```
 
 ### UnlockEvse
+Unlocks an EVSE.
 #### Example
 ```json
 [
@@ -552,6 +560,7 @@ Requests the Charging Station's configuration information. In case no keys are p
 ```
 
 ### UpdateChargingStationReservable
+Updates the indicator that marks a Charging Station reservable or not.
 #### Example
 ```json
 [
@@ -563,6 +572,7 @@ Requests the Charging Station's configuration information. In case no keys are p
 ```
 
 ### UpdateFirmware
+Updates the firmware.
 #### Example
 ```json
 [
