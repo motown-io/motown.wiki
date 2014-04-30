@@ -23,9 +23,13 @@ Summary of the flow:
 
 Make sure a JPA entity manager factory is running.
 
-The JPA entities reside in package: io.motown.chargingstationconfiguration.viewmodel.persistence.entities.
+The JPA entities reside in package
 
-The repositories reside in package: io.motown.chargingstationconfiguration.viewmodel.persistence.repositories.
+- io.motown.chargingstationconfiguration.viewmodel.persistence.entities.
+
+The repositories reside in package
+
+- io.motown.chargingstationconfiguration.viewmodel.persistence.repositories.
 
 As with all configuration samples, Spring is not required but it makes configuration a lot easier. A sample configuration of JPA in this add-on:
 
@@ -49,7 +53,7 @@ As with all configuration samples, Spring is not required but it makes configura
 </bean>
 
 <!-- the repository beans can be used for setter injection on the domain service -->
-<bean id="chargingStationRepository" class="io.motown.chargingstationconfiguration.viewmodel.persistence.repositories.ChargingStationTypeRepository">
+<bean id="chargingStationTypeRepository" class="io.motown.chargingstationconfiguration.viewmodel.persistence.repositories.ChargingStationTypeRepository">
     <property name="entityManagerFactory" ref="entityManagerFactory" />
 </bean>
 
@@ -58,6 +62,85 @@ As with all configuration samples, Spring is not required but it makes configura
 </bean>
 ```
 
-# API
+## Domain service
 
-A description of the API can be found [here](Configuration-API).
+The domain service contains the logic for accessing the repositories. The class is: io.motown.chargingstationconfiguration.viewmodel.domain.DomainService
+
+Sample configuration:
+
+```xml
+<bean id="domainService" class="io.motown.chargingstationconfiguration.viewmodel.domain.DomainService">
+    <!-- repositories mentioned in other sample -->
+    <property name="chargingStationTypeRepository" ref="chargingStationTypeRepository" />
+    <property name="manufacturerRepository" ref="manufacturerRepository" />
+</bean>
+```
+
+## Event listener
+
+The add-on listens to UnconfiguredChargingStationBootedEvent. But it only does that if the event listener is active and configured. The event listener class is io.motown.chargingstationconfiguration.app.ConfigurationEventListener and requires access to a command gateway.
+
+A sample configuration is:
+
+```xml
+<!-- make sure the EventHandler is configured to receive events -->
+<axon:annotation-config/>
+
+<bean class="io.motown.chargingstationconfiguration.app.ConfigurationEventListener">
+    <property name="commandGateway" ref="commandGateway" />
+    <!-- domain service mentioned in other sample -->
+    <property name="domainService" ref="domainService" />
+    <!-- add-on id is a string value which is used to identify an add-on once multiple add-ons of the same type are running -->
+    <property name="addOnId" value="1" />
+</bean>
+```
+
+## API
+
+The add-on comes with a JSON REST API. The API can be used to list, create, update and delete configuration resources. The JSON REST API consists of 4 resources the provide access to the configuration items, they are located in package: io.motown.chargingstationconfiguration.viewmodel.restapi.
+
+A more detailed description of the API can be found [here](Configuration-API).
+
+Sample Spring configuration:
+
+```xml
+<bean class="io.motown.chargingstationconfiguration.viewmodel.restapi.ChargingStationTypeResource">
+    <!-- domain service mentioned in other sample -->
+    <property name="domainService" ref="domainService" />
+</bean>
+
+<bean class="io.motown.chargingstationconfiguration.viewmodel.restapi.ConnectorResource">
+    <property name="domainService" ref="domainService" />
+</bean>
+
+<bean class="io.motown.chargingstationconfiguration.viewmodel.restapi.EvseResource">
+    <property name="domainService" ref="domainService" />
+</bean>
+
+<bean class="io.motown.chargingstationconfiguration.viewmodel.restapi.ManufacturerResource">
+    <property name="domainService" ref="domainService" />
+</bean>
+```
+
+Sample web.xml configuration using Jersey:
+
+```xml
+<servlet>
+    <servlet-name>JerseyConfigurationApiServlet</servlet-name>
+    <servlet-class>com.sun.jersey.spi.spring.container.servlet.SpringServlet</servlet-class>
+    <load-on-startup>1</load-on-startup>
+    <init-param>
+        <param-name>com.sun.jersey.config.property.packages</param-name>
+        <param-value>io.motown.chargingstationconfiguration.viewmodel.restapi</param-value>
+    </init-param>
+    <init-param>
+        <param-name>com.sun.jersey.api.json.POJOMappingFeature</param-name>
+        <param-value>true</param-value>
+    </init-param>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>JerseyConfigurationApiServlet</servlet-name>
+    <url-pattern>/rest/config/*</url-pattern>
+</servlet-mapping>
+```
