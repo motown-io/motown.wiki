@@ -14,8 +14,11 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-
 
 | URL | HTTP method | Description | Links |
 | ---- | ------------- | ----- | ---- |
-| /operator-api/charging-stations/ | GET | Retrieves all charging stations, including the ones that are not accepted or configured | [Sample](#chargingStation) |
-| /operator-api/transactions/ | GET | Retrieves all transactions | [Sample](#transaction) |
+| /operator-api/charging-stations/ | GET | Retrieves a paginated set of charging stations, including the ones that are not accepted or configured | [Sample](#chargingStation) |
+| /operator-api/transactions/ | GET | Retrieves a paginated set of transactions | [Sample](#transaction) |
+
+### Pagination
+The API has built in pagination. When retrieving resources, the response contains 'previous', 'next', 'first' and 'last' URL's to navigate through the set of resources.
 
 ## ChargingStation
 
