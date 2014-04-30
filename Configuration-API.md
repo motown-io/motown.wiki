@@ -33,13 +33,26 @@ The code and manufacturer are used to find the configuration for a charging stat
 
 ## Evse
 
+The logical unit in a charging station that supplies electric energy via a connector for recharging. An evse can have one or multiple connectors.
+
 | URL | HTTP method | Description | Links |
 | ---- | ------------- | ----- | ---- |
-| /config/evses/{id} | GET | Get Evse by id | [Sample](Configuration-API#get-evse-by-id) |
-| /config/evses/{id} | PUT | Update Evse by id | [Sample](Configuration-API#update-evse-by-id) |
-| /config/evses/{id} | DELETE | Delete Evse by id | [Sample](Configuration-API#delete-evse-by-id) |
+| /config/chargingstationtypes/{id}/evses | GET | Get all evses for a charging station type | [Sample](Configuration-API#get-evses) |
+| /config/chargingstationtypes/{id}/evses | POST | Create evse | [Sample](Configuration-API#create-evse) |
+| /config/chargingstationtypes/{id}/evses/{id} | GET | Get evse by id | [Sample](Configuration-API#get-evse-by-id) |
+| /config/chargingstationtypes/{id}/evses/{id} | PUT | Update evse by id | [Sample](Configuration-API#update-evse-by-id) |
+| /config/chargingstationtypes/{id}/evses/{id} | DELETE | Delete evse by id | [Sample](Configuration-API#delete-evse-by-id) |
 
 ## Connector
+
+A connector is an independently operated and managed electrical outlet on an EVSE. This corresponds to a single physical outlet. The connector contains the properties of the physical outlet:
+
+- maximum amperage
+- phase
+- voltage
+- charging protocol
+- current
+- connector type
 
 | URL | HTTP method | Description | Links |
 | ---- | ------------- | ----- | ---- |
@@ -487,6 +500,18 @@ Empty
 
 #### Response
 Empty
+
+### Get evses
+
+#### Request
+
+#### Response
+
+### Create evse
+
+#### Request
+
+#### Response
 
 ### Get evse by id
 
