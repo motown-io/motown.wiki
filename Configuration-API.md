@@ -1,8 +1,8 @@
 # Functional Overview
 
-```
-TODO: give a functional overview of the Operator API. Why would people using this API use it?
-```
+The charging station configuration API is the interface to the charging station configuration add-on. The details of the add-on and the proces of configuring a charging station can be found [here](Charging-Station-Configuration-Add-on).
+
+This API can be used to create, get, update and delete configuration resources.
 
 # Versioning
 
@@ -13,6 +13,15 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.charging-stat
 # Resources
 
 ## ChargingStationType
+
+The charging station type is the main resource in the configuration. It contains the following:
+
+- id of the configuration
+- a code
+- a reference to a manufacturer
+- a set of evses
+
+The code and manufacturer are used to find the configuration for a charging station. The process of configuring a charging station is described [here](Charging-Station-Configuration-Add-on). 
 
 | URL | HTTP method | Description | Links |
 | ---- | ------------- | ----- | ---- |
