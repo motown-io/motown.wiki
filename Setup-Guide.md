@@ -26,6 +26,7 @@ No third party applications like message brokers or database servers are require
 - [Charging station Configuration API][simple-config-api] ([[API documentation|Configuration-API]])
 - [OCPP/S 1.2][simple-ocpps12] - [WSDL][simple-ocpps12-wsdl]
 - [OCPP/S 1.5][simple-ocpps15] - [WSDL][simple-ocpps15-wsdl]
+- OCPP/J 1.5, [ws://localhost:8089/websockets][simple-ocppj15] - Example for charging station with identity _CS001_, [ws://localhost:8089/websockets/CS001][simple-ocppj15-example]
 - [VAS][simple-vas] - [WSDL][simple-vas-wsdl]
 
 ### Charging station configuration
@@ -77,6 +78,8 @@ The distributed sample runs the functional endpoints at:
 [simple-ocpps12-wsdl]: http://localhost:8089/services/centralSystemServiceOcpp12?wsdl
 [simple-ocpps15]: http://localhost:8089/services/centralSystemServiceOcpp15
 [simple-ocpps15-wsdl]: http://localhost:8089/services/centralSystemServiceOcpp15?wsdl
+[simple-ocppj15]: ws://localhost:8089/websockets
+[simple-ocppj15-example]: ws://localhost:8089/websockets/CS001
 [simple-vas]: http://localhost:8089/services/vasPublisherService
 [simple-vas-wsdl]: http://localhost:8089/services/vasPublisherService?wsdl
 [rabbitmq]: http://www.rabbitmq.com/ "RabbitMQ - Messaging that just works"
