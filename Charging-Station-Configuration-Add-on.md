@@ -64,7 +64,7 @@ As with all configuration samples, Spring is not required but it makes configura
 
 ## Domain service
 
-The domain service contains the logic for accessing the repositories. The class is: io.motown.chargingstationconfiguration.viewmodel.domain.DomainService
+The domain service contains the logic for accessing the repositories. The class is: io.motown.chargingstationconfiguration.viewmodel.domain.DomainService. The charging station type and manufacturer repository should be injected into the domain service.
 
 Sample configuration:
 
