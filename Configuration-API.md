@@ -1,6 +1,6 @@
 # Functional Overview
 
-The charging station configuration API is the interface to the charging station configuration add-on. The details of the add-on and the proces of configuring a charging station can be found [here](Charging-Station-Configuration-Add-on).
+The charging station configuration API is a JSON REST API to the charging station configuration add-on. The details of the add-on and the proces of configuring a charging station can be found [here](Charging-Station-Configuration-Add-on).
 
 This API can be used to create, get, update and delete configuration resources.
 
@@ -31,14 +31,6 @@ The code and manufacturer are used to find the configuration for a charging stat
 | /config/chargingstationtypes/{id} | PUT | Update charging station type by id | [Sample](Configuration-API#update-charging-station-type-by-id) |
 | /config/chargingstationtypes/{id} | DELETE | Delete charging station type by id | [Sample](Configuration-API#delete-charging-station-type-by-id) |
 
-## Connector
-
-| URL | HTTP method | Description | Links |
-| ---- | ------------- | ----- | ---- |
-| /config/connectors/{id} | GET | Get connector by id | [Sample](Configuration-API#get-connector-by-id) |
-| /config/connectors/{id} | PUT | Update connector by id | [Sample](Configuration-API#update-connector-by-id) |
-| /config/connectors/{id} | DELETE | Delete connector by id | [Sample](Configuration-API#delete-connector-by-id) |
-
 ## Evse
 
 | URL | HTTP method | Description | Links |
@@ -46,6 +38,16 @@ The code and manufacturer are used to find the configuration for a charging stat
 | /config/evses/{id} | GET | Get Evse by id | [Sample](Configuration-API#get-evse-by-id) |
 | /config/evses/{id} | PUT | Update Evse by id | [Sample](Configuration-API#update-evse-by-id) |
 | /config/evses/{id} | DELETE | Delete Evse by id | [Sample](Configuration-API#delete-evse-by-id) |
+
+## Connector
+
+| URL | HTTP method | Description | Links |
+| ---- | ------------- | ----- | ---- |
+| /config/chargingstationtypes/{id}/evses/{id}/connectors | GET | Get all connectors for a evse | [Sample](Configuration-API#get-connectors) |
+| /config/chargingstationtypes/{id}/evses/{id}/connectors | POST | Create connector | [Sample](Configuration-API#create-connector) |
+| /config/chargingstationtypes/{id}/evses/{id}/connectors/{id} | GET | Get connector by id | [Sample](Configuration-API#get-connector-by-id) |
+| /config/chargingstationtypes/{id}/evses/{id}/connectors/{id} | PUT | Update connector by id | [Sample](Configuration-API#update-connector-by-id) |
+| /config/chargingstationtypes/{id}/evses/{id}/connectors/{id} | DELETE | Delete connector by id | [Sample](Configuration-API#delete-connector-by-id) |
 
 ## Manufacturer
 
@@ -419,6 +421,18 @@ Empty
 
 #### Response
 Empty
+
+### Get connectors
+
+#### Request
+
+#### Response
+
+### Create connector
+
+#### Request
+
+#### Response
 
 ### Get connector by id
 
