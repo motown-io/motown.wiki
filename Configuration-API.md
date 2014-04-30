@@ -45,7 +45,7 @@ The logical unit in a charging station that supplies electric energy via a conne
 
 ## Connector
 
-A connector is an independently operated and managed electrical outlet on an EVSE. This corresponds to a single physical outlet. The connector contains the properties of the physical outlet:
+A connector is an independently operated and managed electrical outlet on an evse. This corresponds to a single physical outlet. The connector contains the properties of the physical outlet:
 
 - maximum amperage
 - phase
