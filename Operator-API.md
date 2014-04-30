@@ -23,91 +23,108 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-
 
 ```json
 [
-   {
-      "id":"MOTOWN001",
-      "protocol":"OCPPS15",
-      "accepted":true,
-      "reservable":false,
-      "latitude":51.464055,
-      "longitude":5.794529,
-      "addressLine1":"Helmondseweg 2",
-      "addressLine2":"",
-      "postalCode":"",
-      "city":"Deurne",
-      "region":"",
-      "country":"The Netherlands",
-      "accessibility":"PUBLIC",
-      "availability":"OPERATIVE",
-      "status":"AVAILABLE",
-      "attributes":{
-         "anAttribute":true,
-         "anotherAttribute":"This is a string!"
-      },
-      "configurationItems":{
-         "HeartBeatInterval":900,
-         "ResetRetries":3
-      },
-      "evses":[
-         {
-            "id":"1",
-            "status":"AVAILABLE",
-            "availability":"OPERATIVE",
-            "connectors":[
-               {
-                  "maxAmp":11,
-                  "phase":3,
-                  "voltage":1,
-                  "chargingProtocol":"MODE3",
-                  "current":"AC",
-                  "type":"C_TYPE_2"
-               },
-               {
-                  "maxAmp":11,
-                  "phase":3,
-                  "voltage":1,
-                  "chargingProtocol":"MODE3",
-                  "current":"AC",
-                  "type":"TESLA"
-               }
-            ]
-         },
-         {
-            "id":"2",
-            "status":"OCCUPIED",
-            "availability":"OPERATIVE",
-            "connectors":[
-               {
-                  "maxAmp":11,
-                  "phase":3,
-                  "voltage":1,
-                  "chargingProtocol":"MODE3",
-                  "current":"AC",
-                  "type":"C_TYPE_2"
-               },
-               {
-                  "maxAmp":11,
-                  "phase":3,
-                  "voltage":1,
-                  "chargingProtocol":"MODE3",
-                  "current":"AC",
-                  "type":"TESLA"
-               }
-            ]
-         }
-      ],
-      "openingTimes":[
-         {
-            "day":"MONDAY",
-            "timeStart":"09:00",
-            "timeStop":"17:00"
-         },
-         {
-            "day":"TUESDAY",
-            "timeStart":"09:00",
-            "timeStop":"17:00"
-         }
-      ]
-   }
+{
+  "href": "/operator-api/charging-stations/?offset=1&limit=10", 
+  "previous": {
+    "href": "/operator-api/charging-stations/?offset=0&limit=10"
+  },
+  "next": {
+    "href": "/operator-api/charging-stations/?offset=2&limit=10"
+  },
+  "first": {
+    "href": "/operator-api/charging-stations/?offset=0&limit=10"
+  }, 
+  "last": {
+    "href": "/operator-api/charging-stations/?offset=4&limit=10"
+  },
+  "elements": [
+    {
+      "accepted": true, 
+      "accessibility": "PUBLIC", 
+      "addressLine1": "Helmondseweg 2", 
+      "addressLine2": "", 
+      "attributes": {
+        "anAttribute": true, 
+        "anotherAttribute": "This is a string!"
+      }, 
+      "availability": "OPERATIVE", 
+      "city": "Deurne", 
+      "configurationItems": {
+        "HeartBeatInterval": 900, 
+        "ResetRetries": 3
+      }, 
+      "country": "The Netherlands", 
+      "evses": [
+        {
+          "availability": "OPERATIVE", 
+          "connectors": [
+            {
+              "chargingProtocol": "MODE3", 
+              "current": "AC", 
+              "maxAmp": 11, 
+              "phase": 3, 
+              "type": "C_TYPE_2", 
+              "voltage": 1
+            }, 
+            {
+              "chargingProtocol": "MODE3", 
+              "current": "AC", 
+              "maxAmp": 11, 
+              "phase": 3, 
+              "type": "TESLA", 
+              "voltage": 1
+            }
+          ], 
+          "id": "1", 
+          "status": "AVAILABLE"
+        }, 
+        {
+          "availability": "OPERATIVE", 
+          "connectors": [
+            {
+              "chargingProtocol": "MODE3", 
+              "current": "AC", 
+              "maxAmp": 11, 
+              "phase": 3, 
+              "type": "C_TYPE_2", 
+              "voltage": 1
+            }, 
+            {
+              "chargingProtocol": "MODE3", 
+              "current": "AC", 
+              "maxAmp": 11, 
+              "phase": 3, 
+              "type": "TESLA", 
+              "voltage": 1
+            }
+          ], 
+          "id": "2", 
+          "status": "OCCUPIED"
+        }
+      ], 
+      "id": "MOTOWN001", 
+      "latitude": 51.464055, 
+      "longitude": 5.794529, 
+      "openingTimes": [
+        {
+          "day": "MONDAY", 
+          "timeStart": "09:00", 
+          "timeStop": "17:00"
+        }, 
+        {
+          "day": "TUESDAY", 
+          "timeStart": "09:00", 
+          "timeStop": "17:00"
+        }
+      ], 
+      "postalCode": "", 
+      "protocol": "OCPPS15", 
+      "region": "", 
+      "reservable": false, 
+      "status": "AVAILABLE"
+    }
+  ]
+}
 ]
 ```
 
@@ -117,60 +134,77 @@ The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-
 
 ```json
 [
-   {
-      "id":"MOTOWN003_OCPPS15_1",
-      "chargingStationId":"MOTOWN003",
-      "evseId":"1",
-      "idTag":"12345AF",
-      "meterStart":1,
-      "started":"2014-04-14T12:00:52:000Z",
-      "meterValues":[
-         {
-            "timestamp":"2014-04-14T12:00:52:000Z",
-            "wattHour":1
-         },
-         {
-            "timestamp":"2014-04-14T12:01:52:000Z",
-            "wattHour":10
-         }
-      ]
-   },
-   {
-      "id":"MOTOWN003_OCPPS15_2",
-      "chargingStationId":"MOTOWN004",
-      "evseId":"1",
-      "idTag":"54321AF",
-      "meterStart":1,
-      "meterStop":400,
-      "started":"2014-04-14T12:00:52:000Z",
-      "stopped":"2014-04-14T11:58:59:000Z",
-      "meterValues":[
-         {
-            "timestamp":"2014-04-14T12:00:52:000Z",
-            "wattHour":1
-         },
-         {
-            "timestamp":"2014-04-14T12:01:52:000Z",
-            "wattHour":10
-         },
-         {
-            "timestamp":"2014-04-14T12:02:52:000Z",
-            "wattHour":20
-         },
-         {
-            "timestamp":"2014-04-14T12:03:52:000Z",
-            "wattHour":30
-         },
-         {
-            "timestamp":"2014-04-14T12:04:52:000Z",
-            "wattHour":40
-         },
-         {
-            "timestamp":"2014-04-14T12:05:52:000Z",
-            "wattHour":50
-         }
-      ]
-   }
+{
+  "href": "/operator-api/charging-stations/?offset=1&limit=10", 
+  "previous": {
+    "href": "/operator-api/charging-stations/?offset=0&limit=10"
+  },
+  "next": {
+    "href": "/operator-api/transactions/?offset=2&limit=10"
+  },
+  "first": {
+    "href": "/operator-api/transactions/?offset=0&limit=10"
+  }, 
+  "last": {
+    "href": "/operator-api/transactions/?offset=4&limit=10"
+  }, 
+  "elements": [
+    {
+      "chargingStationId": "MOTOWN003", 
+      "evseId": "1", 
+      "id": "MOTOWN003_OCPPS15_1", 
+      "idTag": "12345AF", 
+      "meterStart": 1, 
+      "meterValues": [
+        {
+          "timestamp": "2014-04-14T12:00:52:000Z", 
+          "wattHour": 1
+        }, 
+        {
+          "timestamp": "2014-04-14T12:01:52:000Z", 
+          "wattHour": 10
+        }
+      ], 
+      "started": "2014-04-14T12:00:52:000Z"
+    }, 
+    {
+      "chargingStationId": "MOTOWN004", 
+      "evseId": "1", 
+      "id": "MOTOWN003_OCPPS15_2", 
+      "idTag": "54321AF", 
+      "meterStart": 1, 
+      "meterStop": 400, 
+      "meterValues": [
+        {
+          "timestamp": "2014-04-14T12:00:52:000Z", 
+          "wattHour": 1
+        }, 
+        {
+          "timestamp": "2014-04-14T12:01:52:000Z", 
+          "wattHour": 10
+        }, 
+        {
+          "timestamp": "2014-04-14T12:02:52:000Z", 
+          "wattHour": 20
+        }, 
+        {
+          "timestamp": "2014-04-14T12:03:52:000Z", 
+          "wattHour": 30
+        }, 
+        {
+          "timestamp": "2014-04-14T12:04:52:000Z", 
+          "wattHour": 40
+        }, 
+        {
+          "timestamp": "2014-04-14T12:05:52:000Z", 
+          "wattHour": 50
+        }
+      ], 
+      "started": "2014-04-14T12:00:52:000Z", 
+      "stopped": "2014-04-14T11:58:59:000Z"
+    }
+  ]
+}
 ]
 ```
 ## Commands
@@ -216,7 +250,7 @@ Changes a single configuration key.
 ```
 
 ### DataTransfer
-Tranfers free format data.
+Tranfers free format data to the charging station.
 #### Example
 ```json
 [
@@ -243,6 +277,7 @@ Grants the specified command-execution permission to a user. See [RevokePermissi
 ```
 
 ### ImproveChargingStationLocation
+Modifies the charging station accessibility, address and coordinates.
 #### Example
 ```json
 [
@@ -266,7 +301,7 @@ Grants the specified command-execution permission to a user. See [RevokePermissi
 ```
 
 ### MoveChargingStation
-Changes the address and the coordinates.
+Modifies the charging station accessibility, address and coordinates.
 #### Example
 ```json
 [
