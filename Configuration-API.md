@@ -44,11 +44,11 @@ The code and manufacturer are used to find the configuration for a charging stat
 
 | URL | HTTP method | Paging | Description | Links |
 | ---- | ------------- | :---: | ----- | ---- |
-| /config/chargingstationtypes | GET | X | List all charging station types with attached objects | [Sample](Configuration-API#list-all-charging-station-types) |
-| /config/chargingstationtypes | POST | | Create charging station type | [Sample](Configuration-API#create-charging-station-type) |
-| /config/chargingstationtypes/{id} | GET | | Get charging station type, with attached objects, by id | [Sample](Configuration-API#get-charging-station-type-by-id) |
-| /config/chargingstationtypes/{id} | PUT | | Update charging station type by id | [Sample](Configuration-API#update-charging-station-type-by-id) |
-| /config/chargingstationtypes/{id} | DELETE | | Delete charging station type by id | [Sample](Configuration-API#delete-charging-station-type-by-id) |
+| /config/chargingstationtypes | GET | X | List all charging station types with attached objects | [Sample](#list-all-charging-station-types) |
+| /config/chargingstationtypes | POST | | Create charging station type | [Sample](#create-charging-station-type) |
+| /config/chargingstationtypes/{id} | GET | | Get charging station type, with attached objects, by id | [Sample](#get-charging-station-type-by-id) |
+| /config/chargingstationtypes/{id} | PUT | | Update charging station type by id | [Sample](#update-charging-station-type-by-id) |
+| /config/chargingstationtypes/{id} | DELETE | | Delete charging station type by id | [Sample](#delete-charging-station-type-by-id) |
 
 ## Evse
 
@@ -56,11 +56,11 @@ The logical unit in a charging station that supplies electric energy via a conne
 
 | URL | HTTP method | Paging | Description | Links |
 | ---- | ------------- | :---: | ----- | ---- |
-| /config/chargingstationtypes/{id}/evses | GET | X |Get all evses for a charging station type | [Sample](Configuration-API#get-evses) |
-| /config/chargingstationtypes/{id}/evses | POST | | Create evse | [Sample](Configuration-API#create-evse) |
-| /config/chargingstationtypes/{id}/evses/{id} | GET | | Get evse by id | [Sample](Configuration-API#get-evse-by-id) |
-| /config/chargingstationtypes/{id}/evses/{id} | PUT | | Update evse by id | [Sample](Configuration-API#update-evse-by-id) |
-| /config/chargingstationtypes/{id}/evses/{id} | DELETE | | Delete evse by id | [Sample](Configuration-API#delete-evse-by-id) |
+| /config/chargingstationtypes/{id}/evses | GET | X |Get all evses for a charging station type | [Sample](#get-evses) |
+| /config/chargingstationtypes/{id}/evses | POST | | Create evse | [Sample](#create-evse) |
+| /config/chargingstationtypes/{id}/evses/{id} | GET | | Get evse by id | [Sample](#get-evse-by-id) |
+| /config/chargingstationtypes/{id}/evses/{id} | PUT | | Update evse by id | [Sample](#update-evse-by-id) |
+| /config/chargingstationtypes/{id}/evses/{id} | DELETE | | Delete evse by id | [Sample](#delete-evse-by-id) |
 
 ## Connector
 
@@ -75,11 +75,11 @@ A connector is an independently operated and managed electrical outlet on an evs
 
 | URL | HTTP method | Paging | Description | Links |
 | ---- | ------------- | :---: | ----- | ---- |
-| /config/chargingstationtypes/{id}/evses/{id}/connectors | GET | X | Get all connectors for a evse | [Sample](Configuration-API#get-connectors) |
-| /config/chargingstationtypes/{id}/evses/{id}/connectors | POST | | Create connector | [Sample](Configuration-API#create-connector) |
-| /config/chargingstationtypes/{id}/evses/{id}/connectors/{id} | GET | | Get connector by id | [Sample](Configuration-API#get-connector-by-id) |
-| /config/chargingstationtypes/{id}/evses/{id}/connectors/{id} | PUT | | Update connector by id | [Sample](Configuration-API#update-connector-by-id) |
-| /config/chargingstationtypes/{id}/evses/{id}/connectors/{id} | DELETE | | Delete connector by id | [Sample](Configuration-API#delete-connector-by-id) |
+| /config/chargingstationtypes/{id}/evses/{id}/connectors | GET | X | Get all connectors for a evse | [Sample](#get-connectors) |
+| /config/chargingstationtypes/{id}/evses/{id}/connectors | POST | | Create connector | [Sample](#create-connector) |
+| /config/chargingstationtypes/{id}/evses/{id}/connectors/{id} | GET | | Get connector by id | [Sample](#get-connector-by-id) |
+| /config/chargingstationtypes/{id}/evses/{id}/connectors/{id} | PUT | | Update connector by id | [Sample](#update-connector-by-id) |
+| /config/chargingstationtypes/{id}/evses/{id}/connectors/{id} | DELETE | | Delete connector by id | [Sample](#delete-connector-by-id) |
 
 ## Manufacturer
 
@@ -87,11 +87,11 @@ The manufacturer of the charging station type.
 
 | URL | HTTP method | Paging | Description | Links |
 | ---- | ------------- | :---: | ----- | ---- |
-| /config/manufacturers | GET | X | List all manufacturers | [Sample](Configuration-API#list-all-manufacturers) |
-| /config/manufacturers | POST | | Create manufacturer | [Sample](Configuration-API#create-manufacturer) |
-| /config/manufacturers/{id} | GET | | Get manufacturer by id | [Sample](Configuration-API#get-manufacturer-by-id) |
-| /config/manufacturers/{id} | PUT | | Update manufacturer by id | [Sample](Configuration-API#update-manufacturer-by-id) |
-| /config/manufacturers/{id} | DELETE | | Delete manufacturer id | [Sample](Configuration-API#delete-manufacturer-by-id) |
+| /config/manufacturers | GET | X | List all manufacturers | [Sample](#list-all-manufacturers) |
+| /config/manufacturers | POST | | Create manufacturer | [Sample](#create-manufacturer) |
+| /config/manufacturers/{id} | GET | | Get manufacturer by id | [Sample](#get-manufacturer-by-id) |
+| /config/manufacturers/{id} | PUT | | Update manufacturer by id | [Sample](#update-manufacturer-by-id) |
+| /config/manufacturers/{id} | DELETE | | Delete manufacturer id | [Sample](#delete-manufacturer-by-id) |
 
 ## Examples
 

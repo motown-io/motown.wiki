@@ -38,7 +38,7 @@ The identification object contains the token which should be authorized. The ret
 
 After implementing your authorization service it should be known within the IdentificationAuthorizationService. The IdentificationAuthorizationService takes a set of authorization services. To get your authorization service up and running all you need to do is provide it to the IdentificationAuthorizationService.
 
-To see how that's done check the IdentificationAuthorizationService [configuration sample](Identification-Authorization-Add-on#identification-authorization-service).
+To see how that's done check the IdentificationAuthorizationService [configuration sample](#identification-authorization-service).
 
 # Configuring the add-on
 
