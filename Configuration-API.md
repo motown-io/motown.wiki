@@ -569,32 +569,234 @@ Empty
 ### Get evses
 
 #### Request
+Empty
 
 #### Response
+```json
+[
+    {
+        "id":4,
+        "identifier":2,
+        "connectors":[
+            {
+                "id":12,
+                "maxAmp":16,
+                "phase":3,
+                "voltage":240,
+                "chargingProtocol":"MODE3",
+                "current":"AC",
+                "connectorType":"CEE_7_7"
+            },
+            {
+                "id":10,
+                "maxAmp":16,
+                "phase":3,
+                "voltage":240,
+                "chargingProtocol":"MODE3",
+                "current":"AC",
+                "connectorType":"C_G105"
+            },
+            {
+                "id":11,
+                "maxAmp":16,
+                "phase":3,
+                "voltage":240,
+                "chargingProtocol":"MODE3",
+                "current":"AC",
+                "connectorType":"TESLA"
+            }
+        ]
+    },
+    {
+        "id":3,
+        "identifier":1,
+        "connectors":[
+            {
+                "id":13,
+                "maxAmp":16,
+                "phase":1,
+                "voltage":240,
+                "chargingProtocol":"MODE3",
+                "current":"AC",
+                "connectorType":"TESLA"
+            },
+            {
+                "id":7,
+                "maxAmp":16,
+                "phase":1,
+                "voltage":240,
+                "chargingProtocol":"MODE3",
+                "current":"AC",
+                "connectorType":"TESLA"
+            }
+        ]
+    }
+]
+```
 
 ### Create evse
 
 #### Request
+```json
+{
+    "identifier":6,
+    "connectors":[
+        {
+            "id":12,
+            "maxAmp":16,
+            "phase":3,
+            "voltage":240,
+            "chargingProtocol":"MODE3",
+            "current":"AC",
+            "connectorType":"CEE_7_7"
+        },
+        {
+            "id":10,
+            "maxAmp":16,
+            "phase":3,
+            "voltage":240,
+            "chargingProtocol":"MODE3",
+            "current":"AC",
+            "connectorType":"C_G105"
+        },
+        {
+            "id":11,
+            "maxAmp":16,
+            "phase":3,
+            "voltage":240,
+            "chargingProtocol":"MODE3",
+            "current":"AC",
+            "connectorType":"TESLA"
+        }
+    ]
+}
+```
 
 #### Response
+```json
+{
+    "id":6,
+    "identifier":6,
+    "connectors":[
+        {
+            "id":17,
+            "maxAmp":16,
+            "phase":3,
+            "voltage":240,
+            "chargingProtocol":"MODE3",
+            "current":"AC",
+            "connectorType":"CEE_7_7"
+        },
+        {
+            "id":19,
+            "maxAmp":16,
+            "phase":3,
+            "voltage":240,
+            "chargingProtocol":"MODE3",
+            "current":"AC",
+            "connectorType":"TESLA"
+        },
+        {
+            "id":18,
+            "maxAmp":16,
+            "phase":3,
+            "voltage":240,
+            "chargingProtocol":"MODE3",
+            "current":"AC",
+            "connectorType":"C_G105"
+        }
+    ]
+}
+```
 
 ### Get evse by id
 
 #### Request
+Empty
 
 #### Response
+```json
+{
+    "id":6,
+    "identifier":6,
+    "connectors":[
+        {
+            "id":17,
+            "maxAmp":16,
+            "phase":3,
+            "voltage":240,
+            "chargingProtocol":"MODE3",
+            "current":"AC",
+            "connectorType":"CEE_7_7"
+        },
+        {
+            "id":19,
+            "maxAmp":16,
+            "phase":3,
+            "voltage":240,
+            "chargingProtocol":"MODE3",
+            "current":"AC",
+            "connectorType":"TESLA"
+        },
+        {
+            "id":18,
+            "maxAmp":16,
+            "phase":3,
+            "voltage":240,
+            "chargingProtocol":"MODE3",
+            "current":"AC",
+            "connectorType":"C_G105"
+        }
+    ]
+}
+```
 
 ### Update evse by id
 
 #### Request
+```json
+{
+    "id":5,
+    "identifier":5,
+    "connectors":[
+        {
+            "maxAmp":16,
+            "phase":3,
+            "voltage":240,
+            "chargingProtocol":"MODE3",
+            "current":"AC",
+            "connectorType":"CEE_7_7"
+        }
+    ]
+}
+```
 
 #### Response
+```json
+{
+    "id":5,
+    "identifier":5,
+    "connectors":[
+        {
+            "id":20,
+            "maxAmp":16,
+            "phase":3,
+            "voltage":240,
+            "chargingProtocol":"MODE3",
+            "current":"AC",
+            "connectorType":"CEE_7_7"
+        }
+    ]
+}
+```
 
 ### Delete evse by id
 
 #### Request
+Empty
 
 #### Response
+Empty
 
 ### List all manufacturers
 
