@@ -14,7 +14,7 @@ Summary of the flow:
 - the Motown core sends out a AuthorizationRequestedEvent
 - the identification authorization add-on listens for this event
 - the add-on checks the authorization services it have been configured with
-- as soon as one service responds that the identification is valid the add-on sends out a GrantAuthorizationCommand
+- as soon as a authorization service responds that the identification is valid the add-on sends out a GrantAuthorizationCommand
 - if no service responds that the identification is valid the add-on sends out a DenyAuthorizationCommand
 - the Motown core responds to the received command by sending out a AuthorizationResultEvent with the appropriate AuthorizationResultStatus
 
