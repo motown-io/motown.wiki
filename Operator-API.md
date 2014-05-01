@@ -212,7 +212,7 @@ The API has built in pagination. When retrieving resources, the response contain
 ## Commands
 | URL | HTTP method | Description | Links |
 | ---- | ------------- | ----- | ---- |
-| /operator-api/charging-stations/<chargingStationId>/commands | POST | Executes the given command on the charging station with the given chargingStationId that is enclosed in the URL | [Sample commands](#commands) |
+| /operator-api/charging-stations/\<chargingStationId\>/commands | POST | Executes the given command on the charging station with the given chargingStationId that is enclosed in the URL | [Sample commands](#commands) |
 
 ### AddChargingStationOpeningTimes
 Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#setchargingstationopeningtimes) to replace the entire set of opening times.
