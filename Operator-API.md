@@ -1,8 +1,7 @@
 # Functional Overview
-The Operator API is a JSON based REST API. Through this API you can manage your Charging Stations, and keep track of Transactions.
-```
-TODO: give a more detailed functional overview of the Operator API. Why would people using this API use it?
-``` 
+The Operator API is a JSON based REST API. 
+
+Through this API you can manage your Charging Stations, and keep track of Transactions.
 
 # Versioning
 
