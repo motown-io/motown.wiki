@@ -816,29 +816,88 @@ Empty
 ### List all manufacturers
 
 #### Request
+Empty
 
 #### Response
+```json
+{
+    "href":"/config/manufacturers",
+    "previous":{
+        "href":""
+    },
+    "next":{
+        "href":""
+    },
+    "first":{
+        "href":"/config/manufacturers?offset=0&limit=10"
+    },
+    "last":{
+        "href":"/config/manufacturers?offset=0&limit=10"
+    },
+    "elements":[
+        {
+            "id":1,
+            "code":"MOTOWN"
+        },
+        {
+            "id":2,
+            "code":"ACME"
+        }
+    ]
+}
+```
 
 ### Get manufacturer by id
 
 #### Request
+Empty
 
 #### Response
+```json
+{
+    "id":1,
+    "code":"MOTOWN"
+}
+```
 
 ### Create manufacturer
 
 #### Request
+```json
+{
+    "code":"MyCode"
+}
+```
 
 #### Response
+```json
+{
+    "id":3,
+    "code":"MyCode"
+}
+```
 
 ### Update manufacturer by id
 
 #### Request
+```json
+{
+    "code":"MyNewCode"
+}
+```
 
 #### Response
+```json
+{
+    "id":3,
+    "code":"MyNewCode"
+}
+```
 
 ### Delete manufacturer by id
 
 #### Request
+Empty
 
 #### Response
+Empty
