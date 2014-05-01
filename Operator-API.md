@@ -5,7 +5,7 @@ Through this API you can manage your Charging Stations, and keep track of Transa
 
 # Versioning
 
-API versioning is done using vendor media MIME types. These are used in the `Accept` and `Content-Type` HTTP headers.
+API versioning is done using vendor media MIME types. These are used in the `Accept` (all HTTP methods) and `Content-Type` (`POST` and `PUT` only) HTTP headers.
 
 The Operator API version 1 MIME type is `application/vnd.io.motown.operator-api-v1+json`.
 
