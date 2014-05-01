@@ -242,8 +242,7 @@ Changes a single configuration key.
 #### Example request
 ```json
 [
-  [
-  "ChangeConfiguration", 
+  "ChangeConfiguration",
   {
     "key": "key", 
     "value": "value"
