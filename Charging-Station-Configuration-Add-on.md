@@ -83,7 +83,7 @@ The add-on listens to UnconfiguredChargingStationBootedEvent. But it only does t
 A sample configuration is:
 
 ```xml
-<!-- make sure the EventHandler is configured to receive events -->
+<!-- make sure Axon picks up the EventHandler -->
 <axon:annotation-config/>
 
 <bean class="io.motown.chargingstationconfiguration.app.ConfigurationEventListener">
