@@ -459,14 +459,58 @@ Empty
 ### Get connectors
 
 #### Request
+Empty
 
 #### Response
+```json
+[
+    {
+        "id":13,
+        "maxAmp":16,
+        "phase":1,
+        "voltage":240,
+        "chargingProtocol":"MODE3",
+        "current":"AC",
+        "connectorType":"TESLA"
+    },
+    {
+        "id":7,
+        "maxAmp":16,
+        "phase":1,
+        "voltage":240,
+        "chargingProtocol":"MODE3",
+        "current":"AC",
+        "connectorType":"TESLA"
+    }
+]
+```
 
 ### Create connector
 
 #### Request
+```json
+{
+    "maxAmp":16,
+    "phase":1,
+    "voltage":240,
+    "chargingProtocol":"MODE3",
+    "current":"AC",
+    "connectorType":"TESLA"
+}
+```
 
 #### Response
+```json
+{
+    "id":13,
+    "maxAmp":16,
+    "phase":1,
+    "voltage":240,
+    "chargingProtocol":"MODE3",
+    "current":"AC",
+    "connectorType":"TESLA"
+}
+```
 
 ### Get connector by id
 
