@@ -1,0 +1,1 @@
+Soon this page will contain all you need to know about contributing to Motown. In the meanwhile, if you have any questions about contributing (or anything else!) you can contact us through one of the options listed on our [[Contact] page
