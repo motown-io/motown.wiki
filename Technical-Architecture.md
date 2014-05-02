@@ -1,3 +1,14 @@
+## Architectural Approach
+
+Motown's architectural requirements, as described on the [[Overview|Overview#architectural-requirements]] page, lead to the following architectural approach.
+
+* An asynchronous, event driven platform for scalability.
+* Event sourcing will be used to keep track of history.
+* Domain-driven design will be used to capture the domain logic.
+* Add-ons integrate using an event structure so third parties can develop both open and closed add-ons.
+* The platform can be composed for its runtime (from lightweight to heavy load).
+* The system will be based on open source components so third party developers can easily contribute to the system or its add-ons.
+
 Motown's technical architecture is based on a set of principles. The most important principles being:
 
 * CQRS
