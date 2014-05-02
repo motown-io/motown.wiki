@@ -14,11 +14,11 @@ Make sure a JPA entity manager factory is running.
 
 The JPA entities reside in package
 
-- io.motown.operatorapi.viewmodel.persistence.entities.
+- `io.motown.operatorapi.viewmodel.persistence.entities`.
 
 The repositories reside in package
 
-- io.motown.operatorapi.viewmodel.persistence.repositories.
+- `io.motown.operatorapi.viewmodel.persistence.repositories`.
 
 As with all configuration samples, Spring is not required but it makes configuration a lot easier. A sample configuration of JPA in this add-on:
 
@@ -49,7 +49,7 @@ As with all configuration samples, Spring is not required but it makes configura
 
 ## Domain service
 
-The operator api service contains the logic for accessing the repositories. The class is: io.motown.operatorapi.json.queries.OperatorApiService. The charging station and transaction repository should be injected into the operator api service.
+The operator api service contains the logic for accessing the repositories. The class is: `io.motown.operatorapi.json.queries.OperatorApiService`. The charging station and transaction repository should be injected into the operator api service.
 
 Sample configuration:
 
@@ -63,7 +63,7 @@ Sample configuration:
 
 ## Event listener
 
-The add-on listens to all events on transactions or charging stations. But it only does that if the event listeners are active and configured. The event listeners classes are io.motown.operatorapi.viewmodel.TransactionEventListener and io.motown.operatorapi.viewmodel.ChargingStationEventListener and requires access to a command gateway.
+The add-on listens to all events on transactions or charging stations. But it only does that if the event listeners are active and configured. The event listeners classes are `io.motown.operatorapi.viewmodel.TransactionEventListener` and `io.motown.operatorapi.viewmodel.ChargingStationEventListener` and requires access to a command gateway.
 
 A sample configuration is:
 
@@ -83,7 +83,7 @@ A sample configuration is:
 
 ## API
 
-The add-on comes with a JSON REST API. The API can be used to sent commands to the command bus as JSON or get all the charging stations or transactions. The JSON REST API consists of 2 resources the provide access to the transactions and charging stations, they are located in package: io.motown.operatorapi.json.restapi.
+The add-on comes with a JSON REST API. The API can be used to sent commands to the command bus as JSON or get all the charging stations or transactions. The JSON REST API consists of 2 resources the provide access to the transactions and charging stations, they are located in package: `io.motown.operatorapi.json.restapi`.
 
 A more detailed description of the API can be found [here](Operator-API).
 
