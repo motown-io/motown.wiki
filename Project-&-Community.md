@@ -10,5 +10,8 @@ Using Motown? Add your site to our list!
 
 ## Improve Motown
 
-* Ticket system - report bugs and make feature requests
-* Motown wiki - fork it to contribute tips and documentation
+* [Issue tracking system][motown-issues] - report bugs and make feature requests
+* [Motown wiki][motown-wiki] - fork it to contribute tips and documentation
+
+[motown-issues]: https://github.com/motown-io/motown/issues "Motown Issues at GitHub"
+[motown-wiki]: https://github.com/motown-io/motown/wiki "Motown Wiki at GitHub" 
