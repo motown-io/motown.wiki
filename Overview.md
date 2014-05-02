@@ -39,15 +39,16 @@ The chosen open source license for Motown is the [_Apache License, Version 2.0_]
 
 ## Architectural requirements
 
-The [[Technical Architecture]] page explains Motown's technical architecture in-depth. It is important to understand the architectural requirements which we took into account during the development of Motown.
+It is important to understand the architectural requirements which we took into account during the development of Motown.
 
-- __Scalable and fail safe__. Motown needs to support the possibility of scalable and fail-safe. This does not mean that every installation of Motown is required to be scalable and fail-safe. Implementers of Motown can choose how they want to configure and deploy Motown.
+- __Scalable and fail safe__. Motown needs to support the possibility of scaling and fail-safety. This does not mean that every installation of Motown is required to be scalable and fail-safe. Implementers of Motown can choose how they want to configure and deploy Motown.
 - __Keep track of history__. eMobility is a young and dynamic market. Because of this we should keep a better track of history to inform us how to pursue new opportunities and do research into the usage of charging station infrastructure.
-- __Enable the behavior within the domain__.
-- __Support open and closed add-ons__. Some open source add-ons are provided with Motown, like OCPP implementations, VAS and CIR integration. Even though we welcome more open source add-ons, we understand that open sourcing isn't always the most appropriate approach. Therefore, the architecture needs to support both open source and closed source add-ons.
-- __Support for lightweight to heavy load runtimes__.
-- __Easy to connect to__.
+- __Enable the behavior within the domain__. When writing and modeling software, we want to stick as close to the actual eMobility domain as possible. This allows for quick and easy changes if our insights into the domain change and allows developers and domain experts to communicate clearly and efficiently.
+- __Support open and closed add-ons__. Some open source add-ons are provided with Motown, like OCPP implementations, VAS and CIR integration. Even though we welcome more open source add-ons, we understand that open sourcing isn't always the most appropriate solution. Therefore, the architecture needs to support both open source and closed source add-ons.
+- __Support for lightweight to heavy load runtimes__. Whether you're managing 10 or 10,000 charging stations, Motown should be adaptable to your specific needs. Whether you want a simple, containerless solution or want a scalable, distributed solution.
+- __Easy to connect to__. In a world dominated by mobile apps, Motown needs to enable easy integration on several different levels.
 
+Naturally, these requirements strongly influenced Motown's technical architecture. Continue reading on the [[Technical Architecture]] page to find out how we realized the aforementioned requirements. 
 
 [oca]: http://www.openchargealliance.org/ "Open Charge Alliance"
 [apache2]: https://www.apache.org/licenses/LICENSE-2.0 "Apache License, Version 2.0"
