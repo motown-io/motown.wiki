@@ -237,12 +237,12 @@ Adds opening times to a Charging Station. See [SetChargingStationOpeningTimes](#
 ]
 ```
 
-### ChangeConfiguration
+### RequestChangeConfigurationItem
 Changes a single configuration key.
 #### Example request
 ```json
 [
-  "ChangeConfiguration",
+  "RequestChangeConfigurationItem",
   {
     "key": "key", 
     "value": "value"
@@ -250,12 +250,12 @@ Changes a single configuration key.
 ]
 ```
 
-### DataTransfer
+### RequestDataTransfer
 Tranfers free format data to the charging station.
 #### Example request
 ```json
 [
-  "DataTransfer", 
+  "RequestDataTransfer", 
   {
     "data": "data", 
     "messageId": "messageId", 
@@ -381,12 +381,12 @@ Requests the cancellation of a reservation.
 ]
 ```
 
-### ChangeAvailability
+### RequestChangeAvailability
 Sets the availability of a specific EVSE at the Charging Station (operative, inoperative)
 #### Example request
 ```json
 [
-  "ChangeAvailability", 
+  "RequestChangeAvailability", 
   {
     "availability": "inoperative", 
     "evseId": 1
@@ -399,7 +399,7 @@ Requests a clearing of the Charging Station's local authorization list
 #### Example request
 ```json
 [
-  "ClearCache", 
+  "RequestClearCache", 
   {}
 ]
 ```
@@ -416,12 +416,12 @@ Requests the charging station to send diagnostics information to the specified t
 ]
 ```
 
-### RequestGetConfiguration
+### RequestConfigurationItems
 Requests the Charging Station's configuration information. In case no keys are provided, all configuration key value pairs will be returned.
 #### Example request
 ```json
 [
-  "RequestGetConfiguration", 
+  "RequestConfigurationItems", 
   {}
 ]
 ```
@@ -440,12 +440,12 @@ Requests a reservation for the time up to the given expiry date.
 ]
 ```
 
-### ResetChargingStation
+### RequestResetChargingStation
 Requests a soft or hard reset of the Charging Station.
 #### Example
 ```json
 [
-  "ResetChargingStation", 
+  "RequestResetChargingStation", 
   {
     "type": "hard"
   }
@@ -492,12 +492,12 @@ Revokes a user permission.
 ]
 ```
 
-### SendAuthorizationList
+### RequestSendAuthorizationList
 Sends a differential or full list of authorization tokens that the Charging Station should store in it's local authorization list.
 #### Example
 ```json
 [
-  "SendAuthorizationList", 
+  "RequestSendAuthorizationList", 
   {
     "items": [
       {
@@ -542,12 +542,12 @@ Replaces the set of opening times.
 ]
 ```
 
-### UnlockEvse
-Unlocks an EVSE.
+### RequestUnlockEvse
+Requests the unlocking of an EVSE.
 #### Example
 ```json
 [
-  "UnlockEvse", 
+  "RequestUnlockEvse", 
   {
     "evseId": 1, 
     "identifyingToken": {
@@ -569,12 +569,12 @@ Updates the indicator that marks a Charging Station reservable or not.
 ]
 ```
 
-### UpdateFirmware
+### RequestFirmwareUpdate
 Updates the firmware.
 #### Example
 ```json
 [
-  "UpdateFirmware", 
+  "RequestFirmwareUpdate", 
   {
     "location": "http://somewhere.com", 
     "retrieveDate": "2014-06-01T09:30:00Z",
