@@ -9,9 +9,9 @@ Motown's architectural requirements, as described on the [[Overview|Overview#arc
 * The platform can be composed for its runtime (from lightweight to heavy load).
 * The system will be based on open source components so third party developers can easily contribute to the system or its add-ons.
 
-![Hexagonal architecture][ports-and-adapters-img]
+![Hexagonal architecture][hexagonal-img]
 
-This architectural approach leads to a number of design decisions. The first of these is applying Alistair Cockburn’s “hexagonal architecture”, also known as “ports and adapters”. In short, the hexagonal architecture prescribes developing the core of your application without a dependency on your UI, database, or other inputs and outputs. This separation between inputs, outputs and the behavior or logic of your application allows for a composable system, which allows extension from third party add-ons. This is achieved as follows:
+This architectural approach leads to a number of design decisions. The first of these is applying [Alistair Cockburn’s “hexagonal architecture”, also known as “ports and adapters”][cockburn-hexagonal]. In short, the hexagonal architecture prescribes developing the core of your application without a dependency on your UI, database, or other inputs and outputs. This separation between inputs, outputs and the behavior or logic of your application allows for a composable system, which allows extension from third party add-ons. This is achieved as follows:
 
 * Composability is enabled by giving implementations of the system the freedom to choose its own persistence and communication solutions. For instance, event sourcing could be enabled using persistence solutions ranging from simple file system storage to large clustered databases. 
 * Add-ons are enabled because the core of the application is agnostic to its inputs and outputs. These inputs and outputs can be provided by Motown.io add-ons but could also be provided by third party add-ons.
@@ -77,4 +77,5 @@ Describe what efforts we took to ensure security, what has been taken care of fo
 
 ## 
 
-[ports-and-adapters-img]: assets/images/ports-and-adapters.png "Alistair Cockburn's hexagonal architecture, or "ports and adapters" from http://www.dossier-andreas.net/software_architecture/ports_and_adapters.html"
+[hexagonal]: http://alistair.cockburn.us/Hexagonal+architecture "Alistair Cockburn's hexagonal architecture"
+[hexagonal-img]: assets/images/ports-and-adapters.png "Alistair Cockburn's hexagonal architecture, or "ports and adapters" from http://www.dossier-andreas.net/software_architecture/ports_and_adapters.html"
