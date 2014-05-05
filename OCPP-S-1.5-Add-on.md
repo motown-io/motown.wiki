@@ -74,7 +74,7 @@ Sample configuration:
         <property name="commandGateway" ref="domainCommandGateway"/>
         <property name="eventWaitingGateway" ref="eventWaitingGateway"/>
         <property name="entityManagerFactory" ref="entityManagerFactoryOcppWebServices"/>
-        <property name="heartbeatInterval" value="${io.motown.ocpp.viewmodel.heartbeat.interval}"/>
+        <property name="heartbeatInterval" value="900"/>
         <property name="reservationIdentifierRepository" ref="reservationIdentifierRepositoryOcppWebServices"/>
         <property name="transactionRepository" ref="transactionRepositoryOcppWebServices"/>
         <property name="userIdentitiesWithAllPermissions" ref="userIdentitiesWithAllPermissions"/>
@@ -107,7 +107,7 @@ Sample configuration:
         <property name="domainService" ref="ocppDomainService"/>
         <!-- Continuations are used for calls with a potentially high duration like Authorize and incoming DataTransfer (which consult 'other' systems). This specifies the timeout in ms for suspending, so the transport thread can handle other requests. -->
         <property name="continuationTimeout" value="100"/>
-        <!-- The heartbeat interval in seconds that gets returned to the Charging Station upon a BootNotification. -->
+        <!-- The fallback heartbeat interval in seconds that gets returned to the Charging Station upon a BootNotification without address information. -->
         <property name="heartbeatIntervalFallback" value="900"/>
         <!-- Contains a specific soap header reader that obtains the Charging Station Address from the header -->
         <property name="soapHeaderReader">
