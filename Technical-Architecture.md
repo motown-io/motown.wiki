@@ -1,4 +1,6 @@
-## Architectural Approach
+## Approach
+
+### Requirements
 
 Motown's architectural requirements, as described on the [[Overview|Overview#architectural-requirements]] page, lead to the following architectural approach.
 
@@ -8,6 +10,8 @@ Motown's architectural requirements, as described on the [[Overview|Overview#arc
 * Add-ons integrate using an event structure so third parties can develop both open and closed add-ons.
 * The platform can be composed for its runtime (from lightweight to heavy load).
 * The system will be based on open source components so third party developers can easily contribute to the system or its add-ons.
+
+### Patterns and Principles
 
 ![Hexagonal architecture][hexagonal-img]
 
@@ -33,17 +37,19 @@ Although the above describes a general application architecture for applications
 
 As can be seen in the image above, Motown Core’s scope is limited to command handling, the domain, and event sourcing. Both third party as well as first party add-ons (e.g. Operator API, OCPP) need to implement the event handling and (user) interfaces (OCPP add-ons typically don't have UIs but do have interfaces to other systems).
 
-Motown's technical architecture is based on a set of principles. The most important principles being:
+### Further Reading
 
-* CQRS
-* Event Sourcing
-* Domain Driven Design
+The above is just an introductory explanation of the concepts used in
+Motown. To get a more in-depth explanation of these concepts, check out
+the following links:
 
-These concepts and more are explained in [these slides](assets/slides/20140312MotownTechnicalArchitecture.pdf). Be sure to follow the links in the slides as these contain invaluable background information on the aforementioned concepts.
-
-```
-TODO describe architecture and principles used (link to explanations?)
-```
+*   [Slides we used to explain the concepts used in 
+    Motown.][technical-architecture-slides]
+*   [Martin Fowler's article about CQRS.][fowler-cqrs]
+*   [Udi Dahan's article about CQRS.][dahan-cqrs]
+*   [Greg Young's article about CQRS.][young-cqrs]
+*   [Microsoft's series of articles about CQRS and Event 
+    Sourcing.][microsoft-cqrs]
 
 ## Components
 
@@ -87,3 +93,7 @@ Describe what efforts we took to ensure security, what has been taken care of fo
 [axon-docs]: http://www.axonframework.org/docs/ "Axon Framework's reference guide"
 [axon-overview-img]: assets/images/axon-overview.png "Architecture overview of a CQRS application from http://www.axonframework.org/docs/2.1/single.html"
 [cqrs-scope-img]: assets/images/cqrs-scope.png "Motown's subsystem scopes mapped on the CQRS architectural overview"
+[technical-architecture-slides]: assets/slides/20140312MotownTechnicalArchitecture.pdf "Slides explaining Motown's technical architecture"
+[dahan-cqrs]: http://www.udidahan.com/2009/12/09/clarified-cqrs/
+[young-cqrs]: http://codebetter.com/gregyoung/2010/02/16/cqrs-task-based-uis-event-sourcing-agh/ 
+[microsoft-cqrs]: http://msdn.microsoft.com/en-us/library/jj554200.aspx
