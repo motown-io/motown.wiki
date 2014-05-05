@@ -543,6 +543,24 @@ Replaces the set of opening times.
 ]
 ```
 
+### AddChargingStationOpeningTimes
+Adds to the set of opening times
+#### Example
+```json
+[
+  "AddChargingStationOpeningTimes",
+  {
+    "openingTimes": [
+      {
+        "day": "tuesday",
+        "timeStart": "17:00",
+        "timeStop": "20:00"
+      }
+    ]
+  }
+]
+```
+
 ### RequestUnlockEvse
 Requests the unlocking of an EVSE.
 #### Example

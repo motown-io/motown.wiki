@@ -103,107 +103,107 @@ Empty
 #### Response
 ```json
 {
-    "href":"/config/chargingstationtypes",
-    "previous":{
-        "href":""
+    "href": "/config/chargingstationtypes",
+    "previous": {
+        "href": ""
     },
-    "next":{
-        "href":""
+    "next": {
+        "href": ""
     },
-    "first":{
-        "href":"/config/chargingstationtypes?offset=0&limit=10"
+    "first": {
+        "href": "/config/chargingstationtypes?offset=0&limit=10"
     },
-    "last":{
-        "href":"/config/chargingstationtypes?offset=0&limit=10"
+    "last": {
+        "href": "/config/chargingstationtypes?offset=0&limit=10"
     },
-    "elements":[
+    "elements": [
         {
-            "id":1,
-            "manufacturer":{
-                "id":1,
-                "code":"MOTOWN"
+            "id": 1,
+            "manufacturer": {
+                "id": 1,
+                "code": "MOTOWN"
             },
-            "code":"MODEL1",
-            "evses":[
+            "code": "MODEL1",
+            "evses": [
                 {
-                    "id":1,
-                    "identifier":1,
-                    "connectors":[
+                    "id": 1,
+                    "identifier": 1,
+                    "connectors": [
                         {
-                            "id":2,
-                            "maxAmp":16,
-                            "phase":3,
-                            "voltage":480,
-                            "chargingProtocol":"MODE3",
-                            "current":"AC",
-                            "connectorType":"S_TYPE_2"
+                            "id": 2,
+                            "maxAmp": 16,
+                            "phase": 3,
+                            "voltage": 480,
+                            "chargingProtocol": "MODE3",
+                            "current": "AC",
+                            "connectorType": "S_TYPE_2"
                         },
                         {
-                            "id":1,
-                            "maxAmp":16,
-                            "phase":3,
-                            "voltage":480,
-                            "chargingProtocol":"MODE3",
-                            "current":"AC",
-                            "connectorType":"C_TYPE_2"
+                            "id": 1,
+                            "maxAmp": 16,
+                            "phase": 3,
+                            "voltage": 480,
+                            "chargingProtocol": "MODE3",
+                            "current": "AC",
+                            "connectorType": "C_TYPE_2"
                         }
                     ]
                 },
                 {
-                    "id":2,
-                    "identifier":2,
-                    "connectors":[
+                    "id": 2,
+                    "identifier": 2,
+                    "connectors": [
                         {
-                            "id":4,
-                            "maxAmp":16,
-                            "phase":3,
-                            "voltage":240,
-                            "chargingProtocol":"MODE3",
-                            "current":"AC",
-                            "connectorType":"C_G105"
+                            "id": 4,
+                            "maxAmp": 16,
+                            "phase": 3,
+                            "voltage": 240,
+                            "chargingProtocol": "MODE3",
+                            "current": "AC",
+                            "connectorType": "C_G105"
                         }
                     ]
                 }
             ]
         },
         {
-            "id":2,
-            "manufacturer":{
-                "id":2,
-                "code":"ACME"
+            "id": 2,
+            "manufacturer": {
+                "id": 2,
+                "code": "ACME"
             },
-            "code":"CORP1",
-            "evses":[
+            "code": "CORP1",
+            "evses": [
                 {
-                    "id":4,
-                    "identifier":2,
-                    "connectors":[
+                    "id": 4,
+                    "identifier": 2,
+                    "connectors": [
                         {
-                            "id":11,
-                            "maxAmp":16,
-                            "phase":3,
-                            "voltage":240,
-                            "chargingProtocol":"MODE3",
-                            "current":"AC",
-                            "connectorType":"TESLA"
+                            "id": 11,
+                            "maxAmp": 16,
+                            "phase": 3,
+                            "voltage": 240,
+                            "chargingProtocol": "MODE3",
+                            "current": "AC",
+                            "connectorType": "TESLA"
                         },
                         {
-                            "id":12,
-                            "maxAmp":16,
-                            "phase":3,
-                            "voltage":240,
-                            "chargingProtocol":"MODE3",
-                            "current":"AC",
-                            "connectorType":"CEE_7_7"
+                            "id": 12,
+                            "maxAmp": 16,
+                            "phase": 3,
+                            "voltage": 240,
+                            "chargingProtocol": "MODE3",
+                            "current": "AC",
+                            "connectorType": "CEE_7_7"
                         },
                         {
-                            "id":10,
-                            "maxAmp":16,
-                            "phase":3,
-                            "voltage":240,
-                            "chargingProtocol":"MODE3",
-                            "current":"AC",
-                            "connectorType":"C_G105"
+                            "id": 10,
+                            "maxAmp": 16,
+                            "phase": 3,
+                            "voltage": 240,
+                            "chargingProtocol": "MODE3",
+                            "current": "AC",
+                            "connectorType": "C_G105"
                         }
                     ]
                 }
@@ -218,43 +218,43 @@ Empty
 #### Request
 ```json
 {
-   "manufacturer":{
-      "id":1,
-      "code":"MOTOWN"
+   "manufacturer": {
+      "id": 1,
+      "code": "MOTOWN"
    },
-   "code":"MODEL2",
-   "evses":[
+   "code": "MODEL2",
+   "evses": [
       {
-         "identifier":1,
-         "connectors":[
+         "identifier": 1,
+         "connectors": [
             {
-               "maxAmp":16,
-               "phase":3,
-               "voltage":240,
-               "chargingProtocol":"MODE3",
-               "current":"AC",
-               "connectorType":"C_G105"
+               "maxAmp": 16,
+               "phase": 3,
+               "voltage": 240,
+               "chargingProtocol": "MODE3",
+               "current": "AC",
+               "connectorType": "C_G105"
             }
          ]
       },
       {
-         "identifier":2,
-         "connectors":[
+         "identifier": 2,
+         "connectors": [
             {
-               "maxAmp":16,
-               "phase":3,
-               "voltage":480,
-               "chargingProtocol":"MODE3",
-               "current":"AC",
-               "connectorType":"S_TYPE_2"
+               "maxAmp": 16,
+               "phase": 3,
+               "voltage": 480,
+               "chargingProtocol": "MODE3",
+               "current": "AC",
+               "connectorType": "S_TYPE_2"
             },
             {
-               "maxAmp":16,
-               "phase":3,
-               "voltage":480,
-               "chargingProtocol":"MODE3",
-               "current":"AC",
-               "connectorType":"C_TYPE_2"
+               "maxAmp": 16,
+               "phase": 3,
+               "voltage": 480,
+               "chargingProtocol": "MODE3",
+               "current": "AC",
+               "connectorType": "C_TYPE_2"
             }
          ]
       }
@@ -265,49 +265,49 @@ Empty
 #### Response
 ```json
 {
-   "id":5,
-   "manufacturer":{
-      "id":1,
-      "code":"MOTOWN"
+   "id": 5,
+   "manufacturer": {
+      "id": 1,
+      "code": "MOTOWN"
    },
-   "code":"MODEL2",
-   "evses":[
+   "code": "MODEL2",
+   "evses": [
       {
-         "id":6,
-         "identifier":2,
-         "connectors":[
+         "id": 6,
+         "identifier": 2,
+         "connectors": [
             {
-               "id":15,
-               "maxAmp":16,
-               "phase":3,
-               "voltage":480,
-               "chargingProtocol":"MODE3",
-               "current":"AC",
-               "connectorType":"C_TYPE_2"
+               "id": 15,
+               "maxAmp": 16,
+               "phase": 3,
+               "voltage": 480,
+               "chargingProtocol": "MODE3",
+               "current": "AC",
+               "connectorType": "C_TYPE_2"
             },
             {
-               "id":14,
-               "maxAmp":16,
-               "phase":3,
-               "voltage":480,
-               "chargingProtocol":"MODE3",
-               "current":"AC",
-               "connectorType":"S_TYPE_2"
+               "id": 14,
+               "maxAmp": 16,
+               "phase": 3,
+               "voltage": 480,
+               "chargingProtocol": "MODE3",
+               "current": "AC",
+               "connectorType": "S_TYPE_2"
             }
          ]
       },
       {
-         "id":5,
-         "identifier":1,
-         "connectors":[
+         "id": 5,
+         "identifier": 1,
+         "connectors": [
             {
-               "id":13,
-               "maxAmp":16,
-               "phase":3,
-               "voltage":240,
-               "chargingProtocol":"MODE3",
-               "current":"AC",
-               "connectorType":"C_G105"
+               "id": 13,
+               "maxAmp": 16,
+               "phase": 3,
+               "voltage": 240,
+               "chargingProtocol": "MODE3",
+               "current": "AC",
+               "connectorType": "C_G105"
             }
          ]
       }
@@ -323,49 +323,49 @@ Empty
 #### Response
 ```json
 {
-   "id":1,
-   "manufacturer":{
-      "id":1,
-      "code":"MOTOWN"
+   "id": 1,
+   "manufacturer": {
+      "id": 1,
+      "code": "MOTOWN"
    },
-   "code":"MODEL1",
-   "evses":[
+   "code": "MODEL1",
+   "evses": [
       {
-         "id":1,
-         "identifier":1,
-         "connectors":[
+         "id": 1,
+         "identifier": 1,
+         "connectors": [
             {
-               "id":1,
-               "maxAmp":16,
-               "phase":3,
-               "voltage":480,
-               "chargingProtocol":"MODE3",
-               "current":"AC",
-               "connectorType":"C_TYPE_2"
+               "id": 1,
+               "maxAmp": 16,
+               "phase": 3,
+               "voltage": 480,
+               "chargingProtocol": "MODE3",
+               "current": "AC",
+               "connectorType": "C_TYPE_2"
             },
             {
-               "id":2,
-               "maxAmp":16,
-               "phase":3,
-               "voltage":480,
-               "chargingProtocol":"MODE3",
-               "current":"AC",
-               "connectorType":"S_TYPE_2"
+               "id": 2,
+               "maxAmp": 16,
+               "phase": 3,
+               "voltage": 480,
+               "chargingProtocol": "MODE3",
+               "current": "AC",
+               "connectorType": "S_TYPE_2"
             }
          ]
       },
       {
-         "id":2,
-         "identifier":2,
-         "connectors":[
+         "id": 2,
+         "identifier": 2,
+         "connectors": [
             {
-               "id":4,
-               "maxAmp":16,
-               "phase":3,
-               "voltage":240,
-               "chargingProtocol":"MODE3",
-               "current":"AC",
-               "connectorType":"C_G105"
+               "id": 4,
+               "maxAmp": 16,
+               "phase": 3,
+               "voltage": 240,
+               "chargingProtocol": "MODE3",
+               "current": "AC",
+               "connectorType": "C_G105"
             }
          ]
       }
@@ -378,40 +378,40 @@ Empty
 #### Request
 ```json
 {
-   "id":1,
-   "manufacturer":{
-      "id":1,
-      "code":"MOTOWN"
+   "id": 1,
+   "manufacturer": {
+      "id": 1,
+      "code": "MOTOWN"
    },
-   "code":"MODEL1",
-   "evses":[
+   "code": "MODEL1",
+   "evses": [
       {
-         "id":1,
-         "identifier":1,
-         "connectors":[
+         "id": 1,
+         "identifier": 1,
+         "connectors": [
             {
-               "id":1,
-               "maxAmp":16,
-               "phase":3,
-               "voltage":480,
-               "chargingProtocol":"MODE3",
-               "current":"AC",
-               "connectorType":"C_TYPE_2"
+               "id": 1,
+               "maxAmp": 16,
+               "phase": 3,
+               "voltage": 480,
+               "chargingProtocol": "MODE3",
+               "current": "AC",
+               "connectorType": "C_TYPE_2"
             }
          ]
       },
       {
-         "id":2,
-         "identifier":2,
-         "connectors":[
+         "id": 2,
+         "identifier": 2,
+         "connectors": [
             {
-               "id":4,
-               "maxAmp":32,
-               "phase":3,
-               "voltage":240,
-               "chargingProtocol":"MODE3",
-               "current":"DC",
-               "connectorType":"C_G105"
+               "id": 4,
+               "maxAmp": 32,
+               "phase": 3,
+               "voltage": 240,
+               "chargingProtocol": "MODE3",
+               "current": "DC",
+               "connectorType": "C_G105"
             }
          ]
       }
@@ -422,40 +422,40 @@ Empty
 #### Response
 ```json
 {
-   "id":1,
-   "manufacturer":{
-      "id":1,
-      "code":"MOTOWN"
+   "id": 1,
+   "manufacturer": {
+      "id": 1,
+      "code": "MOTOWN"
    },
-   "code":"MODEL1",
-   "evses":[
+   "code": "MODEL1",
+   "evses": [
       {
-         "id":2,
-         "identifier":2,
-         "connectors":[
+         "id": 2,
+         "identifier": 2,
+         "connectors": [
             {
-               "id":4,
-               "maxAmp":32,
-               "phase":3,
-               "voltage":240,
-               "chargingProtocol":"MODE3",
-               "current":"DC",
-               "connectorType":"C_G105"
+               "id": 4,
+               "maxAmp": 32,
+               "phase": 3,
+               "voltage": 240,
+               "chargingProtocol": "MODE3",
+               "current": "DC",
+               "connectorType": "C_G105"
             }
          ]
       },
       {
-         "id":1,
-         "identifier":1,
-         "connectors":[
+         "id": 1,
+         "identifier": 1,
+         "connectors": [
             {
-               "id":1,
-               "maxAmp":16,
-               "phase":3,
-               "voltage":480,
-               "chargingProtocol":"MODE3",
-               "current":"AC",
-               "connectorType":"C_TYPE_2"
+               "id": 1,
+               "maxAmp": 16,
+               "phase": 3,
+               "voltage": 480,
+               "chargingProtocol": "MODE3",
+               "current": "AC",
+               "connectorType": "C_TYPE_2"
             }
          ]
       }
@@ -480,22 +480,22 @@ Empty
 ```json
 [
     {
-        "id":13,
-        "maxAmp":16,
-        "phase":1,
-        "voltage":240,
-        "chargingProtocol":"MODE3",
-        "current":"AC",
-        "connectorType":"TESLA"
+        "id": 13,
+        "maxAmp": 16,
+        "phase": 1,
+        "voltage": 240,
+        "chargingProtocol": "MODE3",
+        "current": "AC",
+        "connectorType": "TESLA"
     },
     {
-        "id":7,
-        "maxAmp":16,
-        "phase":1,
-        "voltage":240,
-        "chargingProtocol":"MODE3",
-        "current":"AC",
-        "connectorType":"TESLA"
+        "id": 7,
+        "maxAmp": 16,
+        "phase": 1,
+        "voltage": 240,
+        "chargingProtocol": "MODE3",
+        "current": "AC",
+        "connectorType": "TESLA"
     }
 ]
 ```
@@ -505,25 +505,25 @@ Empty
 #### Request
 ```json
 {
-    "maxAmp":16,
-    "phase":1,
-    "voltage":240,
-    "chargingProtocol":"MODE3",
-    "current":"AC",
-    "connectorType":"TESLA"
+    "maxAmp": 16,
+    "phase": 1,
+    "voltage": 240,
+    "chargingProtocol": "MODE3",
+    "current": "AC",
+    "connectorType": "TESLA"
 }
 ```
 
 #### Response
 ```json
 {
-    "id":13,
-    "maxAmp":16,
-    "phase":1,
-    "voltage":240,
-    "chargingProtocol":"MODE3",
-    "current":"AC",
-    "connectorType":"TESLA"
+    "id": 13,
+    "maxAmp": 16,
+    "phase": 1,
+    "voltage": 240,
+    "chargingProtocol": "MODE3",
+    "current": "AC",
+    "connectorType": "TESLA"
 }
 ```
 
@@ -535,13 +535,13 @@ Empty
 #### Response
 ```json
 {
-   "id":1,
-   "maxAmp":16,
-   "phase":3,
-   "voltage":480,
-   "chargingProtocol":"MODE3",
-   "current":"AC",
-   "connectorType":"C_TYPE_2"
+   "id": 1,
+   "maxAmp": 16,
+   "phase": 3,
+   "voltage": 480,
+   "chargingProtocol": "MODE3",
+   "current": "AC",
+   "connectorType": "C_TYPE_2"
 }
 ```
 
@@ -550,26 +550,26 @@ Empty
 #### Request
 ```json
 {
-   "id":1,
-   "maxAmp":32,
-   "phase":3,
-   "voltage":240,
-   "chargingProtocol":"MODE3",
-   "current":"AC",
-   "connectorType":"C_TYPE_2"
+   "id": 1,
+   "maxAmp": 32,
+   "phase": 3,
+   "voltage": 240,
+   "chargingProtocol": "MODE3",
+   "current": "AC",
+   "connectorType": "C_TYPE_2"
 }
 ```
 
 #### Response
 ```json
 {
-   "id":1,
-   "maxAmp":32,
-   "phase":3,
-   "voltage":240,
-   "chargingProtocol":"MODE3",
-   "current":"AC",
-   "connectorType":"C_TYPE_2"
+   "id": 1,
+   "maxAmp": 32,
+   "phase": 3,
+   "voltage": 240,
+   "chargingProtocol": "MODE3",
+   "current": "AC",
+   "connectorType": "C_TYPE_2"
 }
 ```
 
@@ -590,59 +590,59 @@ Empty
 ```json
 [
     {
-        "id":4,
-        "identifier":2,
-        "connectors":[
+        "id": 4,
+        "identifier": 2,
+        "connectors": [
             {
-                "id":12,
-                "maxAmp":16,
-                "phase":3,
-                "voltage":240,
-                "chargingProtocol":"MODE3",
-                "current":"AC",
-                "connectorType":"CEE_7_7"
+                "id": 12,
+                "maxAmp": 16,
+                "phase": 3,
+                "voltage": 240,
+                "chargingProtocol": "MODE3",
+                "current": "AC",
+                "connectorType": "CEE_7_7"
             },
             {
-                "id":10,
-                "maxAmp":16,
-                "phase":3,
-                "voltage":240,
-                "chargingProtocol":"MODE3",
-                "current":"AC",
-                "connectorType":"C_G105"
+                "id": 10,
+                "maxAmp": 16,
+                "phase": 3,
+                "voltage": 240,
+                "chargingProtocol": "MODE3",
+                "current": "AC",
+                "connectorType": "C_G105"
             },
             {
-                "id":11,
-                "maxAmp":16,
-                "phase":3,
-                "voltage":240,
-                "chargingProtocol":"MODE3",
-                "current":"AC",
-                "connectorType":"TESLA"
+                "id": 11,
+                "maxAmp": 16,
+                "phase": 3,
+                "voltage": 240,
+                "chargingProtocol": "MODE3",
+                "current": "AC",
+                "connectorType": "TESLA"
             }
         ]
     },
     {
-        "id":3,
-        "identifier":1,
-        "connectors":[
+        "id": 3,
+        "identifier": 1,
+        "connectors": [
             {
-                "id":13,
-                "maxAmp":16,
-                "phase":1,
-                "voltage":240,
-                "chargingProtocol":"MODE3",
-                "current":"AC",
-                "connectorType":"TESLA"
+                "id": 13,
+                "maxAmp": 16,
+                "phase": 1,
+                "voltage": 240,
+                "chargingProtocol": "MODE3",
+                "current": "AC",
+                "connectorType": "TESLA"
             },
             {
-                "id":7,
-                "maxAmp":16,
-                "phase":1,
-                "voltage":240,
-                "chargingProtocol":"MODE3",
-                "current":"AC",
-                "connectorType":"TESLA"
+                "id": 7,
+                "maxAmp": 16,
+                "phase": 1,
+                "voltage": 240,
+                "chargingProtocol": "MODE3",
+                "current": "AC",
+                "connectorType": "TESLA"
             }
         ]
     }
@@ -654,34 +654,34 @@ Empty
 #### Request
 ```json
 {
-    "identifier":6,
-    "connectors":[
+    "identifier": 6,
+    "connectors": [
         {
-            "id":12,
-            "maxAmp":16,
-            "phase":3,
-            "voltage":240,
-            "chargingProtocol":"MODE3",
-            "current":"AC",
-            "connectorType":"CEE_7_7"
+            "id": 12,
+            "maxAmp": 16,
+            "phase": 3,
+            "voltage": 240,
+            "chargingProtocol": "MODE3",
+            "current": "AC",
+            "connectorType": "CEE_7_7"
         },
         {
-            "id":10,
-            "maxAmp":16,
-            "phase":3,
-            "voltage":240,
-            "chargingProtocol":"MODE3",
-            "current":"AC",
-            "connectorType":"C_G105"
+            "id": 10,
+            "maxAmp": 16,
+            "phase": 3,
+            "voltage": 240,
+            "chargingProtocol": "MODE3",
+            "current": "AC",
+            "connectorType": "C_G105"
         },
         {
-            "id":11,
-            "maxAmp":16,
-            "phase":3,
-            "voltage":240,
-            "chargingProtocol":"MODE3",
-            "current":"AC",
-            "connectorType":"TESLA"
+            "id": 11,
+            "maxAmp": 16,
+            "phase": 3,
+            "voltage": 240,
+            "chargingProtocol": "MODE3",
+            "current": "AC",
+            "connectorType": "TESLA"
         }
     ]
 }
@@ -690,35 +690,35 @@ Empty
 #### Response
 ```json
 {
-    "id":6,
-    "identifier":6,
-    "connectors":[
+    "id": 6,
+    "identifier": 6,
+    "connectors": [
         {
-            "id":17,
-            "maxAmp":16,
-            "phase":3,
-            "voltage":240,
-            "chargingProtocol":"MODE3",
-            "current":"AC",
-            "connectorType":"CEE_7_7"
+            "id": 17,
+            "maxAmp": 16,
+            "phase": 3,
+            "voltage": 240,
+            "chargingProtocol": "MODE3",
+            "current": "AC",
+            "connectorType": "CEE_7_7"
         },
         {
-            "id":19,
-            "maxAmp":16,
-            "phase":3,
-            "voltage":240,
-            "chargingProtocol":"MODE3",
-            "current":"AC",
-            "connectorType":"TESLA"
+            "id": 19,
+            "maxAmp": 16,
+            "phase": 3,
+            "voltage": 240,
+            "chargingProtocol": "MODE3",
+            "current": "AC",
+            "connectorType": "TESLA"
         },
         {
-            "id":18,
-            "maxAmp":16,
-            "phase":3,
-            "voltage":240,
-            "chargingProtocol":"MODE3",
-            "current":"AC",
-            "connectorType":"C_G105"
+            "id": 18,
+            "maxAmp": 16,
+            "phase": 3,
+            "voltage": 240,
+            "chargingProtocol": "MODE3",
+            "current": "AC",
+            "connectorType": "C_G105"
         }
     ]
 }
@@ -732,35 +732,35 @@ Empty
 #### Response
 ```json
 {
-    "id":6,
-    "identifier":6,
-    "connectors":[
+    "id": 6,
+    "identifier": 6,
+    "connectors": [
         {
-            "id":17,
-            "maxAmp":16,
-            "phase":3,
-            "voltage":240,
-            "chargingProtocol":"MODE3",
-            "current":"AC",
-            "connectorType":"CEE_7_7"
+            "id": 17,
+            "maxAmp": 16,
+            "phase": 3,
+            "voltage": 240,
+            "chargingProtocol": "MODE3",
+            "current": "AC",
+            "connectorType": "CEE_7_7"
         },
         {
-            "id":19,
-            "maxAmp":16,
-            "phase":3,
-            "voltage":240,
-            "chargingProtocol":"MODE3",
-            "current":"AC",
-            "connectorType":"TESLA"
+            "id": 19,
+            "maxAmp": 16,
+            "phase": 3,
+            "voltage": 240,
+            "chargingProtocol": "MODE3",
+            "current": "AC",
+            "connectorType": "TESLA"
         },
         {
-            "id":18,
-            "maxAmp":16,
-            "phase":3,
-            "voltage":240,
-            "chargingProtocol":"MODE3",
-            "current":"AC",
-            "connectorType":"C_G105"
+            "id": 18,
+            "maxAmp": 16,
+            "phase": 3,
+            "voltage": 240,
+            "chargingProtocol": "MODE3",
+            "current": "AC",
+            "connectorType": "C_G105"
         }
     ]
 }
@@ -771,16 +771,16 @@ Empty
 #### Request
 ```json
 {
-    "id":5,
-    "identifier":5,
-    "connectors":[
+    "id": 5,
+    "identifier": 5,
+    "connectors": [
         {
-            "maxAmp":16,
-            "phase":3,
-            "voltage":240,
-            "chargingProtocol":"MODE3",
-            "current":"AC",
-            "connectorType":"CEE_7_7"
+            "maxAmp": 16,
+            "phase": 3,
+            "voltage": 240,
+            "chargingProtocol": "MODE3",
+            "current": "AC",
+            "connectorType": "CEE_7_7"
         }
     ]
 }
@@ -789,17 +789,17 @@ Empty
 #### Response
 ```json
 {
-    "id":5,
-    "identifier":5,
-    "connectors":[
+    "id": 5,
+    "identifier": 5,
+    "connectors": [
         {
-            "id":20,
-            "maxAmp":16,
-            "phase":3,
-            "voltage":240,
-            "chargingProtocol":"MODE3",
-            "current":"AC",
-            "connectorType":"CEE_7_7"
+            "id": 20,
+            "maxAmp": 16,
+            "phase": 3,
+            "voltage": 240,
+            "chargingProtocol": "MODE3",
+            "current": "AC",
+            "connectorType": "CEE_7_7"
         }
     ]
 }
@@ -821,27 +821,27 @@ Empty
 #### Response
 ```json
 {
-    "href":"/config/manufacturers",
-    "previous":{
-        "href":""
+    "href": "/config/manufacturers",
+    "previous": {
+        "href": ""
     },
-    "next":{
-        "href":""
+    "next": {
+        "href": ""
     },
-    "first":{
-        "href":"/config/manufacturers?offset=0&limit=10"
+    "first": {
+        "href": "/config/manufacturers?offset=0&limit=10"
     },
-    "last":{
-        "href":"/config/manufacturers?offset=0&limit=10"
+    "last": {
+        "href": "/config/manufacturers?offset=0&limit=10"
     },
-    "elements":[
+    "elements": [
         {
-            "id":1,
-            "code":"MOTOWN"
+            "id": 1,
+            "code": "MOTOWN"
         },
         {
-            "id":2,
-            "code":"ACME"
+            "id": 2,
+            "code": "ACME"
         }
     ]
 }
@@ -855,8 +855,8 @@ Empty
 #### Response
 ```json
 {
-    "id":1,
-    "code":"MOTOWN"
+    "id": 1,
+    "code": "MOTOWN"
 }
 ```
 
@@ -865,15 +865,15 @@ Empty
 #### Request
 ```json
 {
-    "code":"MyCode"
+    "code": "MyCode"
 }
 ```
 
 #### Response
 ```json
 {
-    "id":3,
-    "code":"MyCode"
+    "id": 3,
+    "code": "MyCode"
 }
 ```
 
@@ -882,15 +882,15 @@ Empty
 #### Request
 ```json
 {
-    "code":"MyNewCode"
+    "code": "MyNewCode"
 }
 ```
 
 #### Response
 ```json
 {
-    "id":3,
-    "code":"MyNewCode"
+    "id": 3,
+    "code": "MyNewCode"
 }
 ```
 
