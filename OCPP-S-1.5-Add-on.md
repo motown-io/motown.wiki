@@ -10,27 +10,14 @@ Cache, Data Transfer, Get Configuration, Get Diagnostics, Get Local List Version
 Transaction, Remote Stop Transaction, Reserve Now, Reset, Send Local List, Unlock Connector and 
 Update Firmware. 
 
-The Charging Station communication will get linked to this add-on upon receipt of the Charging Station's BootNotification. 
+The Charging Station communication will get 'linked' to this specific add-on upon receipt of the Charging Station's BootNotification. Allowing Motown to support different versions of the OCPP protocol in parallel.
 
 # Technology
 The OCPP standard is implemented using the Simple Object Access Protocol(SOAP), specifically SOAP v1.2. 
 
 # Configuration
 
-web.xml
-```xml
-    <servlet>
-        <servlet-name>CXFServlet</servlet-name>
-        <servlet-class>org.apache.cxf.transport.servlet.CXFServlet</servlet-class>
-        <load-on-startup>1</load-on-startup>
-        <async-supported>true</async-supported>
-    </servlet>
 
-    <servlet-mapping>
-        <servlet-name>CXFServlet</servlet-name>
-        <url-pattern>/services/*</url-pattern>
-    </servlet-mapping>
-```
 Spring context xml
 ```xml
 <bean id="centralSystemServiceOcpp15" class="io.motown.ocpp.v15.soap.centralsystem.MotownCentralSystemService">
@@ -123,4 +110,19 @@ Spring context xml
     </bean>
 ```
 
-According to the mapping above, the endpoint of the service will be  http://<server>/services/centralSystemServiceOcpp15. The WSDL can be obtained from http://<server>/services/centralSystemServiceOcpp15?wsdl.
+Sample web.xml configuration
+```xml
+    <servlet>
+        <servlet-name>CXFServlet</servlet-name>
+        <servlet-class>org.apache.cxf.transport.servlet.CXFServlet</servlet-class>
+        <load-on-startup>1</load-on-startup>
+        <async-supported>true</async-supported>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>CXFServlet</servlet-name>
+        <url-pattern>/services/*</url-pattern>
+    </servlet-mapping>
+```
+
+According to the mapping and configuration above, the endpoint of the service will be  http://<server>/services/centralSystemServiceOcpp15. The WSDL can be obtained from http://<server>/services/centralSystemServiceOcpp15?wsdl.
