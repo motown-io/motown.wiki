@@ -1,10 +1,6 @@
 # Responsibility
 
-TODO
-
-# Configuration flow
-
-TODO
+The operator add-on is used by the operators to manage their charging stations.
 
 # Configuring the add-on
 

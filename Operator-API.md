@@ -350,11 +350,11 @@ Specifies the accessibility, address and coordinates upon initial placement of t
 ```
 
 ### Register
-Registers and accepts a Charging Station. In case the specified Charging Station does not exist yet, it will be created, registered and accepted.
+Creates and accepts a Charging Station. In case the specified Charging Station does not exist yet, it will be created, registered and accepted.
 #### Example request
 ```json
 [
-  "Register",
+  "AcceptChargingStation",
   {}
 ]
 ```
