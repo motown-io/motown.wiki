@@ -55,6 +55,7 @@ The API has built in pagination. When retrieving resources, the response contain
         "HeartBeatInterval": 900, 
         "ResetRetries": 3
       }, 
+      "configured": true,
       "country": "The Netherlands", 
       "evses": [
         {
