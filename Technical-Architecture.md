@@ -49,20 +49,16 @@ TODO describe architecture and principles used (link to explanations?)
 
 Motown consists of several components. Each of these has their distinct part to play in a Motown system.
 
-* [[Motown Core]]
-* [[Operator API Add-on]]
-* [[Charging Station Configuration Add-on]]
-* [[OCPP/S 1.2 Add-on]]
-* [[OCPP/S 1.5 Add-on]]
-* [[OCPP/J 1.5 Add-on]]
-* [[VAS Add-on]]
-* [[Identification Authorization Add-on]]
-* etc.
-
-```
-TODO: give a short summary of the components in the list above.
-Create pages and give a more complete description of the components on the pages themselves.
-```
+| Component | Role/purpose |
+| --- | ---|
+| [[Motown Core]] | The basic blocks (core-api) that are to be used in other packages as well as the domain logic (command-handling) around the defined aggregates. |
+| [[Operator API Add-on]] | Provides a JSON endpoint to the system which can be used to trigger several operator related actions (resetting charging stations, unlocking connectors etc). |
+| [[Charging Station Configuration Add-on]] | Configures charging stations that are new to the system and provides a JSON endpoint to create and update charging station configurations. |
+| [[OCPP/S 1.2 Add-on]] | Implements OCPP ([Open Charge Point Protocol](http://en.wikipedia.org/wiki/Open_Charge_Point_Protocol)) version 1.2 using SOAP. |
+| [[OCPP/S 1.5 Add-on]] | Implements OCPP (Open Charge Point Protocol) version 1.5 using SOAP. |
+| [[OCPP/J 1.5 Add-on]] | Implements OCPP (Open Charge Point Protocol) version 1.5 using JSON over Web Sockets. |
+| [[VAS Add-on]] | Provides an implementation of the VAS (Value Added Service) interfaces which provides a way to have third parties connect to your Motown instance and display information about the charging stations. |
+| [[Identification Authorization Add-on]] | Authorizes identifications (eg. RFID tags) by contacting configured authorization services. Motown provides a service that can connect to [CIR](https://eviolin.ev-services.net/cir/service.asmx). |
 
 ## Scenarios
 
