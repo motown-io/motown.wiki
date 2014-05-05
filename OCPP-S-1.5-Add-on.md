@@ -13,7 +13,8 @@ Update Firmware.
 The Charging Station communication will get 'linked' to this specific add-on upon receipt of the Charging Station's BootNotification. Allowing Motown to support different versions of the OCPP protocol in parallel.
 
 # Technology
-The OCPP standard is implemented using the Simple Object Access Protocol(SOAP), specifically SOAP v1.2. 
+The OCPP standard is implemented using the Simple Object Access Protocol(SOAP), specifically SOAP v1.2 with WS-Addressing. 
+The server and client side of the webservice have been built with [Apache CXF](http://cxf.apache.org/)
 
 # Configuring the add-on
 
