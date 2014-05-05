@@ -72,10 +72,85 @@ As with all configuration samples, Spring is not required but it makes configura
 </bean>
 ```
 
-## Event listener
-
 ## Subscriber service
 
-## SOAP endpoint
+The subscriber service
+
+```xml
+<!-- executor service for pushing status changes to subscribers -->
+<bean id="vasExecutorService" class="java.util.concurrent.Executors"
+      factory-method="newCachedThreadPool"
+      destroy-method="shutdownNow"/>
+
+<!-- client which will be used to push status changes to subscribers -->
+<bean id="vasSubscriberSoapClient" class="io.motown.vas.v10.soap.subscriber.VasSubscriberSoapClient">
+    <property name="proxyFactory">
+        <bean class="io.motown.vas.v10.soap.subscriber.VasSubscriberServiceProxyFactory"/>
+    </property>
+    <property name="publisherIdentity" value="${io.motown.vas.v10.soap.publisher.identity}"/>
+</bean>
+
+<bean id="subscriberService" class="io.motown.vas.viewmodel.VasSubscriberService">
+    <!-- repository mentioned in earlier example -->
+    <property name="subscriptionRepository" ref="subscriptionRepository"/>
+    <property name="executorService" ref="vasExecutorService"/>
+    <property name="subscriberClient" ref="vasSubscriberSoapClient"/>
+</bean>
+```
+
+
+## Event listener
+
+```xml
+<!-- make sure Axon picks up the EventHandler -->
+<axon:annotation-config/>
+
+<bean class="io.motown.vas.viewmodel.VasEventHandler">
+    <!-- repository mentioned in earlier example -->
+    <property name="chargingStationRepository" ref="chargingStationRepository"/>
+    <property name="configurationConversionService">
+        <bean class="io.motown.vas.viewmodel.ConfigurationConversionService"/>
+    </property>
+    <!-- service mentioned in earlier example -->
+    <property name="subscriberService" ref="subscriberService"/>
+</bean>
+```
+
+## Publisher service
+
+The publisher service handles incoming requests to the Motown VAS interface. It requires references to the charging station and subscription repositories. Besides the repositories it requires a VasConversionService to translate charging stations from the repository to a representation the web service understands.
+
+Spring sample:
+
+```xml
+<bean id="vasPublisherService" class="io.motown.vas.v10.soap.publisher.MotownVasPublisherService">
+    <property name="vasConversionService">
+        <bean class="io.motown.vas.v10.soap.VasConversionService"/>
+    </property>
+    <!-- repositories mentioned in earlier samples -->
+    <property name="chargingStationRepository" ref="vasWebServicesChargingStationRepository"/>
+    <property name="subscriptionRepository" ref="vasWebServicesSubscriptionRepository"/>
+</bean>
+
+<jaxws:endpoint implementor="#vasPublisherService"
+                address="/vasPublisherService" />
+```
+
+Web.xml:
+
+```xml
+<servlet>
+    <servlet-name>CXFServlet</servlet-name>
+    <servlet-class>org.apache.cxf.transport.servlet.CXFServlet</servlet-class>
+    <load-on-startup>1</load-on-startup>
+    <async-supported>true</async-supported>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>CXFServlet</servlet-name>
+    <url-pattern>/services/*</url-pattern>
+</servlet-mapping>
+
+```
 
 # API
