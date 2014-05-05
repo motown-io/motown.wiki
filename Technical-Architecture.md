@@ -16,6 +16,12 @@ This architectural approach leads to a number of design decisions. The first of 
 * Composability is enabled by giving implementations of the system the freedom to choose its own persistence and communication solutions. For instance, event sourcing could be enabled using persistence solutions ranging from simple file system storage to large clustered databases. 
 * Add-ons are enabled because the core of the application is agnostic to its inputs and outputs. These inputs and outputs can be provided by first party Motown add-ons but could also be provided by third party add-ons (open or closed).
 
+![CQRS][cqrs-img]
+
+The second design decision is applying the [Command Query Responsibility Segregation (CQRS) pattern][fowler-cqrs]. CQRS is, at its core, a relatively simple architectural pattern that allows you to use a separate model for updating information (command) and a separate model for retrieving information (query). CQRS naturally fits with some other architectural patterns:
+
+* CQRS is a good fit for complex domains. Another natural fit for these domains is domain-driven design (DDD). DDD’s patterns (e.g. entities, aggregates, value objects) will be used to model the core domain of the system. DDD also naturally fits the hexagonal architecture as the domain layer in DDD delegates technical details to the infrastructure layer.
+* Updating information in CQRS is done by sending commands to a domain. A natural consequence of using commands is to generate events that describe the required changes to the domain. Adding event sourcing and storing the domain’s events in the order they were applied gives us historical data for research purposes, replayability of past events for robustness, and an audit log.
 
 
 
@@ -79,3 +85,5 @@ Describe what efforts we took to ensure security, what has been taken care of fo
 
 [cockburn-hexagonal]: http://alistair.cockburn.us/Hexagonal+architecture "Alistair Cockburn's hexagonal architecture"
 [hexagonal-img]: assets/images/ports-and-adapters.png "Alistair Cockburn's hexagonal architecture, or "ports and adapters" from http://www.dossier-andreas.net/software_architecture/ports_and_adapters.html"
+[fowler-cqrs]: http://martinfowler.com/bliki/CQRS.html "CQRS by Martin Fowler"
+[cqrs-img]: assets/images/cqrs.png "CQRS from http://martinfowler.com/bliki/CQRS.html"
