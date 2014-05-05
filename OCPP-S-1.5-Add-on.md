@@ -15,44 +15,60 @@ The Charging Station communication will get 'linked' to this specific add-on upo
 # Technology
 The OCPP standard is implemented using the Simple Object Access Protocol(SOAP), specifically SOAP v1.2. 
 
-# Configuration
+# Configuring the add-on
 
+All configuration samples below are Spring based. Spring is not required but it makes configuration a lot easier.
 
-Spring context xml
+## JPA
+Make sure a JPA entity manager factory is running.
+
+The JPA entities reside in package:
+- `io.motown.ocpp.viewmodel.persistence.entities`
+
+The repositories reside in package:
+- `io.motown.ocpp.viewmodel.persistence.repositories`
+
+Sample JPA configuration:
 ```xml
-    <!-- The central system implementation -->
-    <bean id="centralSystemServiceOcpp15" class="io.motown.ocpp.v15.soap.centralsystem.MotownCentralSystemService">
-        <property name="domainService" ref="ocppDomainService"/>
-        <!-- Continuations are used for calls with a potentially high duration like Authorize and incoming DataTransfer (which consult 'other' systems). This specifies the timeout in ms for suspending, so the transport thread can handle other requests. -->
-        <property name="continuationTimeout" value="100"/>
-        <!-- The heartbeat interval in seconds that gets returned to the Charging Station upon a BootNotification. -->
-        <property name="heartbeatIntervalFallback" value="900"/>
-        <!-- Contains a specific soap header reader that obtains the Charging Station Address from the header -->
-        <property name="soapHeaderReader">
-            <bean class="io.motown.ocpp.soaputils.header.CXFSoapHeaderReader"/>
-        </property>
-        <!-- add-on id is a string value which is used to identify an add-on when multiple add-ons of the same type are running -->
-        <property name="addOnId" value="1"/>
-    </bean>
+    <jdbc:embedded-database id="ocppWebservicesDataSource" type="HSQL"/>
 
-    <!-- Endpoint configuration -->
-    <jaxws:endpoint implementor="#centralSystemServiceOcpp15"
-                    address="/centralSystemServiceOcpp15"/>
-
-    <!-- The OCPP client configuration -->
-    <bean id="chargingStationOcpp15ProxyFactory"
-          class="io.motown.ocpp.v15.soap.chargepoint.ChargingStationProxyFactory"/>
-
-    <bean id="ocpp15SoapClient" class="io.motown.ocpp.v15.soap.chargepoint.ChargingStationOcpp15SoapClient">
-        <property name="domainService" ref="ocppDomainService"/>
-        <property name="chargingStationProxyFactory" ref="chargingStationOcpp15ProxyFactory"/>
-        <property name="identifyingTokenConverterService">
-            <bean class="io.motown.ocpp.v15.soap.chargepoint.IdentifyingTokenConverterService"/>
+    <bean id="entityManagerFactoryOcppWebServices"
+              class="org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean">
+        <property name="dataSource" ref="ocppWebservicesDataSource"/>
+        <property name="packagesToScan" value="io.motown.ocpp.viewmodel.persistence.entities"/>
+        <property name="jpaVendorAdapter">
+            <bean class="org.springframework.orm.jpa.vendor.HibernateJpaVendorAdapter">
+                <property name="database" value="HSQL"/>
+                <property name="generateDdl" value="true"/>
+            </bean>
         </property>
     </bean>
 
-    <bean class="io.motown.ocpp.v15.soap.centralsystem.schema.ObjectFactory"/>
+    <bean id="chargingStationRepositoryOcppWebServices"
+                class="io.motown.ocpp.viewmodel.persistence.repositories.ChargingStationRepository">
+          <property name="entityManagerFactory" ref="entityManagerFactoryOcppWebServices"/>
+    </bean>
 
+    <bean id="reservationIdentifierRepositoryOcppWebServices"
+                class="io.motown.ocpp.viewmodel.persistence.repositories.ReservationIdentifierRepository">
+          <property name="entityManagerFactory" ref="entityManagerFactoryOcppWebServices"/>
+    </bean>
+
+    <bean id="transactionRepositoryOcppWebServices"
+                class="io.motown.ocpp.viewmodel.persistence.repositories.TransactionRepository">
+          <property name="entityManagerFactory" ref="entityManagerFactoryOcppWebServices"/>
+    </bean>
+
+    <bean id="ocppWebServicesTransactionManager" class="org.springframework.orm.jpa.JpaTransactionManager">
+          <property name="entityManagerFactory" ref="entityManagerFactoryOcppWebServices"/>
+    </bean>
+```
+
+## Domain service
+The domain service (io.motown.ocpp.viewmodel.domain.DomainService) contains the logic for accessing the repositories, and sending commands to the Motown Core.
+
+Sample configuration:
+```xml
     <bean id="ocppDomainService" class="io.motown.ocpp.viewmodel.domain.DomainService">
         <property name="chargingStationRepository" ref="chargingStationRepositoryOcppWebServices"/>
         <property name="commandGateway" ref="domainCommandGateway"/>
@@ -74,41 +90,52 @@ Spring context xml
         <property name="gatewayInterface" value="io.motown.ocpp.viewmodel.configuration.ConfigurationCommandGateway"/>
     </bean>
 
-    <bean id="chargingStationRepositoryOcppWebServices"
-          class="io.motown.ocpp.viewmodel.persistence.repositories.ChargingStationRepository">
-        <property name="entityManagerFactory" ref="entityManagerFactoryOcppWebServices"/>
-    </bean>
-
-    <bean id="reservationIdentifierRepositoryOcppWebServices"
-          class="io.motown.ocpp.viewmodel.persistence.repositories.ReservationIdentifierRepository">
-        <property name="entityManagerFactory" ref="entityManagerFactoryOcppWebServices"/>
-    </bean>
-
-    <bean id="transactionRepositoryOcppWebServices"
-          class="io.motown.ocpp.viewmodel.persistence.repositories.TransactionRepository">
-        <property name="entityManagerFactory" ref="entityManagerFactoryOcppWebServices"/>
-    </bean>
-
-    <bean id="ocppWebServicesTransactionManager" class="org.springframework.orm.jpa.JpaTransactionManager">
-        <property name="entityManagerFactory" ref="entityManagerFactoryOcppWebServices"/>
-    </bean>
-
-    <jdbc:embedded-database id="ocppWebservicesDataSource" type="HSQL"/>
-
     <bean id="eventWaitingGateway" class="io.motown.domain.utils.axon.EventWaitingGateway">
         <property name="commandBus" ref="commandBus"/>
         <property name="eventBus" ref="eventBus"/>
     </bean>
+```
 
-    <bean id="entityManagerFactoryOcppWebServices"
-          class="org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean">
-        <property name="dataSource" ref="ocppWebservicesDataSource"/>
-        <property name="packagesToScan" value="io.motown.ocpp.viewmodel.persistence.entities"/>
-        <property name="jpaVendorAdapter">
-            <bean class="org.springframework.orm.jpa.vendor.HibernateJpaVendorAdapter">
-                <property name="database" value="HSQL"/>
-                <property name="generateDdl" value="true"/>
-            </bean>
+
+## OCPP Central System service
+The OCPP Central System service is the service the Charging Stations will be using to communicate with the backoffice.
+
+Sample configuration:
+```xml
+    <!-- The central system implementation -->
+    <bean id="centralSystemServiceOcpp15" class="io.motown.ocpp.v15.soap.centralsystem.MotownCentralSystemService">
+        <property name="domainService" ref="ocppDomainService"/>
+        <!-- Continuations are used for calls with a potentially high duration like Authorize and incoming DataTransfer (which consult 'other' systems). This specifies the timeout in ms for suspending, so the transport thread can handle other requests. -->
+        <property name="continuationTimeout" value="100"/>
+        <!-- The heartbeat interval in seconds that gets returned to the Charging Station upon a BootNotification. -->
+        <property name="heartbeatIntervalFallback" value="900"/>
+        <!-- Contains a specific soap header reader that obtains the Charging Station Address from the header -->
+        <property name="soapHeaderReader">
+            <bean class="io.motown.ocpp.soaputils.header.CXFSoapHeaderReader"/>
+        </property>
+        <!-- Add-on id is a string value which is used to identify an add-on when multiple add-ons of the same type are running -->
+        <property name="addOnId" value="1"/>
+    </bean>
+
+    <!-- Endpoint configuration -->
+    <jaxws:endpoint implementor="#centralSystemServiceOcpp15"
+                    address="/centralSystemServiceOcpp15"/>
+```
+
+## OCPP Charging Station client
+The OCPP client is used for communication towards Charging Stations.
+
+Sample configuration:
+```xml
+    <!-- The OCPP client configuration -->
+    <bean id="chargingStationOcpp15ProxyFactory"
+          class="io.motown.ocpp.v15.soap.chargepoint.ChargingStationProxyFactory"/>
+
+    <bean id="ocpp15SoapClient" class="io.motown.ocpp.v15.soap.chargepoint.ChargingStationOcpp15SoapClient">
+        <property name="domainService" ref="ocppDomainService"/>
+        <property name="chargingStationProxyFactory" ref="chargingStationOcpp15ProxyFactory"/>
+        <property name="identifyingTokenConverterService">
+            <bean class="io.motown.ocpp.v15.soap.chargepoint.IdentifyingTokenConverterService"/>
         </property>
     </bean>
 ```
@@ -128,4 +155,4 @@ Sample web.xml configuration
     </servlet-mapping>
 ```
 
-According to the mapping and configuration above, the endpoint of the service will be  http://<server>/services/centralSystemServiceOcpp15. The WSDL can be obtained from http://<server>/services/centralSystemServiceOcpp15?wsdl.
+According to the mapping and configuration above, the endpoint of the service will be http://<server>/services/centralSystemServiceOcpp15. The WSDL can be obtained from http://<server>/services/centralSystemServiceOcpp15?wsdl.
