@@ -77,5 +77,5 @@ Describe what efforts we took to ensure security, what has been taken care of fo
 
 ## 
 
-[hexagonal]: http://alistair.cockburn.us/Hexagonal+architecture "Alistair Cockburn's hexagonal architecture"
+[cockburn-hexagonal]: http://alistair.cockburn.us/Hexagonal+architecture "Alistair Cockburn's hexagonal architecture"
 [hexagonal-img]: assets/images/ports-and-adapters.png "Alistair Cockburn's hexagonal architecture, or "ports and adapters" from http://www.dossier-andreas.net/software_architecture/ports_and_adapters.html"
