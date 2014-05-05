@@ -20,23 +20,26 @@ The OCPP standard is implemented using the Simple Object Access Protocol(SOAP), 
 
 Spring context xml
 ```xml
-<bean id="centralSystemServiceOcpp15" class="io.motown.ocpp.v15.soap.centralsystem.MotownCentralSystemService">
+    <!-- The central system implementation -->
+    <bean id="centralSystemServiceOcpp15" class="io.motown.ocpp.v15.soap.centralsystem.MotownCentralSystemService">
         <property name="domainService" ref="ocppDomainService"/>
-        <property name="continuationTimeout" value="${io.motown.ocpp.v15.soap.cxf.continuation.timeout}"/>
-        <property name="heartbeatIntervalFallback" value="${io.motown.ocpp.viewmodel.heartbeat.interval}"/>
+        <!-- Continuations are used for calls with a potentially high duration like Authorize and incoming DataTransfer (which consult 'other' systems). This specifies the timeout in ms for suspending, so the transport thread can handle other requests. -->
+        <property name="continuationTimeout" value="100"/>
+        <!-- The heartbeat interval in seconds that gets returned to the Charging Station upon a BootNotification. -->
+        <property name="heartbeatIntervalFallback" value="900"/>
+        <!-- Contains a specific soap header reader that obtains the Charging Station Address from the header -->
         <property name="soapHeaderReader">
-            <bean class="io.motown.ocpp.soaputils.header.SoapHeaderReader"/>
+            <bean class="io.motown.ocpp.soaputils.header.CXFSoapHeaderReader"/>
         </property>
+        <!-- add-on id is a string value which is used to identify an add-on when multiple add-ons of the same type are running -->
         <property name="addOnId" value="1"/>
     </bean>
 
+    <!-- Endpoint configuration -->
     <jaxws:endpoint implementor="#centralSystemServiceOcpp15"
-                    address="/centralSystemServiceOcpp15">
-        <jaxws:inInterceptors>
-            <ref bean="replyToInterceptor"/>
-        </jaxws:inInterceptors>
-    </jaxws:endpoint>
+                    address="/centralSystemServiceOcpp15"/>
 
+    <!-- The OCPP client configuration -->
     <bean id="chargingStationOcpp15ProxyFactory"
           class="io.motown.ocpp.v15.soap.chargepoint.ChargingStationProxyFactory"/>
 
