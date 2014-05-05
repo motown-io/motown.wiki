@@ -23,14 +23,15 @@ The second design decision is applying the [Command Query Responsibility Segrega
 * CQRS is a good fit for complex domains. Another natural fit for these domains is domain-driven design (DDD). DDD’s patterns (e.g. entities, aggregates, value objects) will be used to model the core domain of the system. DDD also naturally fits the hexagonal architecture as the domain layer in DDD delegates technical details to the infrastructure layer.
 * Updating information in CQRS is done by sending commands to a domain. A natural consequence of using commands is to generate events that describe the required changes to the domain. Adding event sourcing and storing the domain’s events in the order they were applied gives us historical data for research purposes, replayability of past events for robustness, and an audit log.
 
+Combining all these architecture patterns would lead to the following (general) high level application architecture (as described in the [Axon Framework documentation][], more on Axon later).
 
+![High level application architecture from Axon Framework's documentation][axon-overview-img]
 
+Although the above describes a general application architecture for applications applying CQRS and related architecture patterns in general, and Axon Framework in particular, a few differences are noteworthy for Motown’s architecture. Most notable are the scopes of the subsystems. These are illustrated in the following image.
 
+![Scope of Motown's subsystems mapped on high level application architecture][cqrs-scope-img]
 
-
-
-
-
+As can be seen in the image above, Motown Core’s scope is limited to command handling, the domain, and event sourcing. Both third party as well as first party add-ons (e.g. Operator API, OCPP) need to implement the event handling and (user) interfaces (OCPP add-ons typically don't have UIs but do have interfaces to other systems).
 
 Motown's technical architecture is based on a set of principles. The most important principles being:
 
@@ -87,3 +88,6 @@ Describe what efforts we took to ensure security, what has been taken care of fo
 [hexagonal-img]: assets/images/ports-and-adapters.png "Alistair Cockburn's hexagonal architecture, or "ports and adapters" from http://www.dossier-andreas.net/software_architecture/ports_and_adapters.html"
 [fowler-cqrs]: http://martinfowler.com/bliki/CQRS.html "CQRS by Martin Fowler"
 [cqrs-img]: assets/images/cqrs.png "CQRS from http://martinfowler.com/bliki/CQRS.html"
+[axon-docs]: http://www.axonframework.org/docs/ "Axon Framework's reference guide"
+[axon-overview-img]: assets/images/axon-overview.png "Architecture overview of a CQRS application from http://www.axonframework.org/docs/2.1/single.html"
+[cqrs-scope-img]: assets/images/cqrs-scope.png "Motown's subsystem scopes mapped on the CQRS architectural overview"
