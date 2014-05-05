@@ -12,7 +12,7 @@ A third party uses the VAS SOAP interface to subscribe to the VAS service provid
 
 # Implementing a VAS subscriber
 
-To be able to receive status updates from Motown the [VAS subscriber WSDL](https://github.com/motown-io/motown/blob/develop/vas/v10-soap/src/main/webapp/WEB-INF/wsdl/VasSubscriberService.wsdl) should be implemented. When subscribing to the Motown VAS interface, the address of the subscriber service must be given.
+To be able to receive status updates from Motown the [VAS subscriber service](https://github.com/motown-io/motown/blob/develop/vas/v10-soap/src/main/webapp/WEB-INF/wsdl/VasSubscriberService.wsdl) should be implemented. When subscribing to the Motown VAS interface, the address of the subscriber service must be given.
 
 A sample 'subscribeRequest':
 
@@ -32,5 +32,50 @@ A sample 'subscribeRequest':
 ```
 
 # Configuring the add-on
+
+## JPA
+
+Make sure a JPA entity manager factory is running.
+
+The JPA entities reside in package
+
+- `io.motown.vas.viewmodel.persistence.entities`.
+
+The repositories reside in package
+
+- `io.motown.vas.viewmodel.persistence.repostories`.
+
+As with all configuration samples, Spring is not required but it makes configuration a lot easier. A sample configuration of JPA in this add-on:
+
+```xml
+<!-- in-memory data source as a sample -->
+<jdbc:embedded-database id="dataSource" type="HSQL" />
+
+<bean id="entityManagerFactory" class="org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean">
+    <property name="dataSource" ref="dataSource"/>
+    <property name="packagesToScan" value="io.motown.vas.viewmodel.persistence.entities"/>
+    <property name="jpaVendorAdapter">
+        <bean class="org.springframework.orm.jpa.vendor.HibernateJpaVendorAdapter">
+            <property name="database" value="HSQL"/>
+            <property name="generateDdl" value="true"/>
+        </bean>
+    </property>
+</bean>
+
+<!-- the repository beans can be used for setter injection on the domain service -->
+<bean id="chargingStationRepository" class="io.motown.vas.viewmodel.persistence.repostories.ChargingStationRepository">
+    <property name="entityManagerFactory" ref="entityManagerFactory" />
+</bean>
+
+<bean id="subscriptionRepository" class="io.motown.vas.viewmodel.persistence.repostories.SubscriptionRepository">
+    <property name="entityManagerFactory" ref="entityManagerFactory" />
+</bean>
+```
+
+## Event listener
+
+## Subscriber service
+
+## SOAP endpoint
 
 # API
