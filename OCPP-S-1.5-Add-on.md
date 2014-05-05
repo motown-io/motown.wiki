@@ -14,7 +14,8 @@ The Charging Station communication will get 'linked' to this specific add-on upo
 
 # Technology
 The OCPP standard is implemented using the Simple Object Access Protocol(SOAP), specifically SOAP v1.2 with WS-Addressing. 
-The server and client side of the webservice have been built with [Apache CXF](http://cxf.apache.org/)
+
+The server and client side of the webservice have been built with [Apache CXF](http://cxf.apache.org/).
 
 # Configuring the add-on
 
