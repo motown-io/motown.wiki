@@ -155,4 +155,4 @@ Sample web.xml configuration
     </servlet-mapping>
 ```
 
-According to the mapping and configuration above, the endpoint of the service will be http://<server>/services/centralSystemServiceOcpp15. The WSDL can be obtained from http://<server>/services/centralSystemServiceOcpp15?wsdl.
+According to the mapping and configuration above, the endpoint of the service will be [http://<server>/services/centralSystemServiceOcpp15](http://<server>/services/centralSystemServiceOcpp15). The WSDL can be obtained from [http://<server>/services/centralSystemServiceOcpp15?wsdl](http://<server>/services/centralSystemServiceOcpp15?wsdl).
