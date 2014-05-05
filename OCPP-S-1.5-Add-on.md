@@ -140,6 +140,9 @@ Sample configuration:
     </bean>
 ```
 
+## Webservice exposure
+In order to expose the service interface, the Apache CXF servlet should be included in your web.xml.
+
 Sample web.xml configuration
 ```xml
     <servlet>
