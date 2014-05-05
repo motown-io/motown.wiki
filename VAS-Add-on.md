@@ -74,7 +74,10 @@ As with all configuration samples, Spring is not required but it makes configura
 
 ## Subscriber service
 
-The subscriber service
+The subscriber service is called by the event handler to update all subscribers about a status change. It requires a ExecutorService to asynchronously update subscribers, so if a subscriber cannot be reached or throws an Exception when being called all other subscriptions are still updated.
+Besides that it requires a reference to the SubscriptionRepository and an implementation of the SubscriberClient interface to contact subscribers.
+
+Spring sample:
 
 ```xml
 <!-- executor service for pushing status changes to subscribers -->
@@ -100,6 +103,10 @@ The subscriber service
 
 
 ## Event listener
+
+The VasEventHandler handles all events to keep the state of the charging stations in its local database up to date. The status related events also trigger an update of all subscribers to the service.
+
+Spring sample:
 
 ```xml
 <!-- make sure Axon picks up the EventHandler -->
