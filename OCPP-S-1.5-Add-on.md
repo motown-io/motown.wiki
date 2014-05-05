@@ -18,7 +18,7 @@ The OCPP standard is implemented using the Simple Object Access Protocol(SOAP), 
 # Configuration
 
 web.xml
-```
+```xml
     <servlet>
         <servlet-name>CXFServlet</servlet-name>
         <servlet-class>org.apache.cxf.transport.servlet.CXFServlet</servlet-class>
@@ -32,7 +32,7 @@ web.xml
     </servlet-mapping>
 ```
 Spring context xml
-```
+```xml
 <bean id="centralSystemServiceOcpp15" class="io.motown.ocpp.v15.soap.centralsystem.MotownCentralSystemService">
         <property name="domainService" ref="ocppDomainService"/>
         <property name="continuationTimeout" value="${io.motown.ocpp.v15.soap.cxf.continuation.timeout}"/>
