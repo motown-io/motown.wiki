@@ -157,7 +157,8 @@ Web.xml:
     <servlet-name>CXFServlet</servlet-name>
     <url-pattern>/services/*</url-pattern>
 </servlet-mapping>
-
 ```
 
 # API
+
+Once configured and running the VAS add-on exposes a web service to which third parties can connect to retrieve information about the location, type and status of charging stations. The WSDL that describes this service can be found [here](https://github.com/motown-io/motown/blob/develop/vas/v10-soap/src/main/webapp/WEB-INF/wsdl/VasPublisherService.wsdl).
