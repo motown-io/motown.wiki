@@ -1,11 +1,11 @@
 # Responsibility
-The OCPP J 1.5 Add-on implements OCPP v1.5 over websockets according to the OCPPJ implementation guide, which is published at [http://www.ocppforum.net/project/index](http://www.ocppforum.net/project/index).  
+The OCPP J 1.5 Add-on implements OCPP v1.5 over websockets according to the OCPPJ implementation guide, which is (to be) published at [http://www.ocppforum.net/project/index](http://www.ocppforum.net/project/index).  
 
-**_Initiated by the Charging Station:_** Authorize, Boot Notification, Data Transfer, Diagnostics Status 
+**_Calls initiated by the Charging Station:_** Authorize, Boot Notification, Data Transfer, Diagnostics Status 
 Notification, Firmware Status Notification, Heartbeat, Meter Values, Start Transaction, Status 
 Notification and Stop Transaction.
  
-**_Initiated by Motown:_** Cancel Reservation, Change Availability, Change Configuration, Clear 
+**_Calls initiated by Motown:_** Cancel Reservation, Change Availability, Change Configuration, Clear 
 Cache, Data Transfer, Get Configuration, Get Diagnostics, Get Local List Version, Remote Start 
 Transaction, Remote Stop Transaction, Reserve Now, Reset, Send Local List, Unlock Connector and 
 Update Firmware. 
