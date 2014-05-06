@@ -13,7 +13,10 @@ Update Firmware.
 The Charging Station communication will get 'linked' to this specific add-on upon receipt of the Charging Station's BootNotification. Allowing Motown to support different versions of the OCPP protocol in parallel.
 
 # Technology
-This add on is a restful JSON service over websockets. For the messages to and from the Charging Station the [Web Application Messaging Protocol (WAMP v1)](http://wamp.ws/spec/wamp1/) is being used. 
+This add on is a restful JSON service over websockets. 
+
+For the messages to and from the Charging Station the [Web Application Messaging Protocol (WAMP v1)](http://wamp.ws/spec/wamp1/) is being used. 
+
 The Websocket part is implemented using [Atmosphere](https://github.com/Atmosphere/atmosphere).
 
 # Configuring the add-on
