@@ -66,6 +66,10 @@ Motown consists of several components. Each of these has their distinct part to 
 | [[VAS Add-on]] | Provides an implementation of the VAS (Value Added Service) interfaces which provides a way to have third parties connect to your Motown instance and display information about the charging stations. |
 | [[Identification Authorization Add-on]] | Authorizes identifications (eg. RFID tags) by contacting configured authorization services. Motown provides a service that can connect to [CIR](https://eviolin.ev-services.net/cir/service.asmx). |
 
+## Motown APIs
+
+A detailed description of the Motown APIs can be found [here](Motown-APIs).
+
 ## Scenarios
 
 ```
