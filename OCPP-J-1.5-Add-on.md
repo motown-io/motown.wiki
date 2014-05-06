@@ -1,5 +1,5 @@
 # Responsibility
-The OCPP J 1.5 Add-on implements OCPP v1.5 over websockets according to the OCPPJ implementation guide, which is published at [http://www.ocppforum.net/](http://www.ocppforum.net/).  
+The OCPP J 1.5 Add-on implements OCPP v1.5 over websockets according to the OCPPJ implementation guide, which is published at [http://www.ocppforum.net/project/index](http://www.ocppforum.net/project/index).  
 
 **_Initiated by the Charging Station:_** Authorize, Boot Notification, Data Transfer, Diagnostics Status 
 Notification, Firmware Status Notification, Heartbeat, Meter Values, Start Transaction, Status 
