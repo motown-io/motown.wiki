@@ -80,9 +80,6 @@ Before building your own eMobility system on top of Motown it is suggested to ta
 
 The [implementers guide](Implementers-Guide) is a guide for building an eMobility system using Motown.
 
-Implementers guide
-
-The next step would be 
 [maven]: http://maven.apache.org "Maven - Welcome to Apache Maven"
 [simple-demo-ui]: http://localhost:8089/
 [simple-operator-api]: http://localhost:8089/rest/operator-api/
