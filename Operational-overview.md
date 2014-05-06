@@ -13,4 +13,4 @@ To avoid unknown/unwanted Charging Stations in the system, a manual acceptance i
 ### Configuring
 Based on the 'chargePointVendor' and 'chargePointModel', an automatic configuration attempt will be made for any unconfigured Charging Station that boots. This requires the configuration to be present in the [Configuration Add on](Charging-Station-Configuration-Add-on#configuration-flow).
 
-A vendor-model configuration can be added through the [Configuration-API](Configuration API#create-charging-station-type).
+Any missing vendor-model configuration can be added through the [Configuration-API](Configuration API#create-charging-station-type).
