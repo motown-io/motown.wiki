@@ -3,11 +3,11 @@ The OCPP S 1.2 Add-on handles the communication to and from Charging Stations th
 
 As the predecessor of OCPP v1.5 this OCPP version provides a little less functionality (strikethrough is not supported in OCPP v1.2):
 
-**_Initiated by the Charging Station:_** Authorize, Boot Notification, ~~Data Transfer~~, Diagnostics Status 
+**_Calls initiated by the Charging Station:_** Authorize, Boot Notification, ~~Data Transfer~~, Diagnostics Status 
 Notification, Firmware Status Notification, Heartbeat, Meter Values, Start Transaction, Status 
 Notification and Stop Transaction.
  
-**_Initiated by Motown:_** ~~Cancel Reservation~~, Change Availability, Change Configuration, Clear 
+**_Calls initiated by Motown:_** ~~Cancel Reservation~~, Change Availability, Change Configuration, Clear 
 Cache, ~~Data Transfer~~, ~~Get Configuration~~, Get Diagnostics, ~~Get Local List Version~~, Remote Start 
 Transaction, Remote Stop Transaction, Reserve Now, Reset, ~~Send Local List~~, Unlock Connector and 
 Update Firmware.
