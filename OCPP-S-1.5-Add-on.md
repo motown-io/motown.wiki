@@ -1,11 +1,11 @@
 # Responsibility
 The OCPP S 1.5 Add-on handles the communication to and from Charging Stations that support the Open ChargePoint Protocol v1.5.
 
-**_Initiated by the Charging Station:_** Authorize, Boot Notification, Data Transfer, Diagnostics Status 
+**_Calls initiated by the Charging Station:_** Authorize, Boot Notification, Data Transfer, Diagnostics Status 
 Notification, Firmware Status Notification, Heartbeat, Meter Values, Start Transaction, Status 
 Notification and Stop Transaction.
  
-**_Initiated by Motown:_** Cancel Reservation, Change Availability, Change Configuration, Clear 
+**_Calls initiated by Motown:_** Cancel Reservation, Change Availability, Change Configuration, Clear 
 Cache, Data Transfer, Get Configuration, Get Diagnostics, Get Local List Version, Remote Start 
 Transaction, Remote Stop Transaction, Reserve Now, Reset, Send Local List, Unlock Connector and 
 Update Firmware. 
