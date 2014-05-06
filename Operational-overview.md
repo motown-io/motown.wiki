@@ -1,10 +1,15 @@
+## Security setup
+```
+TODO: describe (initial) security setup/config/settings that have to be done
+```
+
 ## Registering new Charging Stations
 
-Motown offers different ways of registering your Charging Stations with the system. 
+New Charging Stations have to be accepted and configured before they are fully operational. Until that, any bootnotification requests from the Charging Station will be rejected.
 
-### Bootnotification
-In order to register itself with the Motown Central System, a Charging Station just has to send an OCPP bootnotification request to one of the OCPP add-ons. 
-After the bootnotification has been received, the new Charging Station has to be manually accepted to complete the registration. This is typically done through an User Interface by sending an AcceptChargingStationCommand.
+### Accepting
+To avoid unknown/unwanted Charging Stations in the system, a manual acceptance is required to complete the registration. Use the operator API it's [AcceptChargingStation](Operator API#acceptchargingStation) to do so. 
 
-### Operator API
-Another way of registering new Charging Stations is through the Operator API [AcceptChargingStation](Operator API#acceptchargingStation) command. This API command will mark the new Charging Station accepted.  
+### Configuring
+Based on the 'chargePointVendor' and 'chargePointModel', an automatic configuration attempt will be made for any unconfigured Charging Station that boots. This requires the configuration to be present in the [Configuration Add on](Charging Station Configuration Add on #configuration-flow).
+A vendor-model configuration can be added through the [Configuration API](Configuration API#create-charging-station-type).
