@@ -226,4 +226,4 @@ Sample web.xml configuration
 
 ```
 
-According to the mapping and configuration above, the Charging Station's specific endpoint of the service will be [ws://<server>/socket/<ChargingStationId>](ws://\<server>\:8089/socket/\<ChargingStationId\>).
+According to the mapping and configuration above, the Charging Station's specific endpoint of the service will be [ws://\<server\>/socket/\<ChargingStationId\>](ws://<server>:8089/socket/<ChargingStationId>).
