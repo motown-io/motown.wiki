@@ -13,9 +13,11 @@ Motown's architectural requirements, as described on the [[Overview|Overview#arc
 
 ### Patterns and Principles
 
+This architectural approach leads to a number of design decisions. The first of these is applying [Alistair Cockburn’s “hexagonal architecture”, also known as “ports and adapters”][cockburn-hexagonal]. In short, the hexagonal architecture prescribes developing the core of your application without a dependency on your UI, database, or other inputs and outputs. This separation between inputs, outputs and the behavior or logic of your application allows for a composable system, which allows extension from third party add-ons. 
+
 ![Hexagonal architecture][hexagonal-img]
 
-This architectural approach leads to a number of design decisions. The first of these is applying [Alistair Cockburn’s “hexagonal architecture”, also known as “ports and adapters”][cockburn-hexagonal]. In short, the hexagonal architecture prescribes developing the core of your application without a dependency on your UI, database, or other inputs and outputs. This separation between inputs, outputs and the behavior or logic of your application allows for a composable system, which allows extension from third party add-ons. This is achieved as follows:
+This is achieved as follows:
 
 * Composability is enabled by giving implementations of the system the freedom to choose its own persistence and communication solutions. For instance, event sourcing could be enabled using persistence solutions ranging from simple file system storage to large clustered databases. 
 * Add-ons are enabled because the core of the application is agnostic to its inputs and outputs. These inputs and outputs can be provided by first party Motown add-ons but could also be provided by third party add-ons (open or closed).
