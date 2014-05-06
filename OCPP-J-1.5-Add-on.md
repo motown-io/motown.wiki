@@ -1,5 +1,5 @@
 # Responsibility
-The OCPP J 1.5 Add-on implements OCPP v1.5 over websockets.  
+The OCPP J 1.5 Add-on implements OCPP v1.5 over websockets according to the OCPPJ implementation guide, which is published at [http://www.ocppforum.net/](http://www.ocppforum.net/).  
 
 **_Initiated by the Charging Station:_** Authorize, Boot Notification, Data Transfer, Diagnostics Status 
 Notification, Firmware Status Notification, Heartbeat, Meter Values, Start Transaction, Status 
@@ -13,34 +13,8 @@ Update Firmware.
 The Charging Station communication will get 'linked' to this specific add-on upon receipt of the Charging Station's BootNotification. Allowing Motown to support different versions of the OCPP protocol in parallel.
 
 # Technology
-This add on is a restful JSON service over websockets. For the messages to and from the Charging Station the [Web Application Messaging Protocol (WAMP)](http://wamp.ws/spec/wamp1/) is being used. 
+This add on is a restful JSON service over websockets. For the messages to and from the Charging Station the [Web Application Messaging Protocol (WAMP v1)](http://wamp.ws/spec/wamp1/) is being used. 
 The Websocket part is implemented using [Atmosphere](https://github.com/Atmosphere/atmosphere).
-
-## WAMP Usage
-The request and response WAMP RPC style messages have the following structure: [A,B,C,D]
-
-A = Message type: 1, 2, 3 (where 1=CALL, 2=RESPONSE, 3=ERROR)
-B = Request Id, unique identifier to correlate async response later on
-C = The remote method to execute
-D = The JSON payload
-
-Example
-```json
-[2,
-"19223201",
-"BootNotification",
-{
-  "chargeBoxSerialNumber": "gir.vat.mx.000e48", 
-  "chargePointModel": "NQC-ACDC", 
-  "chargePointSerialNumber": "gir.vat.mx.000e48", 
-  "chargePointVendor": "DBT", 
-  "firmwareVersion": "1.0.49", 
-  "iccid": "", 
-  "imsi": "", 
-  "meterSerialNumber": "gir.vat.mx.000e48", 
-  "meterType": "DBT NQC-ACDC"
-}]
-```
 
 # Configuring the add-on
 
