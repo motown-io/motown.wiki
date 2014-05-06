@@ -68,7 +68,7 @@ Motown consists of several components. Each of these has their distinct part to 
 
 ## Motown APIs
 
-A detailed description of the Motown APIs can be found [here](Motown-APIs).
+To integrate your own applications into Motown the Motown APIs can be used. A detailed description of the Motown APIs can be found [here](Motown-APIs).
 
 ## Scenarios
 
