@@ -72,6 +72,10 @@ The distributed sample runs the functional endpoints at:
 
 # Next steps
 
+## Operational
+
+Now that Motown is up and running the next step would be connecting charging stations. The [operational overview](Operational-overview) gives an insight in how to add charging stations, setup security etc.
+
 ## Technical architecture
 
 Before building your own eMobility system on top of Motown it is suggested to take a look at the [technical architecture](Technical-Architecture). This contains an insight in the overall architecture and links to detailed descriptions of the components which together form Motown.
