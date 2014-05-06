@@ -70,6 +70,19 @@ The distributed sample runs the functional endpoints at:
 - [OCPP SOAP add on][distributed-ocpps15] - [WSDL][distributed-ocpps15-wsdl]
 - [Operator API][distributed-operator-api]
 
+# Next steps
+
+## Technical architecture
+
+Before building your own eMobility system on to of Motown we suggest to take a look at the [technical architecture[(Technical-Architecture). This contains an insight in the overall architecture and links to detailed descriptions of the components which together form Motown.
+
+## Implementers guide
+
+The [implementers guide](Implementers-Guide) is a guide for building an eMobility system using Motown.
+
+Implementers guide
+
+The next step would be 
 [maven]: http://maven.apache.org "Maven - Welcome to Apache Maven"
 [simple-demo-ui]: http://localhost:8089/
 [simple-operator-api]: http://localhost:8089/rest/operator-api/
