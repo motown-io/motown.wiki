@@ -38,3 +38,8 @@ Sample code snippet of an event handling method:
         repository.createOrUpdate(station);
     }
 ```
+
+For the @EventHandler annotation to work, it requires the following entry to be present in the Spring context xml:
+```xml
+    <axon:annotation-config/>
+```
