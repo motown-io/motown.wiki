@@ -1,0 +1,44 @@
+@startuml
+actor ChargingStation
+
+ChargingStation -> OcppSoap15: Boot Notification
+
+activate OcppSoap15
+
+OcppSoap15 -> OcppSoap15: CS known?
+
+note over OcppSoap15
+    CS not known in
+    OCPP add-on.
+end note
+
+OcppSoap15 -> Core: Create CS Command
+activate Core
+
+OcppSoap15 -> ChargingStation: Boot Notification Result
+deactivate OcppSoap15
+
+Core -> Core: Create CS
+
+Core -> EventBus: CS Created Event
+deactivate Core
+
+note over OcppSoap15
+    Using future/callback the OCPP add-on
+    picks up the created event and
+    completes the boot notification flow.
+end note
+
+EventBus -> OcppSoap15: CS Created Event
+activate OcppSoap15
+OcppSoap15 -> OcppSoap15: Create CS
+
+OcppSoap15 -> Core: Boot CS Command
+deactivate OcppSoap15
+
+activate Core
+Core -> Core: CS is configured?
+Core -> EventBus: Unconfigured CS Booted Event
+deactivate Core
+
+@enduml
