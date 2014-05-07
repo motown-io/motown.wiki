@@ -1,6 +1,6 @@
 Motown is able to run in different setups. We've included two sample setups in the samples directory. A simple, easy setup which consists of the complete Motown platform as a single application and a distributed setup which splits the platform into several independently running applications.
 
-Both setups offer different runtime characteristics but they're not intended to be used in production. Carefully compose Motown to match your system's (non) functional requirements and use the samples as inspiration but don't expect these to be a perfect fit for your requirements.
+Both sample-setups offer different runtime characteristics but they're not intended to be used in production. Carefully compose Motown to match your system's (non) functional requirements and use the samples as inspiration but don't expect these to be a perfect fit for your requirements.
 
 # Building Motown
 
