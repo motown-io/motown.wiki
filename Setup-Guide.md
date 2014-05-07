@@ -12,10 +12,16 @@ Maven is used as the build tool for Motown. See the [Maven website][maven] for m
 
 ## Running
 
+### Maven
+
 No third party applications like message brokers or database servers are required to run the simple setup.
 
 - Build with `mvn install`.
 - Run `mvn jetty:run` target.
+
+### Deploy on application server
+
+You can also choose to deploy you packaged `war` file to a Java EE 6 compatible application server (only web profile is needed). See [Java EE Compatibility][java-ee-compatibility] for more information.
 
 ## Testing
 
@@ -89,6 +95,7 @@ The [implementers guide](Implementers-Guide) is a guide for building an eMobilit
 
 [maven]: http://maven.apache.org "Maven - Welcome to Apache Maven"
 [simple-demo-ui]: http://localhost:8089/
+[java-ee-compatibility]: http://www.oracle.com/technetwork/java/javaee/overview/compatibility-jsp-136984.html "Java EE Compatibility"
 [simple-operator-api]: http://localhost:8089/rest/operator-api/
 [simple-config-api]: http://localhost:8089/rest/config/
 [simple-ocpps12]: http://localhost:8089/services/centralSystemServiceOcpp12
