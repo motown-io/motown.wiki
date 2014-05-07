@@ -1,4 +1,4 @@
-Motown is able to run in several different setups. We've included several setups in the samples directory. A simple, easy setup which consists of the complete Motown platform as a single application and a distributed setup which splits the platform into several independently running applications.
+Motown is able to run in different setups. We've included two sample setups in the samples directory. A simple, easy setup which consists of the complete Motown platform as a single application and a distributed setup which splits the platform into several independently running applications.
 
 Both setups offer different runtime characteristics but they're not intended to be used in production. Carefully compose Motown to match your system's (non) functional requirements and use the samples as inspiration but don't expect these to be a perfect fit for your requirements.
 
@@ -22,6 +22,9 @@ No third party applications like message brokers or database servers are require
 ### Links
 
 - [Demo UI][simple-demo-ui]
+
+JSON API's, SOAP and web socket endpoints.
+
 - [Operator API][simple-operator-api] ([[API documentation|Operator-API]])
 - [Charging station Configuration API][simple-config-api] ([[API documentation|Configuration-API]])
 - [OCPP/S 1.2][simple-ocpps12] - [WSDL][simple-ocpps12-wsdl]
@@ -51,7 +54,7 @@ The remainder of elements is based on local databases and a filesystem event sto
 
 - Install RabbitMQ
 - Create a new virtual host "io.motown"
--  Create a user "motown" with password "motown" (and give rights to io.motown virtual host). This can be done with the RabbitMQ management plugin (normally running [here][local-rabbitmq])
+- Create a user "motown" with password "motown" (and give rights to io.motown virtual host). This can be done with the RabbitMQ management plugin (normally running [here][local-rabbitmq])
 - Check out the motown-io sources with git
 - Build with `mvn install`
 - Every runnable component has its own `mvn jetty:run target`.
