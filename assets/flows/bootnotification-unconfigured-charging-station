@@ -1,0 +1,66 @@
+@startuml
+actor ChargingStation
+
+ChargingStation -> OcppSoap15: Boot Notification
+
+activate OcppSoap15
+
+OcppSoap15 -> OcppSoap15: CS locally known?
+note over OcppSoap15
+    If the CS is not known a
+    Create CS Command is sent.
+    Here the CS is known.
+end note
+
+note over Core
+    Command arrives at
+    core via command bus
+end note
+OcppSoap15 -> Core: Boot CS Command
+
+activate Core
+Core -> Core: CS is configured?
+note over Core
+    CS is not configured
+    in this sample
+end note
+
+note over OcppSoap15
+    Result is based on
+    local information
+end note
+OcppSoap15 -> ChargingStation: Boot Notification Result
+deactivate OcppSoap15
+
+Core -> EventBus: Unconfigured CS Booted Event
+deactivate Core
+
+EventBus -> ChargingStationConfiguration: Unconfigured CS Event
+activate ChargingStationConfiguration
+note over ChargingStationConfiguration
+    Checks if configuration is
+    known for vendor and model.
+    In this sample it's known.
+end note
+ChargingStationConfiguration -> Core: Configure CS Command
+deactivate ChargingStationConfiguration
+activate Core
+Core -> EventBus: CS Configured Event
+deactivate Core
+
+EventBus -> OcppSoap15: CS Configured Event
+activate OcppSoap15
+OcppSoap15 -> OcppSoap15: Update local info about CS
+deactivate OcppSoap15
+
+EventBus -> VAS: CS Configured Event
+activate VAS
+VAS -> VAS: Update local info about CS
+deactivate VAS
+
+EventBus -> OperatorAPI: CS Configured Event
+activate OperatorAPI
+OperatorAPI -> OperatorAPI: Update local info about CS
+deactivate OperatorAPI
+
+@enduml
