@@ -27,14 +27,14 @@ Next the defined CommandGatewayFactory can be used to send the commands.
 ## Listening to Events that are being published
 Listening for relevant events allows add-ons to keep track of any state changes in the aggregates, and update their own persistency layer.  
 
-Add an Axon @EventHandler annotation on the method that will handle the event. 
+You can listen for events by adding an Axon @EventHandler annotation on the method that will handle the event. 
 
 Sample code snippet of an event handling method: 
-`
+```java
     @EventHandler
     public void handle(ChargingStationCreatedEvent event) {
         LOG.debug("ChargingStationCreatedEvent creates [{}] in operator api repo", event.getChargingStationId());
         ChargingStation station = new ChargingStation(event.getChargingStationId().getId());
         repository.createOrUpdate(station);
     }
-`
+```
