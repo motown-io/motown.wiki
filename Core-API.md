@@ -1,10 +1,12 @@
 # Functional Overview
-The Motown Core is the heart of the system which keeps track of the state of the aggregates. As the Core has been built on the Axon Framework, the Core-API allows add-ons to communicate with the Core through Commands and Events. 
+The Motown Core is the heart of the system which keeps track of the state of the aggregates. As the Core has been built on the Axon Framework, the Core-API enables the communication with the Core through Commands and Events. 
+This API will primarily be used by the (new to develop) add-ons in the Motown ecosystem.
 
-The available commands and events are located in the package `io.motown.domain.api.chargingstation` located in the core-api project.
+The available commands to send, and events to listen for, are located in the package `io.motown.domain.api.chargingstation` located in the core-api project.
 
 ## Sending Commands to the Core
 In order to send commands to the Core, an Axon CommandBus and CommandGatewayFactory are necessary.
+
 Sample configuration:
 ```xml
     <axon:command-bus id="commandBus">
@@ -16,14 +18,23 @@ Sample configuration:
 
     <bean id="domainCommandGateway" class="org.axonframework.commandhandling.gateway.CommandGatewayFactoryBean">
         <property name="commandBus" ref="commandBus"/>
-        <!-- Interface which defines the specific commands to be sent -->
+        <!-- Interface which defines the specific commands you want to be able to send from the add on -->
         <property name="gatewayInterface" value="io.motown.ocpp.viewmodel.domain.DomainCommandGateway"/>
     </bean>
 ```
 Next the defined CommandGatewayFactory can be used to send the commands.
 
 ## Listening to Events that are being published
+Listening for relevant events allows add-ons to keep track of any state changes in the aggregates, and update their own persistency layer.  
 
-```
-TODO
-```
+Add an Axon @EventHandler annotation on the method that will handle the event. 
+
+Sample code snippet of an event handling method: 
+`
+    @EventHandler
+    public void handle(ChargingStationCreatedEvent event) {
+        LOG.debug("ChargingStationCreatedEvent creates [{}] in operator api repo", event.getChargingStationId());
+        ChargingStation station = new ChargingStation(event.getChargingStationId().getId());
+        repository.createOrUpdate(station);
+    }
+`
