@@ -6,7 +6,11 @@ When a charging station (re)boots it sends out a "BootNotification". In the flow
 
 ![Flow of a unconfigured charging station bootnotification][bootnotification-unconfigured-charging-station-img]
 
-The charging station configuration add-on listens for "UnconfiguredChargingStationBootedEvent".
+The charging station configuration add-on listens for "UnconfiguredChargingStationBootedEvent". The add-on checks its local database to see if the vendor and model mentioned in the event are known. Here the combination is known and the add-on creates a "ConfigureChargingStationCommand" with the configuration and sends it. The Motown core receives that command, updates its information about that charging station and sends out an event to indicate the charging station has been configured.
+
+Other add-ons will listen for that event and update their own representation of that charging station.
+
+![Flow of configuring a charging station][configure-charging-station-img]
 
 ```
 TODO boot/register/configuration scenario
@@ -15,3 +19,4 @@ TODO something initiated from the Operator API
 ```
 
 [bootnotification-unconfigured-charging-station-img]: assets/flows/bootnotification-unconfigured-charging-station.png
+[configure-charging-station-img]: assets/flows/configure-charging-station.png
