@@ -16,14 +16,14 @@ note over Core
     Command arrives at
     core via command bus
 end note
-OCPP -> Core: Boot CS Command
+OCPP ->> Core: Boot CS Command
 
 activate Core
 Core -> Core: CS is configured?
-Core -> EventBus: Unconfigured CS Booted Event
+Core ->> EventBus: Unconfigured CS Booted Event
 deactivate Core
 
-OCPP -> ChargingStation: Boot Notification Result
+OCPP --> ChargingStation: Boot Notification Result
 deactivate OCPP
 
 @enduml

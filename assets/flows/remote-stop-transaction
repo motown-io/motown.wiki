@@ -8,9 +8,9 @@ actor ChargingStation
 
 User -> OperatorAPI: Request Stop\nTransaction
 
-OperatorAPI -> Core: Request Stop\nTransaction Command
+OperatorAPI ->> Core: Request Stop\nTransaction Command
 
-Core -> EventBus: Stop Transaction\nRequested Event
+Core ->> EventBus: Stop Transaction\nRequested Event
 
 EventBus -> OCPP: Stop Transaction\nRequested Event
 

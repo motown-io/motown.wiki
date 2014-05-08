@@ -14,9 +14,9 @@ note over ChargingStationConfiguration
   configure the CS is sent.
 end note
 
-ChargingStationConfiguration -> Core: Configure CS Command
+ChargingStationConfiguration ->> Core: Configure CS Command
 
 Core -> Core: Update CS
 
-Core -> EventBus: CS Configured Event
+Core ->> EventBus: CS Configured Event
 @enduml

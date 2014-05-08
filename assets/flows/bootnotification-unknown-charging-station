@@ -12,15 +12,15 @@ note over OcppSoap15
     OCPP add-on.
 end note
 
-OcppSoap15 -> Core: Create CS Command
+OcppSoap15 ->> Core: Create CS Command
 activate Core
 
-OcppSoap15 -> ChargingStation: Boot Notification Result
+OcppSoap15 --> ChargingStation: Boot Notification Result
 deactivate OcppSoap15
 
 Core -> Core: Create CS
 
-Core -> EventBus: CS Created Event
+Core ->> EventBus: CS Created Event
 deactivate Core
 
 note over OcppSoap15
@@ -33,12 +33,12 @@ EventBus -> OcppSoap15: CS Created Event
 activate OcppSoap15
 OcppSoap15 -> OcppSoap15: Create CS
 
-OcppSoap15 -> Core: Boot CS Command
+OcppSoap15 ->> Core: Boot CS Command
 deactivate OcppSoap15
 
 activate Core
 Core -> Core: CS is configured?
-Core -> EventBus: Unconfigured CS Booted Event
+Core ->> EventBus: Unconfigured CS Booted Event
 deactivate Core
 
 @enduml

@@ -6,11 +6,11 @@ activate OCPP
 
 OCPP -> OCPP: Create transaction
 
-OCPP -> Core: StartTransactionCommand
+OCPP ->> Core: Start Transaction Command
 
-OCPP -> ChargingStation: Start Transaction response
+OCPP --> ChargingStation: Start Transaction response
 deactivate OCPP
 
-Core -> EventBus: TransactionStartedEvent
+Core ->> EventBus: TransactionStartedEvent
 
 @enduml

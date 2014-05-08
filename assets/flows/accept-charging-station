@@ -18,13 +18,13 @@ deactivate OperatorAPI
 User -> OperatorAPI: Accept CS
 activate OperatorAPI
 
-OperatorAPI -> Core: AcceptChargingStationCommand
+OperatorAPI ->> Core: Accept CS Command
 deactivate OperatorAPI
 
 activate Core
 Core -> Core: Update CS
 
-Core -> EventBus: CS Accepted Event
+Core ->> EventBus: CS Accepted Event
 deactivate Core
 
 EventBus -> OperatorAPI: CS Accepted Event
