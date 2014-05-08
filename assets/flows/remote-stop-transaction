@@ -1,0 +1,14 @@
+@startuml
+actor User
+
+User -> OperatorAPI: Request Stop\nTransaction
+
+OperatorAPI -> Core: Request Stop\nTransaction Command
+
+Core -> EventBus: Stop Transaction\nRequested Event
+
+EventBus -> OCPP: Stop Transaction\nRequested Event
+
+OCPP -> ChargingStation: Remote Stop\nTransaction
+
+@enduml
