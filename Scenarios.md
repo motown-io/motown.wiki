@@ -5,7 +5,7 @@ To get an impression how modules/add-ons work together a few flows have been vis
 - [Accepting/registering a charging station](#acceptingregistering-a-charging-station)
 - [Start transaction](#start-transaction)
 - [Remote stop transaction](#remote-stop-transaction)
-- [Authorizing identification](#authorizing-identification)
+- [Authorizing identification](#authorizing-an-identification-token)
 
 ## Unconfigured charging station boots
 
