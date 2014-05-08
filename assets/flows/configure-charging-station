@@ -1,0 +1,22 @@
+@startuml
+actor EventBus
+
+EventBus -> CS_Configuration: Unconfigured CS Booted Event
+
+CS_Configuration -> CS_Configuration: Vendor and model known?
+
+note over CS_Configuration
+  Add-on checks its local database
+  to see if the vendor and model
+  correspond to a configuration.
+
+  Here it does and a command to
+  configure the CS is sent.
+end note
+
+CS_Configuration -> Core: Configure CS Command
+
+Core -> Core: Update CS
+
+Core -> EventBus: CS Configured Event
+@enduml
