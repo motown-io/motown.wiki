@@ -1,11 +1,11 @@
 To get an impression how modules/add-ons work together a few flows have been visualized.
 
-- [Unconfigured charging station boots](#Unconfigured-charging-station-boots)
-- [Configure charging station](#Configure-charging-station)
+- [Unconfigured charging station boots](#unconfigured-charging-station-boots)
+- [Configure charging station](#configure-charging-station)
 - [Accepting/registering a charging station](#acceptingregistering-a-charging-station)
-- [Start transaction](#Start-transaction)
-- [Remote stop transaction](#Remote-stop-transaction)
-- [Authorizing identification](#Authorizing-identification)
+- [Start transaction](#start-transaction)
+- [Remote stop transaction](#remote-stop-transaction)
+- [Authorizing identification](#authorizing-identification)
 
 ## Unconfigured charging station boots
 
