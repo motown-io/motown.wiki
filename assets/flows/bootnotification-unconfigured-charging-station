@@ -1,12 +1,12 @@
 @startuml
 actor ChargingStation
 
-ChargingStation -> OcppSoap15: Boot Notification
+ChargingStation -> OCPP: Boot Notification
 
-activate OcppSoap15
+activate OCPP
 
-OcppSoap15 -> OcppSoap15: CS locally known?
-note over OcppSoap15
+OCPP -> OCPP: CS locally known?
+note over OCPP
     If the CS is not known a
     Create CS Command is sent.
     Here the CS is known.
@@ -16,14 +16,14 @@ note over Core
     Command arrives at
     core via command bus
 end note
-OcppSoap15 -> Core: Boot CS Command
+OCPP -> Core: Boot CS Command
 
 activate Core
 Core -> Core: CS is configured?
 Core -> EventBus: Unconfigured CS Booted Event
 deactivate Core
 
-OcppSoap15 -> ChargingStation: Boot Notification Result
-deactivate OcppSoap15
+OCPP -> ChargingStation: Boot Notification Result
+deactivate OCPP
 
 @enduml
