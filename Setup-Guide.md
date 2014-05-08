@@ -10,6 +10,12 @@ Maven is used as the build tool for Motown. See the [Maven website][maven] for m
 
 # Simple setup
 
+## Downloading
+
+The Motown source code is on github. To download it, run:
+
+`git clone git@github.com:motown-io/motown.git`
+
 ## Running
 
 ### Maven
