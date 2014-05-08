@@ -1,5 +1,10 @@
 @startuml
 actor User
+participant OperatorAPI
+participant Core
+participant EventBus
+participant OCPP
+actor ChargingStation
 
 User -> OperatorAPI: Request Stop\nTransaction
 
