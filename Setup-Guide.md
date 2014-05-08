@@ -81,9 +81,9 @@ The distributed sample runs the functional endpoints at:
 
 # Next steps
 
-## Operational
+## Scenarios
 
-Now that Motown is up and running the next step would be connecting charging stations. The [operational overview](Operational-overview) gives an insight in how to add charging stations, setup security etc.
+Now that Motown is up and running the next step would be connecting charging stations. The [scenarios](Scenarios) give an insight in a number of flows, including the adding of charging stations.
 
 ## Technical architecture
 
