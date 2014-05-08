@@ -40,14 +40,15 @@ After receiving the "Remote Stop Transaction" the charging station should stop t
 
 ![Flow of stopping a transaction][remote-stop-transaction-img]
 
-## Authorizing a identification
+## Authorizing identification
 
-```
-TODO authorize
-```
+When starting a transaction the charging station can request Motown to authorize the identification (eg. RFID token) used to start the transaction. This is done by sending an Authorize request. Authorizing an identification is done by the Identification Authorization add-on. That add-on uses one or more configured authorization services. In this sample CIR has been configured.
+
+![Flow of authorizing an identification][authorize-img]
 
 [bootnotification-unconfigured-charging-station-img]: assets/flows/bootnotification-unconfigured-charging-station.png
 [configure-charging-station-img]: assets/flows/configure-charging-station.png
 [accept-charging-station-img]: assets/flows/accept-charging-station.png
 [start-transaction-img]: assets/flows/start-transaction.png
 [remote-stop-transaction-img]: assets/flows/remote-stop-transaction.png
+[authorize-img]: assets/flows/authorize.png
