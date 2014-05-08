@@ -1,0 +1,36 @@
+@startuml
+actor ChargingStation
+
+ChargingStation -> OCPP: Authorize
+
+OCPP ->> Core: Authore Command
+
+Core ->> EventBus: Authorization\nRequested Event
+
+EventBus -> IdentificationAuthorization: Authorization\nRequested Event
+
+note over CIR
+  CIR is an external
+  service for authorizing
+  identifications
+end note
+
+IdentificationAuthorization -> CIR: Authorize identification
+CIR --> IdentificationAuthorization: Authorization result
+
+note over IdentificationAuthorization, Core: In this sample authorization is granted
+IdentificationAuthorization --> Core: Authorization Granted Command
+
+Core --> EventBus: Authorization Result Event
+
+note over OCPP
+  The OCPP add-on has
+  been waiting for an
+  Authorization Result Event
+end note
+
+EventBus -> OCPP: Authorization Result Event
+
+OCPP --> ChargingStation: Authorization Result
+
+@enduml
