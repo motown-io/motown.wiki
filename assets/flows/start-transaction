@@ -1,0 +1,16 @@
+@startuml
+actor ChargingStation
+
+ChargingStation -> OCPP: Start Transaction
+activate OCPP
+
+OCPP -> OCPP: Create transaction
+
+OCPP -> Core: StartTransactionCommand
+
+OCPP -> ChargingStation: Start Transaction response
+deactivate OCPP
+
+Core -> EventBus: TransactionStartedEvent
+
+@enduml
