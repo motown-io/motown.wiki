@@ -40,7 +40,7 @@ JSON API's, SOAP and web socket endpoints.
 
 ### Charging station configuration
 
-The configuration add-on, which ensures Motown knows how to configure the physical layout of the charging station (how many EVSE's? how many sockets? what types?), is preloaded with several vendors and models.
+The configuration add-on, which ensures Motown knows how to configure the physical layout of the charging station (how many EVSEs? how many sockets? what types?), is preloaded with several vendors and models.
 
 Vendor | Model
 ------ | -------------
