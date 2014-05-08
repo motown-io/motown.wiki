@@ -2,9 +2,13 @@ To get an impression how all modules/add-ons work together a few flows have been
 
 ## Unconfigured charging station boots
 
-When a charging station (re)boots it sends out a "BootNotification". In the flow below, the charging station is a SOAP OCPP 1.5 charging station that sends out a "BootNotification" to Motown. The OCPP module checks if it knows the charging station, here it does and it sends out a "BootChargingStationCommand". The core receives that command via the command bus (not visualized). The core checks if the charging station has been configured before. It has not so it sends out a "UnconfiguredChargingStationBootedEvent". The next flow describes an add-on that listens for that specific event.
+When a charging station (re)boots it sends out a "BootNotification".
+
+In the flow below, the charging station is a SOAP OCPP 1.5 charging station that sends a "BootNotification" to Motown. The OCPP module checks if it knows the charging station, here it does and it sends out a "BootChargingStationCommand". The core receives that command via the command bus (not visualized). The core checks if the charging station has been configured before. It has not so it sends out a "UnconfiguredChargingStationBootedEvent". The next flow describes an add-on that handles that event.
 
 ![Flow of a unconfigured charging station bootnotification][bootnotification-unconfigured-charging-station-img]
+
+## Configure charging station
 
 The charging station configuration add-on listens for "UnconfiguredChargingStationBootedEvent". The add-on checks its local database to see if the vendor and model mentioned in the event are known. Here the combination is known and the add-on creates a "ConfigureChargingStationCommand" with the configuration and sends it. The Motown core receives that command, updates its information about that charging station and sends out an event to indicate the charging station has been configured.
 
@@ -12,11 +16,21 @@ Other add-ons will listen for that event and update their own representation of 
 
 ![Flow of configuring a charging station][configure-charging-station-img]
 
+## Accepting/registering a charging station
+
+When a new (unknown) charging station sends a boot notification to Motown the boot notification response will by default be "rejected". The charging station is not allowed to initiate any communication with Motown besides boot notifications until it is accepted and configured. The configuration process is described above.
+
+Accepting a charging station is done via the operator API. Here a user is logged in to a GUI and sees a charging station that is not yet accepted in Motown. The GUI uses the operator API to send out a AcceptChargingStationCommand which is picked up by the Motown core and an event is sent out.
+
+Notice that the operator API waits to mark the charging station as accepted until the ChargingStationAcceptedEvent is received.
+
+![Flow of accepting a charging station][accept-charging-station-img]
+
 ```
-TODO boot/register/configuration scenario
 TODO authorize and start transaction
 TODO something initiated from the Operator API
 ```
 
 [bootnotification-unconfigured-charging-station-img]: assets/flows/bootnotification-unconfigured-charging-station.png
 [configure-charging-station-img]: assets/flows/configure-charging-station.png
+[accept-charging-station-img]: assets/flows/accept-charging-station.png
