@@ -2,9 +2,9 @@ To get an impression how all modules/add-ons work together a few flows have been
 
 ## Unconfigured charging station boots
 
-When a charging station (re)boots it sends out a "BootNotification".
+When a charging station (re)boots it sends out a "BootNotification". Charging stations have to be **accepted** and **configured** before they are fully operational. Until that, any boot notification request from the Charging Station will be rejected.
 
-In the flow below, the charging station is a SOAP OCPP 1.5 charging station that sends a "BootNotification" to Motown. The OCPP module checks if it knows the charging station, here it does and it sends out a "BootChargingStationCommand". The core receives that command via the command bus (not visualized). The core checks if the charging station has been configured before. It has not so it sends out a "UnconfiguredChargingStationBootedEvent". The next flow describes an add-on that handles that event.
+In the flow below, the charging station is a SOAP OCPP 1.5 charging station that sends a "BootNotification" to Motown. The OCPP module checks if it knows the charging station, here it does and it sends out a "BootChargingStationCommand". The core receives that command via the command bus (not visualized). The core checks if the charging station has been configured before. In this sample it has not, so it sends out a "UnconfiguredChargingStationBootedEvent". The next flow describes an add-on that handles that event and configures the charging station.
 
 ![Flow of a unconfigured charging station bootnotification][bootnotification-unconfigured-charging-station-img]
 
