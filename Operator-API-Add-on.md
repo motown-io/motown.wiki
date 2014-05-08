@@ -4,6 +4,10 @@ The operator add-on is used by the operators to manage their charging stations.
 
 # Configuring the add-on
 
+```
+TODO jsonCommandHandlers and userIdentitiesWithAllPermissions are not mentioned
+```
+
 ## JPA
 
 Make sure a JPA entity manager factory is running.
