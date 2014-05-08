@@ -1,5 +1,12 @@
 To get an impression how modules/add-ons work together a few flows have been visualized.
 
+- [Unconfigured charging station boots](#Unconfigured-charging-station-boots)
+- [Configure charging station](#Configure-charging-station)
+- [Accepting/registering a charging station](#acceptingregistering-a-charging-station)
+- [Start transaction](#Start-transaction)
+- [Remote stop transaction](#Remote-stop-transaction)
+- [Authorizing identification](#Authorizing-identification)
+
 ## Unconfigured charging station boots
 
 When a charging station (re)boots it sends out a "BootNotification". Charging stations have to be **accepted** and **configured** before they are fully operational. Until that, any boot notification request from the Charging Station will be rejected.
