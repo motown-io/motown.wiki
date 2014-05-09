@@ -1,14 +1,12 @@
 No third party applications like message brokers or database servers are required to run the single application setup.
 
-## Running
+## Running the sample
 - Run with the built in 'Maven Jetty Plugin' by executing the `mvn jetty:run` target.
 - Or deploy the packaged `war` file to a Java EE 6 compatible application server (only web profile is needed). See [Java EE Compatibility][java-ee-compatibility] for more information.
 
 ## Exploring the sample
 
-### Links
-
-- [Demo UI][simple-demo-ui]
+The [Demo UI][simple-demo-ui] provides a simple User Interface to trigger actions on Charging Stations.
 
 JSON API's (require authentication token):
 - [Operator API][simple-operator-api] ([[API documentation|Operator-API]])
