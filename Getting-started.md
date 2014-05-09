@@ -2,7 +2,7 @@
 
 The Motown source code is on github. To download it, run:
 
-`git clone git@github.com:motown-io/motown.git`
+`git clone https://github.com/motown-io/motown.git`
 
 # Building Motown
 Maven is used as the build tool for Motown. See the [Maven website][maven] for more information. Install version 3.0.5 or higher and use the default maven commands to build Motown.
@@ -61,7 +61,7 @@ ACME   | CORP1
 
 ### Demo UI credentials
 
-Logging in to the Demo UI is possible using any username with the password `passw`. The username `root` is granted all permissions.
+Logging in to the Demo UI is possible using any username with the password `passw`. But only username `root` is granted all permissions.
 
 # Distributed application setup
 
