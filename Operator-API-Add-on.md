@@ -4,10 +4,6 @@ The operator add-on is used by the operators to manage their charging stations.
 
 # Configuring the add-on
 
-```
-TODO jsonCommandHandlers and userIdentitiesWithAllPermissions are not mentioned
-```
-
 ## JPA
 
 Make sure a JPA entity manager factory is running.
@@ -78,6 +74,49 @@ A sample configuration is:
     <property name="jsonCommandHandlers" ref="jsonCommandHandlers"/>
     <!-- add-on id is a string value which is used to identify an add-on once multiple add-ons of the same type are running -->
     <property name="addOnId" value="1"/>
+</bean>
+```
+
+## JSON command handlers
+
+The JSON command service has a reference to all the JSON command handlers in the Spring configuration. The JSON commands are (each command having its own handler in the `io.motown.operatorapi.json.commands` package):
+
+- `AcceptChargingStation` -> `io.motown.operatorapi.json.commands.AcceptChargingStationJsonCommandHandler`
+- `AddChargingStationOpeningTimes`
+- `GrantPermission`
+- `ImproveChargingStationLocation`
+- `MoveChargingStation`
+- `PlaceChargingStation`
+- `RequestAuthorizationListVersion`
+- `RequestCancelReservation`
+- `RequestChangeAvailability`
+- `RequestChangeConfigurationItem`
+- `RequestClearCache`
+- `RequestConfigurationItems`
+- `RequestDataTransfer`
+- `RequestDiagnostics`
+- `RequestFirmwareUpdate`
+- `RequestReserveNow`
+- `RequestResetChargingStation`
+- `RequestSendAuthorizationList`
+- `RequestStartTransaction`
+- `RequestStopTransaction`
+- `RequestUnlockEvse`
+- `RevokePermission`
+- `SetChargingStationOpeningTimes`
+- `UpdateChargingStationReservable`
+
+The `AcceptChargingStation` has a reference (`userIdentitiesWithAllPermissions`) to a bean of type `java.util.HashSet`. This bean containts the usernames of the users who are allowed to create a charging station (currently only `root`). This bean is configured as follows:
+
+```xml
+<bean id="userIdentitiesWithAllPermissions" class="java.util.HashSet">
+    <constructor-arg>
+        <set>
+            <bean class="io.motown.domain.api.security.SimpleUserIdentity">
+                <constructor-arg name="identity" value="root" />
+            </bean>
+        </set>
+    </constructor-arg>
 </bean>
 ```
 
