@@ -11,7 +11,11 @@ To build run `mvn install`.
 
 # Running the samples
 
-Motown is able to run in different setups. We have included two sample setups in the samples directory. A simple, easy setup which consists of the complete Motown platform as a [single application](single-application-setup) and a [distributed setup](distributed-application-setup) which splits the platform into several independently running applications.
+Motown is able to run in different setups. We have included two sample setups in the samples directory. A simple, easy setup which consists of the complete Motown platform as a single application, and a distributed setup which splits the platform into several independently running applications.
+
+More information on each of the samples can be found below:
+- [Single application setup sample](single-application-setup)
+- [Distributed setup sample](distributed-application-setup)
 
 Both sample-setups offer different runtime characteristics but they are not intended to be used in production. Carefully compose Motown to match your system's (non) functional requirements and use the samples as inspiration but don't expect these to be a perfect fit for your requirements.
 
