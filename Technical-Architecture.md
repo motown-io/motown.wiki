@@ -29,7 +29,7 @@ The second design decision is applying the [Command Query Responsibility Segrega
 * CQRS is a good fit for complex domains. Another natural fit for these domains is domain-driven design (DDD). DDD’s patterns (e.g. entities, aggregates, value objects) will be used to model the core domain of the system. DDD also naturally fits the hexagonal architecture as the domain layer in DDD delegates technical details to the infrastructure layer.
 * Updating information in CQRS is done by sending commands to a domain. A natural consequence of using commands is to generate events that describe the required changes to the domain. Adding event sourcing and storing the domain’s events in the order they were applied gives us historical data for research purposes, replayability of past events for robustness, and an audit log.
 
-Combining all these architecture patterns would lead to the following (general) high level application architecture (as described in the [Axon Framework documentation][], more on Axon later).
+Combining all these architecture patterns would lead to the following (general) high level application architecture (as described in the [Axon Framework documentation][axon-docs], more on Axon later).
 
 ![High level application architecture from Axon Framework's documentation][axon-overview-img]
 
