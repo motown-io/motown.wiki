@@ -19,14 +19,14 @@ You need to run:
 ## Exploring the distributed sample
 
 The distributed sample runs the functional endpoints at:
-
+- [Operator API][distributed-operator-api], which also contains the basic User Interface.
 - [Core Domain][distributed-core]
 - [OCPP SOAP add on][distributed-ocpps15] - [WSDL][distributed-ocpps15-wsdl]
-- [Operator API][distributed-operator-api]
+
 
 [rabbitmq]: http://www.rabbitmq.com/ "RabbitMQ - Messaging that just works"
 [local-rabbitmq]: http://localhost:15672
 [distributed-core]: http://localhost:8080 "Core"
 [distributed-ocpps15]: http://localhost:8083 "OCPP/S 1.5"
 [distributed-ocpps15-wsdl]: http://localhost:8083/centralSystemService?wsdl "OCPP/S 1.5 WSDL"
-[distributed-operator-api]: http://localhost:8081 "Operator API"
+[distributed-operator-api]: http://localhost:8086 "Operator API"
