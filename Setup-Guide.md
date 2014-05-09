@@ -35,11 +35,12 @@ You can also choose to deploy you packaged `war` file to a Java EE 6 compatible 
 
 - [Demo UI][simple-demo-ui]
 
-JSON API's and web socket endpoints.
-
+JSON API's (require authentication token):
 - [Operator API][simple-operator-api] ([[API documentation|Operator-API]])
 - [Charging station Configuration API][simple-config-api] ([[API documentation|Configuration-API]])
-- OCPP/J 1.5, [ws://localhost:8089/websockets][simple-ocppj15] - Example for charging station with identity _CS001_, [ws://localhost:8089/websockets/CS001][simple-ocppj15-example]
+
+Web socket endpoint:
+- OCPP/J 1.5, [ws://localhost:8089/websockets][simple-ocppj15]. Example for charging station with identity _CS001_, [ws://localhost:8089/websockets/CS001][simple-ocppj15-example]
 
 SOAP services overview:
 - [Service overview][simple-soap-services]
