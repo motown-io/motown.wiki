@@ -1,5 +1,4 @@
-# Single application setup
-No third party applications like message brokers or database servers are required to run the simple setup.
+No third party applications like message brokers or database servers are required to run the single application setup.
 
 ## Running
 - Run with the built in 'Maven Jetty Plugin' by executing the `mvn jetty:run` target.
