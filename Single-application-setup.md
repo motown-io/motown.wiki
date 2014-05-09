@@ -38,3 +38,18 @@ ACME   | CORP1
 ### Demo UI credentials
 
 Logging in to the Demo UI is possible using any username with the password `passw`. But only username `root` is granted all permissions.
+
+[simple-demo-ui]: http://localhost:8089/
+[java-ee-compatibility]: http://www.oracle.com/technetwork/java/javaee/overview/compatibility-jsp-136984.html "Java EE Compatibility"
+[simple-operator-api]: http://localhost:8089/rest/operator-api/
+[simple-config-api]: http://localhost:8089/rest/config/
+[simple-ocpps12]: http://localhost:8089/services/centralSystemServiceOcpp12
+[simple-ocpps12-wsdl]: http://localhost:8089/services/centralSystemServiceOcpp12?wsdl
+[simple-ocpps15]: http://localhost:8089/services/centralSystemServiceOcpp15
+[simple-ocpps15-wsdl]: http://localhost:8089/services/centralSystemServiceOcpp15?wsdl
+[simple-ocppj15]: ws://localhost:8089/websockets
+[simple-ocppj15-example]: ws://localhost:8089/websockets/CS001
+[simple-soap-services]: http://localhost:8089/services/
+[simple-vas]: http://localhost:8089/services/vasPublisherService
+[simple-vas-wsdl]: http://localhost:8089/services/vasPublisherService?wsdl
+
