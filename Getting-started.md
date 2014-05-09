@@ -1,4 +1,4 @@
-## Obtaining the source code
+# Obtaining the source code
 
 The Motown source code is on github. To download it, run:
 
