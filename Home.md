@@ -8,6 +8,7 @@ This wiki is the main source of documentation for __developers__ working with (o
 - [[Overview]]: Introducing Motown - why we built it and what it does.
 - [[Project & Community]]: About the open source project, our community and how to contribute.
 - [[Technical Architecture]]: An overview of Motown's technical architecture.
+- [[Getting started]]: Obtaining the sourcecode, how to build, and running the samples.
 - [[Setup Guide]]: A step-by-step guide to running the Motown samples.
 - [[Frequently Asked Questions]]
 
