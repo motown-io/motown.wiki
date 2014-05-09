@@ -35,14 +35,19 @@ You can also choose to deploy you packaged `war` file to a Java EE 6 compatible 
 
 - [Demo UI][simple-demo-ui]
 
-JSON API's, SOAP and web socket endpoints.
+JSON API's and web socket endpoints.
 
 - [Operator API][simple-operator-api] ([[API documentation|Operator-API]])
 - [Charging station Configuration API][simple-config-api] ([[API documentation|Configuration-API]])
-- [OCPP/S 1.2][simple-ocpps12] - [WSDL][simple-ocpps12-wsdl]
-- [OCPP/S 1.5][simple-ocpps15] - [WSDL][simple-ocpps15-wsdl]
 - OCPP/J 1.5, [ws://localhost:8089/websockets][simple-ocppj15] - Example for charging station with identity _CS001_, [ws://localhost:8089/websockets/CS001][simple-ocppj15-example]
-- [VAS][simple-vas] - [WSDL][simple-vas-wsdl]
+
+SOAP services overview:
+- [Service overview][simple-soap-services]
+
+SOAP WSDLs:
+- [OCPP/S 1.2][simple-ocpps12-wsdl]
+- [OCPP/S 1.5][simple-ocpps15-wsdl]
+- [VAS][simple-vas-wsdl]
 
 ### Charging station configuration
 
@@ -110,6 +115,7 @@ The [implementers guide](Implementers-Guide) is a guide for building an eMobilit
 [simple-ocpps15-wsdl]: http://localhost:8089/services/centralSystemServiceOcpp15?wsdl
 [simple-ocppj15]: ws://localhost:8089/websockets
 [simple-ocppj15-example]: ws://localhost:8089/websockets/CS001
+[simple-soap-services]: http://localhost:8089/services/
 [simple-vas]: http://localhost:8089/services/vasPublisherService
 [simple-vas-wsdl]: http://localhost:8089/services/vasPublisherService?wsdl
 [rabbitmq]: http://www.rabbitmq.com/ "RabbitMQ - Messaging that just works"
