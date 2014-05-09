@@ -5,20 +5,17 @@ The Motown source code is on github. To download it, run:
 `git clone git@github.com:motown-io/motown.git`
 
 # Building Motown
-
-## Maven
-
 Maven is used as the build tool for Motown. See the [Maven website][maven] for more information. Install version 3.0.5 or higher and use the default maven commands to build Motown.
 
 To build run `mvn install`.
 
-# Samples
+# Running the samples
 
 Motown is able to run in different setups. We have included two sample setups in the samples directory. A simple, easy setup which consists of the complete Motown platform as a single application and a distributed setup which splits the platform into several independently running applications.
 
 Both sample-setups offer different runtime characteristics but they are not intended to be used in production. Carefully compose Motown to match your system's (non) functional requirements and use the samples as inspiration but don't expect these to be a perfect fit for your requirements.
 
-# Simple setup
+# Single application setup
 
 ## Running
 
@@ -66,7 +63,7 @@ ACME   | CORP1
 
 Logging in to the Demo UI is possible using any username with the password `passw`. The username `root` is granted all permissions.
 
-# Distributed setup
+# Distributed application setup
 
 ## Running
 
@@ -86,7 +83,7 @@ You need to run:
   * OCPP SOAP add on, found in ocpp/soap
   * Operator API, found in operator-api/json
 
-## Testing
+## Exploring the distributed sample
 
 The distributed sample runs the functional endpoints at:
 
