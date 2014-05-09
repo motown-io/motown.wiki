@@ -1,5 +1,3 @@
-# Distributed application setup
-
 ## Running
 
 You need to run [RabbitMQ][rabbitmq] in order to run the distributed setup.
