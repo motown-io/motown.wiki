@@ -53,10 +53,6 @@ the following links:
 *   [Microsoft's series of articles about CQRS and Event 
     Sourcing.][microsoft-cqrs]
 
-## Scenarios
-
-To get an idea of the flow of a request, several scenarios have been visualized on the [scenarios page](Scenarios).
-
 ## Components
 
 Motown consists of several components. Each of these has their distinct part to play in a Motown system.
