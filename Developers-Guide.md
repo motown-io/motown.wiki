@@ -1,4 +1,3 @@
-
 The Motown Platform comes with a number of Add-Ons, which can be configured into the system. In order to create your own eMobility system using Motown you will have to determine which Add-Ons apply to your situation. 
 
 The listing of components below describes each of the available Add-Ons. In case the default Add-Ons do not meet your needs, it is possible to [create your own custom Add-On](Creating a custom Add-On).
@@ -22,7 +21,7 @@ Motown consists of several components. Each of these has their distinct part to 
 (*)=optional
 
 ## User Interface
-Motown focusses on the backend communication for eMobility Systems, and therefore does not come with a User Interface, user management, or an authentication mechanism. A User Interface on top of Motown will have to be custom created.
+Motown focusses on the backend communication for eMobility Systems, and therefore does not come with a User Interface, user management, or an authentication mechanism. 
 
 The samples folder contains a basic User Interface that connects to the Operator API. 
 
@@ -38,19 +37,12 @@ Describe what efforts we took to ensure security, what has been taken care of fo
 
 ```
 
+## Maven dependencies
+```
+TODO Describe how to define the Maven dependencies once these are available.
+```
 [overview-img]: assets/images/Motown-Overview.png
 
 
 
-```
-What do implementers need to do to build a system on top of Motown?
-Steps?
-- Selecting and configuring the needed add-ons (which are mandatory, which are not)
-- UI (on top of Operator API, or custom)
-    - security
-What is done for you, what do you need to do yourself?
-- Motown does not offer user management, an authentication mechanism or any infrastructure.
 
-
-Describe how to define the Maven dependencies once these are available.
-```
