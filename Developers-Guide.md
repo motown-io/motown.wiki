@@ -23,7 +23,7 @@ Motown consists of several components. Each of these has their distinct part to 
 ## User Interface
 Motown focusses on the backend communication for eMobility Systems, and therefore does not come with a User Interface, user management, or an authentication mechanism. 
 
-The samples folder contains a basic User Interface that connects to the Operator API. 
+The [samples](/motown-io/motown/tree/develop/samples/configuration-simple/src/main/webapp) folder contains a basic User Interface that connects to the Operator API. 
 
 ## Motown APIs
 
