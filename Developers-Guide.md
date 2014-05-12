@@ -16,6 +16,8 @@ Describe how to define the Maven dependencies once these are available.
 
 Motown consists of several components. Each of these has their distinct part to play in a Motown system.
 
+![Motown overview][overview-img]
+
 | Component | Role/purpose |
 | --- | ---|
 | [[Motown Core]] | The basic blocks (core-api) that are to be used in other packages as well as the domain logic (command-handling) around the defined aggregates. |
@@ -38,3 +40,5 @@ TODO: describe Motown's security model.
 Describe what efforts we took to ensure security, what has been taken care of for implementers and what implementers need to take care of themselves.
 
 ```
+
+[overview-img]: assets/images/Motown-Overview.png
