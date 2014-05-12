@@ -26,8 +26,12 @@ Motown focusses on the backend communication for eMobility Systems, and therefor
 The [samples](/motown-io/motown/tree/develop/samples/configuration-simple/src/main/webapp) folder contains a basic User Interface that connects to the Operator API. 
 
 ## Motown APIs
+To integrate your own applications into Motown the Motown APIs can be used. 
 
-To integrate your own applications into Motown the Motown APIs can be used. A detailed description of the Motown APIs can be found [here](Motown-APIs).
+The following APIs are available:
+* [[Core API]] - For connecting your custom Add-Ons with the Motown Core.
+* [[Configuration API]] - For adding Charging Station configurations.
+* [[Operator API]] - For performing operator tasks, like unlock connector or remote start transaction.
 
 ## Security
 
