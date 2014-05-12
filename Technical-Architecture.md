@@ -39,8 +39,6 @@ Although the above describes a general application architecture for applications
 
 As can be seen in the image above, Motown Core’s scope is limited to command handling, the domain, and event sourcing. Both third party as well as first party add-ons (e.g. Operator API, OCPP) need to implement the event handling and (user) interfaces (OCPP add-ons typically don't have UIs but do have interfaces to other systems).
 
-![Motown overview][overview-img]
-
 ### Further Reading
 
 The above is just an introductory explanation of the concepts used in
@@ -63,7 +61,6 @@ Continue with [[Getting started]] or the [[Developers guide]].
 [cqrs-img]: assets/images/cqrs.png "CQRS from http://martinfowler.com/bliki/CQRS.html"
 [axon-docs]: http://www.axonframework.org/docs/ "Axon Framework's reference guide"
 [axon-overview-img]: assets/images/axon-overview.png "Architecture overview of a CQRS application from http://www.axonframework.org/docs/2.1/single.html"
-[overview-img]: assets/images/Motown-Overview.png
 [cqrs-scope-img]: assets/images/cqrs-scope.png "Motown's subsystem scopes mapped on the CQRS architectural overview"
 [technical-architecture-slides]: assets/slides/20140312MotownTechnicalArchitecture.pdf "Slides explaining Motown's technical architecture"
 [dahan-cqrs]: http://www.udidahan.com/2009/12/09/clarified-cqrs/
