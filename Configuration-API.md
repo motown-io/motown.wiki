@@ -103,7 +103,7 @@ Empty
 #### Response
 ```json
 {
-    "href": "/config/chargingstationtypes",
+    "href": "/config/chargingstationtypes?offset=0&limit=10",
     "previous": {
         "href": ""
     },
@@ -821,7 +821,7 @@ Empty
 #### Response
 ```json
 {
-    "href": "/config/manufacturers",
+    "href": "/config/manufacturers?offset=0&limit=10",
     "previous": {
         "href": ""
     },
