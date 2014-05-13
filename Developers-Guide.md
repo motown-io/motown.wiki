@@ -21,9 +21,9 @@ Motown consists of several components. Each of these has their distinct part to 
 (*)=optional
 
 ## User Interface
-Motown focusses on the backend communication for eMobility Systems, and therefore does not come with a User Interface, user management, or an authentication mechanism. 
+Motown focusses on the backend communication for eMobility Systems, and therefore does not come with a User Interface, user management, or an authentication mechanism. This way you have all the freedom to create a User Interface that meets your needs.
 
-The [samples](/motown-io/motown/tree/develop/samples/configuration-simple/src/main/webapp) folder contains a basic User Interface that connects to the Operator API. 
+You can connect your User Interface to Motown through the [[Operator API]]. The [samples](/motown-io/motown/tree/develop/samples/configuration-simple/src/main/webapp) folder contains a basic User Interface that connects to the Operator API.
 
 ## Motown APIs
 To integrate your own applications into Motown the Motown APIs can be used. 
@@ -35,7 +35,7 @@ The following APIs are available:
 
 ## Security
 
-Security within Motown can be seen at three levels:
+Security within Motown has three levels:
 
 - Authentication on JSON REST API's
 - Authorization on Motown core
@@ -45,9 +45,9 @@ Security within Motown can be seen at three levels:
 
 Motown does not come with a default mechanism to enable authentication on JSON REST API's like the Configuration and Operator APIs. The sample-configurations do come with a sample on how this could be implemented using a servlet filter. As these samples are for demonstration purposes only it should be mentioned not to use the authentication code in live environments and should just be used to demonstrate a concept.
 
-### Authorization on Motown core
+### Authorization on Motown Core
 
-The Motown core has a mechanism that checks if a certain user is allowed to execute the provided command on a charging station. When sending a command into the core, an [UserIdentity][useridentity-class] has to be provided in the [IdentityContext][identitycontext-class]. 
+The Motown Core has a mechanism that checks if a user is allowed to execute the provided command on the charging station. When sending a command into the core, an [UserIdentity][useridentity-class] has to be provided in the [IdentityContext][identitycontext-class]. 
 
 The [Operator API](Operator API) provides a mechanism to grant and revoke user permissions to execute certain commands. For each of the users of your custom built User Interface, you have to grant the required permissions. 
 When using the Operator API it is required to pass a UserIdentity with each call, allowing the Motown Core to check the permission.
