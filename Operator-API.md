@@ -26,18 +26,18 @@ The API has built in pagination. When retrieving resources, the response contain
 ```json
 [
 {
-  "href": "/operator-api/charging-stations/?offset=1&limit=10", 
+  "href": "/operator-api/charging-stations/?offset=0&limit=10", 
   "previous": {
-    "href": "/operator-api/charging-stations/?offset=0&limit=10"
+    "href": ""
   },
   "next": {
-    "href": "/operator-api/charging-stations/?offset=2&limit=10"
+    "href": "/operator-api/charging-stations/?offset=10&limit=10"
   },
   "first": {
     "href": "/operator-api/charging-stations/?offset=0&limit=10"
   }, 
   "last": {
-    "href": "/operator-api/charging-stations/?offset=4&limit=10"
+    "href": "/operator-api/charging-stations/?offset=40&limit=10"
   },
   "elements": [
     {
@@ -138,18 +138,18 @@ The API has built in pagination. When retrieving resources, the response contain
 ```json
 [
 {
-  "href": "/operator-api/charging-stations/?offset=1&limit=10", 
+  "href": "/operator-api/charging-stations/?offset=0&limit=10", 
   "previous": {
-    "href": "/operator-api/charging-stations/?offset=0&limit=10"
+    "href": ""
   },
   "next": {
-    "href": "/operator-api/transactions/?offset=2&limit=10"
+    "href": "/operator-api/charging-stations/?offset=10&limit=10"
   },
   "first": {
-    "href": "/operator-api/transactions/?offset=0&limit=10"
+    "href": "/operator-api/charging-stations/?offset=0&limit=10"
   }, 
   "last": {
-    "href": "/operator-api/transactions/?offset=4&limit=10"
+    "href": "/operator-api/charging-stations/?offset=40&limit=10"
   }, 
   "elements": [
     {
