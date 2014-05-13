@@ -47,9 +47,10 @@ Motown does not come with a default mechanism to enable authentication on JSON R
 
 ### Authorization on Motown core
 
-The Motown core has a mechanism that checks if a certain user is allowed to execute a certain command on a charging station. 
+The Motown core has a mechanism that checks if a certain user is allowed to execute the provided command on a charging station. When sending a command into the core, an [UserIdentity][useridentity-class] has to be provided in the [IdentityContext][identitycontext-class]. 
 
-The [Operator API](Operator API) provides a mechanism to grant and revoke permissions.
+The [Operator API](Operator API) provides a mechanism to grant and revoke user permissions to execute certain commands. For each of the users of your custom built User Interface, you have to grant the required permissions. 
+When using the Operator API it is required to pass a UserIdentity with each call, allowing the Motown Core to check the permission.
 
 ### Authorization of add-ons
 
@@ -61,6 +62,8 @@ For future use, each Add-On provides an IdentityContext containing an Add-On ide
 TODO Describe how to define the Maven dependencies once these are available.
 ```
 [overview-img]: assets/images/Motown-Overview.png
+[useridentity-class]: /motown-io/motown/blob/develop/domain/core-api/src/main/java/io/motown/domain/api/security/UserIdentity.java
+[identitycontext-class]: /motown-io/motown/blob/develop/domain/core-api/src/main/java/io/motown/domain/api/security/IdentityContext.java
 
 
 
