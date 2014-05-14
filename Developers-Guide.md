@@ -49,7 +49,7 @@ Motown does not come with a default mechanism to enable authentication on JSON R
 
 The Motown Core has a mechanism that checks if a user is allowed to execute the provided command on the charging station. When sending a command into the core, an [UserIdentity][useridentity-class] has to be provided in the [IdentityContext][identitycontext-class]. 
 
-The [Operator API](Operator API) provides a mechanism to grant and revoke user permissions to execute certain commands. For each of the users of your custom built User Interface, you have to grant the required permissions. 
+The [[Operator API]] provides a mechanism to grant and revoke user permissions to execute certain commands. For each of the users of your custom built User Interface, you have to grant the required permissions. 
 When using the Operator API it is required to pass a UserIdentity with each call, allowing the Motown Core to check the permission.
 
 ### Authorization of add-ons
