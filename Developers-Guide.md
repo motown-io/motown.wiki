@@ -79,11 +79,13 @@ For example, to use the Motown OCPP 1.5 SOAP module version 0.8.2 in a Maven pro
 </dependencies>
 ```
 
-If you are using Motown in a Grails project, the following adds a dependency to the operator API module:
+If you are using Motown in a Grails project, the following example adds a dependency to the operator API module:
 
 ```xml
 compile 'io.motown.operator-api:operator-api-json:0.8.2'
 ```
+
+To see other dependency samples please refer to the [Maven central website][maven-search].
 
 [overview-img]: assets/images/Motown-Overview.png
 [useridentity-class]: /motown-io/motown/blob/develop/domain/core-api/src/main/java/io/motown/domain/api/security/UserIdentity.java
