@@ -41,7 +41,7 @@ When starting a transaction the charging station can request Motown to authorize
 
 ## Start transaction
 
-When a transaction is started the charging station sends a start transaction message to Motown. The OCPP add-on generates a transaction identifier and sends out a command to the Motown core to indicate a transaction is to be started.
+First step in the start transaction is authorizing the identification that starts the transaction. For brevity the [authorize flow](#authorizing-an-identification-token) is omitted here. The OCPP add-on generates a transaction identifier and sends out a command to the Motown core to indicate a transaction has been started.
 
 ![Flow of starting a transaction][start-transaction-img]
 
