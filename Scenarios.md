@@ -33,6 +33,12 @@ Notice that the operator API waits to mark the charging station as accepted unti
 
 ![Flow of accepting a charging station][accept-charging-station-img]
 
+## Authorizing an identification token
+
+When starting a transaction the charging station can request Motown to authorize the identification (eg. RFID token) used to start the transaction. This is done by sending an Authorize request. Authorizing an identification is done by the Identification Authorization add-on. That add-on uses one or more configured authorization services. In this sample CIR has been configured.
+
+![Flow of authorizing an identification][authorize-img]
+
 ## Start transaction
 
 When a transaction is started the charging station sends a start transaction message to Motown. The OCPP add-on generates a transaction identifier and sends out a command to the Motown core to indicate a transaction is to be started.
@@ -46,12 +52,6 @@ Normally a transaction is stopped on initiative of the charging station. But it'
 After receiving the "Remote Stop Transaction" the charging station should stop the transaction and notify Motown about the stopped transaction in a separate message not displayed in this flow.
 
 ![Flow of stopping a transaction][remote-stop-transaction-img]
-
-## Authorizing an identification token
-
-When starting a transaction the charging station can request Motown to authorize the identification (eg. RFID token) used to start the transaction. This is done by sending an Authorize request. Authorizing an identification is done by the Identification Authorization add-on. That add-on uses one or more configured authorization services. In this sample CIR has been configured.
-
-![Flow of authorizing an identification][authorize-img]
 
 [bootnotification-unconfigured-charging-station-img]: assets/flows/bootnotification-unconfigured-charging-station.png
 [configure-charging-station-img]: assets/flows/configure-charging-station.png
