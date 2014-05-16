@@ -4,6 +4,15 @@ actor ChargingStation
 ChargingStation -> OCPP: Start Transaction
 activate OCPP
 
+note over OCPP
+The authorize flow is
+executed here for the
+identification that
+starts the transaction.
+For brevity it is
+omitted in this scenario.
+end note
+
 OCPP -> OCPP: Create transaction
 
 OCPP ->> Core: Start Transaction Command
