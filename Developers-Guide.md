@@ -85,9 +85,11 @@ If you are using Motown in a Grails project, the following example adds a depend
 compile 'io.motown.operator-api:operator-api-json:0.8.2'
 ```
 
-To see other dependency samples please refer to the [Maven central website][maven-search].
+To see other dependency samples please refer to the [Maven central website][maven-search]. To see a sample using a complete Motown stack using dependencies please refer to the configuration samples: [single app][single-app-setup] or [distributed][distributed-sample-setup]. 
 
 [overview-img]: assets/images/Motown-Overview.png
 [useridentity-class]: /motown-io/motown/blob/develop/domain/core-api/src/main/java/io/motown/domain/api/security/UserIdentity.java
 [identitycontext-class]: /motown-io/motown/blob/develop/domain/core-api/src/main/java/io/motown/domain/api/security/IdentityContext.java
 [maven-search]: http://search.maven.org/#search%7Cga%7C1%7Cio.motown
+[single-app-setup]: single-application-setup
+[distributed-sample-setup]: distributed-application-setup
