@@ -58,13 +58,34 @@ At the moment there is no authorization on Add-On level. Due to the fact that th
 For future use, each Add-On provides an IdentityContext containing an Add-On identifier.
 
 ## Maven dependencies
+
+The Motown artifacts are made available on Maven central. To use Motown components check Maven central for [the latest available version][maven-search].
+
+For example, to use the Motown OCPP 1.5 SOAP module version 0.8.2 in a Maven project the following should be in your pom.xml:
+
+```xml
+<properties>
+   <motown.version>0.8.2</motown.version>
+   <!-- other properties -->
+</properties>
+
+<dependencies>
+   <dependency>
+      <groupId>io.motown.ocpp</groupId>
+      <artifactId>ocpp-v15-soap</artifactId>
+      <version>${motown.version}</version>
+   </dependency>
+   <!-- other dependencies -->
+</dependencies>
 ```
-TODO Describe how to define the Maven dependencies once these are available.
+
+If you are using Motown in a Grails project, the following adds a dependency to the operator API module:
+
+```xml
+compile 'io.motown.operator-api:operator-api-json:0.8.2'
 ```
+
 [overview-img]: assets/images/Motown-Overview.png
 [useridentity-class]: /motown-io/motown/blob/develop/domain/core-api/src/main/java/io/motown/domain/api/security/UserIdentity.java
 [identitycontext-class]: /motown-io/motown/blob/develop/domain/core-api/src/main/java/io/motown/domain/api/security/IdentityContext.java
-
-
-
-
+[maven-search]: http://search.maven.org/#search%7Cga%7C1%7Cio.motown
