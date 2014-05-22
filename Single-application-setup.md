@@ -6,7 +6,7 @@ No third party applications like message brokers or database servers are require
 
 ## Exploring the sample
 
-The [Demo UI][simple-demo-ui] provides a simple User Interface to trigger actions on Charging Stations.
+The [Demo UI][simple-demo-ui] provides a simple User Interface to trigger actions on Charging Stations. Once the sample is running on your local machine you can click [this link][simple-demo-ui] to open the Demo UI in your browser.
 
 JSON API's (require authentication token):
 - [Operator API][simple-operator-api] ([[API documentation|Operator-API]])
@@ -49,4 +49,3 @@ Logging in to the Demo UI is possible using any username with the password `pass
 [simple-soap-services]: http://localhost:8089/services/
 [simple-vas]: http://localhost:8089/services/vasPublisherService
 [simple-vas-wsdl]: http://localhost:8089/services/vasPublisherService?wsdl
-
