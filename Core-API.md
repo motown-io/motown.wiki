@@ -22,7 +22,13 @@ Sample configuration:
         <property name="gatewayInterface" value="io.motown.ocpp.viewmodel.domain.DomainCommandGateway"/>
     </bean>
 ```
-Next the defined CommandGatewayFactory can be used to send the commands.
+Next the defined CommandGatewayFactory can be used to send the commands. For example, to request a charging station to unlock an EVSE:
+
+```java
+commandGateway.send(new RequestUnlockEvseCommand(new ChargingStationId("CS-001"), new EvseId(1), identityContext), new CorrelationToken());
+```
+
+More information regarding commands, command buses and command gateways can be found in [Axon's documentation][axon-command-handling].
 
 ## Listening to Events that are being published
 Listening for relevant events allows add-ons to keep track of any state changes in the aggregates, and update their own persistency layer.  
@@ -43,3 +49,5 @@ For the @EventHandler annotation to work, it requires the following entry to be 
 ```xml
     <axon:annotation-config/>
 ```
+
+[axon-command-handling]: http://www.axonframework.org/docs/2.1/command-handling.html
