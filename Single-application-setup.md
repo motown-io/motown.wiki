@@ -1,5 +1,7 @@
 No third party applications like message brokers or database servers are required to run the single application setup.
 
+Note: this Motown sample doesn't work on Java 8. [See this issue for the current status.](https://github.com/motown-io/motown/issues/44)
+
 ## Running the sample
 - Run with the built in 'Maven Jetty Plugin' by executing the `mvn jetty:run` target.
 - Or deploy the packaged `war` file to a Java EE 6 compatible application server (only web profile is needed). See [Java EE Compatibility][java-ee-compatibility] for more information.
