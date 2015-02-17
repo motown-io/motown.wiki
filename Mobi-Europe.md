@@ -9,7 +9,7 @@ The Motown implementation of the Mobi Europe module features two modules that ca
 
 A basic diagram of the communication flow:
 
-    [User] <-- (1) --> [Source] <-- (2) --> [Destination] <-- (3) --> [Motown] <-- (4) --> [Charging station]
+    [User] <- 1 -> [Source] <- 2 -> [Destination] <- 3 -> [Motown] <- 4 -> [Charging station]
 
 - 1: Request from user app to the Source rest endpoint
 - 2: Soap communication between Source and Destination
