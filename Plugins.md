@@ -1,1 +1,3 @@
-Information about Motown plugins
+## Plugins
+
+Plugins for Motown, ready to use
