@@ -1,3 +1,4 @@
 - [[Home]]
 - [[Overview]]
 - [[Project & Community]]
+- [[Plugins]]
