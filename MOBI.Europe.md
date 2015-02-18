@@ -38,4 +38,6 @@ ___
 
 A simple implementation of the MOBI.Europe module including a web application to test with, can be found in the configuration-simple module. 
 
-The MOBI.Europe module requires some configuration; the Source module needs a list of trusted Destination modules, and the Destination module requires a list of trusted Source modules. A sample configuration can be found in the resources directory of the configuration-simple module.
+The MOBI.Europe module requires some configuration; the Source module needs a list of trusted Destination modules, and the Destination module requires a list of trusted Source modules. A sample configuration script can be found in the resources directory of the configuration-simple module.
+
+For testing it is recommended that a charging station is connected to Motown, either as a physical instance or a SoapUI mock service with a valid response for requestStartTransaction and requestStopTransaction
