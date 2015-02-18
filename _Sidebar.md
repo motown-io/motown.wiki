@@ -2,4 +2,4 @@
 - [[Overview]]
 - [[Project & Community]]
 - [[Add-ons]]
-  - [[Mobi Europe]]
+  - [[MOBI.Europe]]
