@@ -1,5 +1,5 @@
 - [[Home]]
 - [[Overview]]
 - [[Project & Community]]
-- [[Plugins]]
+- [[Add-ons]]
   - [[Mobi Europe]]
