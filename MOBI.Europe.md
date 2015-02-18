@@ -18,7 +18,7 @@ A basic diagram of the communication flow:
 
 ## Source module
 
-The source module will accept a request from the user app for any MOBI.Europe operation. These requests can either be:
+The Source module will accept a request from the user app for any MOBI.Europe operation. These requests consist of the following:
 - authorize
 - requestStartTransaction
 - requestStopTransaction
@@ -27,6 +27,14 @@ The source module will accept a request from the user app for any MOBI.Europe op
 
 _The authorize operation is dependent on the app sending it the pmsIdentifier of the charging station (identifier for the back office which controls this charging station)._
 
-The task of the Source module is authenticate whether or not the user is allowed to use the charging station (The Destination module will trust the Source module and do no further checking of the provided user credentials). Once the user is validated and the Destination module which the charging station is connected to is known, the Source module will send a SOAP request to it.
+The task of the Source module is authenticate whether or not the user is allowed to use the charging station (The Destination module will trust the Source module and do no further checking of the provided user credentials). Once the user is validated (and the Destination module which the charging station is connected to is known), the Source module will convert the user request to a SOAP request, and send it to the correct Destination module.
 
 ## Destination module
+
+The Destination module accepts requests from any Source module and trusts that the user is authenticated to charge. The Destination module checks the availability of the EVSE and activates the charging station using OCPP. When a transaction is finished, the Destination module will send the CDR data to the Source module.
+
+## Getting started
+
+A simple implementation of the MOBI.Europe module including a web application to test with, can be found in the configuration-simple module. 
+
+The MOBI.Europe module requires some configuration; the Source module needs a list of trusted Destination modules, and the Destination module requires a list of trusted Source modules. A sample configuration can be found in the resources directory of the configuration-simple module.
