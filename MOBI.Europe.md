@@ -32,6 +32,7 @@ The task of the Source module is authenticate whether or not the user is allowed
 ## Destination module
 
 The Destination module accepts requests from any Source module and trusts that the user is authenticated to charge. The Destination module checks the availability of the EVSE and activates the charging station using OCPP. When a transaction is finished, the Destination module will send the CDR data to the Source module.
+___
 
 ## Getting started
 
