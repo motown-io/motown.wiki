@@ -8,7 +8,7 @@ This API can be used to create, get, update and delete configuration resources.
 
 API versioning is done using vendor media MIME types. These are used in the `Accept` (all HTTP methods) and `Content-Type` (`POST` and `PUT` only) HTTP headers.
 
-The Operator API version 1 MIME type is `application/vnd.io.motown.charging-station-configuration-api-v1+json`.
+The Configuration API version 1 MIME type is `application/vnd.io.motown.charging-station-configuration-api-v1+json`.
 
 # Paging
 
